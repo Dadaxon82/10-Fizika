@@ -317,3 +317,6 @@ body.has-player .footer { padding-bottom:6rem; }
 @media (max-width:700px) { .sim3d-solo .sim3d-stage { aspect-ratio:3/4; } }
 @media print { .sim3d-stage, .sim3d-scenes, .sim3d-actions { display:none!important; } }
 
+/* Fizika 10: dars ilovalaridan olingan formula bloklari */
+.doc .f { margin:.8rem 0; padding:.7rem 1rem; border-left:4px solid var(--accent); border-radius:10px; background:#0b1a33; font-family:"STIX Two Text",Georgia,serif; font-size:1.12rem; }
+[data-theme="light"] .doc .f { background:#eef4ff; }

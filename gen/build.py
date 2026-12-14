@@ -1,9 +1,10 @@
 """Fizika 10 elektron darsligi sahifalarini generatsiya qilish:  python gen/build.py .
 Dizayn va tuzilma: «Umumiy fizika» interaktiv elektron darsligi (github.com/Dadaxon82/Umumiy-fizika) asosida."""
-import os, sys, re
+import os, sys, re, random
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
-from mavzular import BOBLAR, MAVZULAR, LABS
+from mavzular import BOBLAR, MAVZULAR, REJA, VIDEO
+import json
 from alifbo import html_to_new
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "."
@@ -60,8 +61,14 @@ def pager(prev, nxt):
     return f'<nav class="pager" aria-label="Sahifalar">{p}{n}</nav>'
 
 
+HERE = os.path.dirname(__file__)
+DARS = {int(k): v for k, v in json.load(open(os.path.join(HERE, "data", "darslar.json"), encoding="utf-8")).items()}
+REJA_D = {d["n"]: d for d in json.load(open(os.path.join(HERE, "data", "reja.json"), encoding="utf-8"))}
+LABS = [m for m in MAVZULAR if m["lab"]]
+
+
 def todo(what):
-    """Hali yozilmagan bo‘lim uchun belgi: mazmun gen/mavzular.py ga qo‘shilgach avtomatik almashadi."""
+    """Hali yozilmagan bo‘lim uchun belgi."""
     return f'<div class="callout info"><b>Tayyorlanmoqda</b>{what}</div>'
 
 
@@ -74,88 +81,146 @@ def phet_list(bob):
     return ul([f'<a href="https://phet.colorado.edu/en/simulations/{slug}" target="_blank" rel="noopener"><span lang="en">{name}</span></a>' for name, slug in BOB[bob][3]])
 
 
-SAFETY = {
-    "mex": ["Yuk va sharchalarni ehtiyotkorlik bilan ishlating; tebranayotgan yoki uchayotgan jism yo‘nalishida turmang.", "Shisha idishlar bilan ehtiyot bo‘ling; singan shishani qo‘l bilan yig‘mang.", "Asboblarni ish tugagach dastlabki holatiga qaytaring."],
-    "issiq": ["Issiq suv va qizdirilgan jismlarni faqat qisqich bilan ushlang.", "Elektr isitgichni suvsiz yoqmang; shnur va vilkaning butunligini tekshiring.", "Termometr singanda darhol o‘qituvchiga xabar bering."],
-    "elektr": ["Zanjirni faqat manba o‘chirilgan holda yig‘ing; o‘qituvchi tekshirmaguncha tokni ulamang.", "Ampermetrni ketma-ket, voltmetrni parallel ulang.", "Izolyatsiyasi shikastlangan simlardan foydalanmang; ish tugagach manbani o‘chiring."],
-}
-AREA_OF = {"kin": "mex", "din": "mex", "saq": "mex", "stat": "mex", "mkn": "issiq", "term": "issiq", "els": "elektr", "tok": "elektr"}
+def tbl(h):
+    """Dars ilovasidagi jadvallarni darslik uslubiga o‘tkazish."""
+    return re.sub(r"<table[^>]*>", '<div class="tw"><table class="t">', h).replace("</table>", "</table></div>")
+
+
+def kind(title):
+    t = title.lower().replace("‘", "'").replace("’", "'")
+    for k, pre in [("reja", ("dars rejasi",)), ("misol", ("masala",)), ("formula", ("asosiy formulalar",)), ("xulosa", ("xulosa",)),
+                   ("savol", ("nazorat savollari",)), ("oqituvchi", ("o'qituvchi uchun",)), ("uy", ("uyda",)),
+                   ("hayot", ("hayotdagi", "hayotdan", "tabiatda", "turmushda", "texnikada"))]:
+        if t.startswith(pre):
+            return k
+    return "tarix" if "tarixiy" in t else "nazariya"
+
+
+def slides_by_kind(S):
+    out = {}
+    for x in S:
+        out.setdefault(kind(x[0]), []).append((x[0], tbl(x[1])))
+    return out
+
+
+def shuffled_quiz(items, seed):
+    """Manba testlarida to‘g‘ri javob ko‘pincha birinchi — variantlar barqaror tartibda aralashtiriladi."""
+    rnd = random.Random(seed); out = []
+    for q, opts, a, ex in items:
+        idx = list(range(len(opts))); rnd.shuffle(idx)
+        out.append((q, [opts[i] for i in idx], idx.index(a), ex))
+    return out
+
+
+def goal_of(n):
+    """Kartochka uchun dars maqsadi (dars rejasidagi «Maqsad:» qatori)."""
+    if n not in DARS:
+        R = REJA_D[REJA[n]]
+        return (R.get("x") or {}).get("key") or R["k"]
+    t = re.sub(r"<[^>]+>", " ", DARS[n]["S"][0][1])
+    m = re.search(r"Maqsad:\s*(.+?)(?:\s{2,}|$)", t)
+    g = re.sub(r"\s+", " ", m.group(1) if m else "").strip()
+    return g[:120].rsplit(" ", 1)[0] + "…" if len(g) > 120 else g
+
+
+def blocks(items, n=None):
+    return "".join(f"<h3>{f'{n}.{k+1}. ' if n else ''}{h}</h3>{b}" for k, (h, b) in enumerate(items))
+
+
+SAFETY = ["Asboblarni faqat o‘qituvchi ruxsati bilan ishlating; ish tugagach dastlabki holatiga qaytaring.",
+          "Otilayotgan, tebranayotgan yoki aylanayotgan jism yo‘nalishida turmang.",
+          "Elektr zanjirini manba o‘chirilgan holda yig‘ing; ampermetrni ketma-ket, voltmetrni parallel ulang.",
+          "Shisha idish va qizigan jismlar bilan ehtiyot bo‘ling; shikastlangan simdan foydalanmang."]
+LESSON45 = table(["Vaqt", "Bosqich", "Faoliyat"], [
+    ["0–5", "Qiziqtirish", "Muammoli savol yoki qisqa tajriba; oldingi mavzu bilan bog‘lash"],
+    ["5–20", "Yangi bilim", "Taqdimot va 3D video: asosiy qonun va formulalar, birliklar"],
+    ["20–30", "Tadqiqot", "Simulyatsiya va VR laboratoriya: avval bashorat, so‘ng tekshirish"],
+    ["30–40", "Mustahkamlash", "Ishlangan masala, test va o‘yinlar"],
+    ["40–45", "Refleksiya", "Xulosa, uy vazifasi (A/B/C darajalar)"]])
+
+
+def lib_html(LB):
+    """Dars ilovasining kutubxonasi: formulalar, birliklar, lug‘at, olimlar."""
+    return "".join(f"<h3>{title}</h3>{ul(items)}" for _, title, items in (LB or []))
 
 
 # ---------------- Mavzu sahifalari ----------------
 def mavzu_page(M):
     n, bob = M["n"], M["bob"]
     r, bname = BOB[bob][:2]
-    labs = [b for b in LABS if b["mav"] == n]
-    toc = [("maqsad", "Maqsad va natijalar"), ("tushuncha", "Tayanch tushunchalar"), ("nazariya", "Nazariy qism"), ("misol", "Ishlangan misollar"),
-           ("model", "Interaktiv model"), ("hayot", "Fizika hayotda"), ("xatolar", "Tipik xato tushunchalar"), ("test", "Nazorat testi"),
-           ("savollar", "Savol va masalalar"), ("adabiyot", "Manbalar")]
-    S = []
-    S.append(sec("maqsad", 1, "Maqsad va kutilayotgan natijalar",
-                 (f'<p>{M["goal"]}</p>' + ul(M["outcomes"]) if M.get("goal") else todo("Dars maqsadi va «Men … bilaman / qila olaman» ko‘rinishidagi o‘lchanadigan natijalar."))
-                 + f'<p class="muted" style="font-size:.85rem">Xalqaro muvofiqlik: {intl_line(bob)}.</p>'))
-    S.append(sec("tushuncha", 2, "Tayanch tushunchalar", f'<div class="chips">{"".join(f"<span class=\"chip c\">{t}</span>" for t in M["terms"])}</div>' if M.get("terms") else todo("Mavzuning asosiy atamalari (o‘zbekcha–ruscha–inglizcha lug‘atga bog‘langan).")))
-    S.append(sec("nazariya", 3, "Nazariy qism", "".join(f"<h3>{n}.{k+1}. {h}</h3>{b}" for k, (h, b) in enumerate(M["theory"])) if M.get("theory") else todo("Nazariya: qonun va formulalar (KaTeX), chizmalar, birliklar va qo‘llanish chegaralari.")))
-    S.append(sec("misol", 4, "Ishlangan misollar", "".join(f'<div class="example"><div class="ex-h">{k+1}-misol. {t}</div><div class="ex-b"><p><b>Shart.</b> {g}</p><details><summary>Yechimni ko‘rsatish</summary><p>{s}</p></details></div></div>' for k, (t, g, s) in enumerate(M["examples"])) if M.get("examples") else todo("2–3 ta bosqichma-bosqich yechilgan masala («Berilgan → Formula → Yechish → Javob»).")))
-    S.append(sec("model", 5, "Interaktiv model", todo("Mavzu bo‘yicha brauzerda ishlaydigan model va «Bashorat qil → kuzat → tushuntir» topshiriqlari.") + f"<h3>Virtual laboratoriya (PhET, Kolorado universiteti)</h3>{phet_list(bob)}"))
-    S.append(sec("hayot", 6, "Fizika hayotda va texnikada (STEAM)", M.get("life") or todo("Mavzuning kundalik hayot, texnika va kasblardagi qo‘llanilishi; kichik loyiha g‘oyasi.")))
-    S.append(sec("xatolar", 7, "Tipik xato tushunchalar", table(["Noto‘g‘ri tasavvur", "To‘g‘ri tushuncha"], M["mistakes"]) if M.get("mistakes") else todo("O‘quvchilar ko‘p yo‘l qo‘yadigan xato tasavvurlar va ularning to‘g‘ri izohi.")))
-    S.append(sec("test", 8, "Nazorat testi (o‘z-o‘zini tekshirish)", quiz(M["quiz"], f"m{n}") if M.get("quiz") else todo("10 savolli test: javob brauzerning o‘zida tekshiriladi, izoh bilan.")))
-    rel = ("<h3>Bog‘liq laboratoriya ishlari</h3>" + ul([f'<a href="lab{b["n"]}.html">{b["n"]}-laboratoriya ishi. {b["title"]}</a>' for b in labs])) if labs else ""
-    S.append(sec("savollar", 9, "Savol va masalalar", (ul(M["tasks"], True) if M.get("tasks") else todo("Uch darajadagi topshiriqlar: A — bilish, B — qo‘llash, C — tahlil va ijodiy masala.")) + rel))
-    S.append(sec("adabiyot", 10, "Manbalar", ul([INTL["openstax_hs"], INTL["openstax"], INTL["hewitt"], INTL["giancoli"]]) + '<p class="muted" style="font-size:.85rem">Xalqaro darsliklar (ingliz tilida) mavzuni chuqurlashtirish uchun tavsiya etiladi; OpenStax darsliklari internetda bepul.</p>'))
-    S.append(f'<section class="doc-sec teacher-note" id="oqituvchi"><h2>O‘qituvchi uchun: 45 daqiqalik dars rejasi</h2>{LESSON45}<p class="muted">Batafsil: <a href="oqituvchi.html">o‘qituvchi qo‘llanmasi</a>.</p></section>')
+    D = DARS.get(n)
+    S, toc = [], []
+
+    def add(sid, title, body, short=None):
+        toc.append((sid, short or title)); S.append(sec(sid, len(S) + 1, title, body))
+
+    intl = f'<p class="muted" style="font-size:.85rem">Xalqaro muvofiqlik: {intl_line(bob)}.</p>'
+    if D:
+        K = slides_by_kind(D["S"])
+        add("reja", "Dars rejasi va maqsad", (K.get("reja", [("", "")])[0][1]) + intl)
+        add("nazariya", "Laboratoriya ishi" if M["lab"] else "Nazariy qism", blocks(K.get("nazariya", []), n))
+        if K.get("misol"):
+            add("misol", "Ishlangan masalalar", "".join(f'<div class="example"><div class="ex-h">{h}</div><div class="ex-b">{b}</div></div>' for h, b in K["misol"]) + '<div class="callout info"><b>Mustaqil tekshiring</b>Avval masalani o‘zingiz yeching, so‘ng javobni interaktiv darsdagi simulyatsiya bilan tekshiring.</div>')
+        sims = "".join(f"<li>{p}</li>" for p in D.get("sims", []))
+        add("interaktiv", "Interaktiv dars: simulyatsiya, VR laboratoriya, 3D video va o‘yinlar",
+            f'<p>Mavzu bo‘yicha to‘liq interaktiv dars: taqdimot (ovozli o‘qish bilan), simulyatsiyalar, VR laboratoriya (Cardboard ko‘zoynagi bilan ham ishlaydi), 3D animatsion video, test, 10 ta o‘yin, reyting va sertifikatlar.</p>'
+            f'<p><a class="primary" href="darslar/mavzu{n}.html" target="_blank" rel="noopener">Interaktiv darsni yangi oynada ochish ↗</a></p>'
+            f'<div class="sim3d-stage" style="aspect-ratio:auto;height:min(80vh,760px)"><iframe src="darslar/mavzu{n}.html" loading="lazy" title="{esc(strip_tags(M["title"]))} — interaktiv dars" allow="fullscreen; xr-spatial-tracking" allowfullscreen style="width:100%;height:100%;border:0"></iframe></div>'
+            + (f"<h3>Simulyatsiyalar</h3><ol>{sims}</ol>" if sims else "") + f"<h3>Qo‘shimcha virtual laboratoriya (PhET)</h3>{phet_list(bob)}", "Interaktiv dars")
+        if n in VIDEO:
+            add("video", "Video dars", f'<video controls preload="metadata" style="width:100%;border-radius:12px;background:#000" src="video/mavzu{n}.mp4"></video><p class="muted" style="font-size:.85rem">Videoni ko‘rishdan oldin mavzu savollarini o‘qing; ko‘rgach, testni bajaring.</p>')
+        hayot = K.get("hayot", []) + K.get("uy", [])
+        if hayot:
+            add("hayot", "Fizika hayotda va uyda tajribalar", blocks(hayot), "Fizika hayotda")
+        if K.get("tarix"):
+            add("tarix", "Tarixiy ma’lumot", blocks(K["tarix"]))
+        add("formulalar", "Formulalar, birliklar va lug‘at", blocks(K.get("formula", [])) + lib_html(D.get("LB")), "Formulalar va lug‘at")
+        if D.get("Q"):
+            add("test", f"Nazorat testi ({len(D['Q'])} savol)", quiz(shuffled_quiz([tuple(q) for q in D["Q"]], 1000 + n), f"m{n}"), "Nazorat testi")
+        yak = blocks(K.get("xulosa", []) + K.get("savol", []))
+        if yak:
+            add("yakun", "Xulosa, nazorat savollari va uy vazifasi", yak, "Xulosa va savollar")
+        if M["lab"]:
+            add("xavfsizlik", "Xavfsizlik texnikasi", ul(SAFETY) + '<p class="muted">Hisobot va xatoliklarni hisoblash qoidalari: <a href="laboratoriya.html">laboratoriya ishlariga kirish</a>.</p>')
+        teacher = "".join(b for _, b in K.get("oqituvchi", []))
+    else:
+        R = REJA_D[REJA[n]]
+        X = R.get("x") or {}
+        add("reja", "Maqsad va tayanch tushunchalar", f'<p><b>Tayanch tushunchalar:</b> {X.get("key") or R["k"]}</p>' + intl)
+        add("nazariya", "Nazariy qism", ul(R["th"]) + f'<div class="f">{R["f"]}</div>' + todo("Batafsil taqdimot, simulyatsiya, VR laboratoriya va 3D video bilan interaktiv dars tayyorlanmoqda."))
+        if X.get("ex"):
+            add("misol", "Ishlangan masala", f'<div class="example"><div class="ex-h">Masala</div><div class="ex-b"><p><b>Shart.</b> {X["ex"][0]}</p><details><summary>Yechimni ko‘rsatish</summary><p>{X["ex"][1]}</p></details></div></div>')
+        add("model", "Tajriba va virtual laboratoriya", f'<p><b>Namoyish tajribasi:</b> {R["y"]}.</p><p><b>Faol metod:</b> {R["m"]}.</p><h3>Virtual laboratoriya (PhET)</h3>{phet_list(bob)}', "Tajriba")
+        if X.get("life"):
+            add("hayot", "Fizika hayotda", f'<p>{X["life"]}</p>')
+        qs = [(q, o.split("|"), a, "") for q, o, a in R["q"] + X.get("q", [])]
+        if qs:
+            add("test", f"Nazorat testi ({len(qs)} savol)", quiz(shuffled_quiz(qs, 1000 + n), f"m{n}"), "Nazorat testi")
+        add("yakun", "Uy vazifasi", f'<p>{R["u"]}.</p>')
+        teacher = ""
+    add("adabiyot", "Manbalar", ul([INTL["openstax_hs"], INTL["openstax"], INTL["hewitt"], INTL["giancoli"]]) + '<p class="muted" style="font-size:.85rem">Xalqaro darsliklar (ingliz tilida) mavzuni chuqurlashtirish uchun tavsiya etiladi; OpenStax darsliklari internetda bepul.</p>')
+    S.append(f'<section class="doc-sec teacher-note" id="oqituvchi"><h2>O‘qituvchi uchun</h2><h3>45 daqiqalik dars rejasi</h3>{LESSON45}{("<h3>Metodik tavsiyalar</h3>" + teacher) if teacher else ""}<p class="muted">Batafsil: <a href="oqituvchi.html">o‘qituvchi qo‘llanmasi</a>.</p></section>')
+    toc.append(("oqituvchi", "O‘qituvchi uchun"))
     prev = (f"mavzu{n-1}.html", f"{n-1}-mavzu") if n > 1 else ("annotatsiya.html", "Darslik haqida")
     nxt = (f"mavzu{n+1}.html", f"{n+1}-mavzu") if n < NM else ("laboratoriya.html", "Laboratoriya ishlariga kirish")
-    chips = [("c", f"§{n}"), ("v", f"{r}. {bname}"), ("", "45 daqiqa")]
+    chips = [("c", f"§{n}"), ("v", f"{r}. {bname}"), ("", "45 daqiqa")] + ([("a", "Laboratoriya ishi")] if M["lab"] else []) + ([("g", "Video dars")] if n in VIDEO else [])
+    badge = f"{r} bob · {n}-mavzu" + (" · laboratoriya ishi" if M["lab"] else "")
     body = (head(f"{n}-mavzu: {strip_tags(M['title'])}", f"10-sinf fizika: {strip_tags(M['title'])}") + header("index.html#mavzular") + '<main id="main">'
-            + hero([("index.html", "Bosh sahifa"), ("index.html#mavzular", "Mavzular"), ("", f"{n}-mavzu")], f"{r} bob · {n}-mavzu", M["title"], "", chips, read="maqsad,nazariya,misol")
+            + hero([("index.html", "Bosh sahifa"), ("index.html#mavzular", "Mavzular"), ("", f"{n}-mavzu")], badge, M["title"], "", chips, read="reja,nazariya,misol")
             + doc(toc, S, pager(prev, nxt)) + "</main>" + footer())
     write(f"mavzu{n}.html", body)
 
 
-LESSON45 = table(["Vaqt", "Bosqich", "Faoliyat"], [
-    ["0–5", "Motivatsiya", "Muammoli savol yoki qisqa tajriba; oldingi mavzu bilan bog‘lash"],
-    ["5–20", "Yangi bilim", "Nazariya: asosiy qonun va formulalar, birliklar"],
-    ["20–30", "Model / tajriba", "O‘quvchilar avval natijani bashorat qiladi, so‘ng modelda tekshiradi"],
-    ["30–40", "Mustahkamlash", "Ishlangan misol, juftlikda masala yechish"],
-    ["40–45", "Refleksiya", "Testdan 3–4 savol, uyga vazifa (A/B/C darajalar)"]])
-
-
-# ---------------- Laboratoriya sahifalari ----------------
-def lab_page(b):
-    n, mav = b["n"], b["mav"]
-    toc = [("maqsad", "Ishning maqsadi"), ("jihoz", "Asbob va jihozlar"), ("nazariy", "Nazariy asos"), ("tartib", "Bajarish tartibi"), ("jadval", "O‘lchash jadvali"),
-           ("hisob", "Hisoblash va xatolik"), ("model", "Virtual tajriba"), ("savollar", "Nazorat savollari"), ("xavfsizlik", "Xavfsizlik"), ("hisobot", "Hisobot")]
-    S = [sec("maqsad", 1, "Ishning maqsadi", f'<p>{b["goal"]}</p><p class="muted">Nazariy asos: <a href="mavzu{mav}.html">{mav}-mavzu. {MAV[mav]["title"]}</a>.</p><div class="callout info"><b>Tayyorgarlik</b>Darsdan oldin nazariy asos va bajarish tartibini o‘qing, o‘lchash jadvalini daftarga chizib keling. Xatoliklarni hisoblash qoidalari: <a href="laboratoriya.html#xatolik">laboratoriya ishlariga kirish</a>.</div>'),
-         sec("jihoz", 2, "Asbob va jihozlar", ul(b["equip"])),
-         sec("nazariy", 3, "Nazariy asos", b.get("theory") or todo("Ishda tekshiriladigan qonun, hisoblash formulasi va qurilma chizmasi.")),
-         sec("tartib", 4, "Ishni bajarish tartibi", ul(b["steps"], True) if b.get("steps") else todo("Bosqichma-bosqich bajarish tartibi.")),
-         sec("jadval", 5, "O‘lchash natijalari jadvali", todo("Namunaviy o‘lchash jadvali (birliklari bilan).")),
-         sec("hisob", 6, "Natijalarni hisoblash va xatolikni baholash", todo("Hisoblash namunasi, absolyut va nisbiy xatolik; natija \\(x=\\bar x\\pm\\Delta x\\) ko‘rinishida.")),
-         sec("model", 7, "Virtual tajriba", todo("Ish qurilmasining interaktiv modeli: tajribaga tayyorlanish va natijani tekshirish uchun.") + f"<h3>PhET simulyatorlari</h3>{phet_list(b['bob'])}"),
-         sec("savollar", 8, "Nazorat savollari", ul(b["questions"], True) if b.get("questions") else todo("5–6 ta nazorat savoli.")),
-         sec("xavfsizlik", 9, "Xavfsizlik texnikasi", ul(SAFETY[AREA_OF[b["bob"]]] + ["Laboratoriyada ovqatlanish va ruxsatsiz asbobni yoqish taqiqlanadi."])),
-         sec("hisobot", 10, "Hisobot tarkibi", ul(["Ish nomi, maqsadi, asbob va jihozlar", "Qurilma sxemasi va hisoblash formulasi", "O‘lchash natijalari jadvali (birliklari bilan)", "Hisoblash va xatolik; natija \\(x=\\bar x\\pm\\Delta x\\) ko‘rinishida", "Grafik (zarur bo‘lsa) va xulosa"], True))]
-    prev = (f"lab{n-1}.html", f"{n-1}-laboratoriya") if n > 1 else ("laboratoriya.html", "Laboratoriyaga kirish")
-    nxt = (f"lab{n+1}.html", f"{n+1}-laboratoriya") if n < len(LABS) else ("standartlar.html", "Xalqaro standartlar")
-    chips = [("c", f"L{n}"), ("v", f"{BOB[b['bob']][0]}. {BOB[b['bob']][1]}"), ("a", f"Mavzu: §{mav}")]
-    body = (head(f"{n}-laboratoriya ishi: {strip_tags(b['title'])}", strip_tags(b["goal"])[:160]) + header("index.html#laboratoriya") + '<main id="main">'
-            + hero([("index.html", "Bosh sahifa"), ("index.html#laboratoriya", "Laboratoriya"), ("", f"L{n}")], f"{n}-laboratoriya ishi", b["title"], "", chips, read="maqsad,nazariy,tartib")
-            + doc(toc, S, pager(prev, nxt)) + "</main>" + footer())
-    write(f"lab{n}.html", body)
-
-
 def lab_intro_page():
-    toc = [("xavfsizlik", "Xavfsizlik qoidalari"), ("olchash", "O‘lchash va asboblar"), ("xatolik", "O‘lchash xatoliklari"), ("grafik", "Grafik qurish"), ("hisobot", "Hisobot talablari")]
-    S = [sec("xavfsizlik", 1, "Laboratoriyada xavfsizlik qoidalari", ul(SAFETY["mex"][:1] + SAFETY["issiq"][:1] + SAFETY["elektr"][:2])),
-         sec("olchash", 2, "Fizik kattaliklarni o‘lchash va o‘lchov asboblari", todo("Asbobning o‘lchash chegarasi va bo‘linma qiymati; to‘g‘ri va bilvosita o‘lchash; smartfon sensorlari (Phyphox).")),
-         sec("xatolik", 3, "O‘lchash xatoliklari", todo("Absolyut va nisbiy xatolik, o‘rtacha qiymat, asbob xatoligi; natijani yozish qoidalari (maktab darajasida, GUM tavsiyalari asosida).")),
-         sec("grafik", 4, "Grafik qurish va natijani tahlil qilish", todo("O‘qlarni tanlash, nuqtalarni qo‘yish, eng yaxshi to‘g‘ri chiziq va qiyalikni aniqlash; Excel/GeoGebra bilan ishlash.")),
-         sec("hisobot", 5, "Hisobot talablari", ul(["Ish nomi va maqsadi", "Asbob va jihozlar", "Sxema va formulalar", "O‘lchash jadvali", "Hisoblash va xatolik", "Xulosa"], True))]
+    toc = [("xavfsizlik", "Xavfsizlik qoidalari"), ("ishlar", "Laboratoriya ishlari"), ("xatolik", "O‘lchash xatoliklari"), ("grafik", "Grafik qurish"), ("hisobot", "Hisobot talablari")]
+    S = [sec("xavfsizlik", 1, "Laboratoriyada xavfsizlik qoidalari", ul(SAFETY)),
+         sec("ishlar", 2, "Darslikdagi laboratoriya ishlari", ul([f'<a href="mavzu{m["n"]}.html">§{m["n"]}. {m["title"]}</a>' for m in LABS])),
+         sec("xatolik", 3, "O‘lchash xatoliklari", ul(["<b>Absolyut xatolik</b> \\(\\Delta x=|x_i-\\bar x|\\); o‘rtacha absolyut xatolik — barcha o‘lchashlar bo‘yicha o‘rtacha.", "<b>Nisbiy xatolik</b> \\(\\varepsilon=\\Delta x/\\bar x\\cdot100\\%\\).", "<b>Asbob xatoligi</b> — odatda bo‘linma qiymatining yarmi.", "Natija \\(x=\\bar x\\pm\\Delta x\\) ko‘rinishida, birligi bilan yoziladi."])),
+         sec("grafik", 4, "Grafik qurish va natijani tahlil qilish", ul(["O‘qlarga kattalik nomi va birligini yozing; masshtabni nuqtalar maydonni to‘ldiradigan qilib tanlang.", "Nuqtalar orasidan eng yaxshi to‘g‘ri chiziq (yoki egri chiziq) o‘tkazing; qiyalikni chiziqdagi ikki uzoq nuqta bo‘yicha toping.", "Grafikni Excel, Google Sheets yoki GeoGebra’da ham qurish mumkin."])),
+         sec("hisobot", 5, "Hisobot talablari", ul(["Ish nomi va maqsadi", "Asbob va jihozlar", "Sxema va formulalar", "O‘lchash jadvali (birliklari bilan)", "Hisoblash va xatolik", "Xulosa"], True))]
     body = (head("Laboratoriya ishlariga kirish", "Xavfsizlik, o‘lchash xatoliklari, grafik va hisobot talablari") + header("index.html#laboratoriya") + '<main id="main">'
-            + hero([("index.html", "Bosh sahifa"), ("index.html#laboratoriya", "Laboratoriya"), ("", "Kirish")], f"Laboratoriya praktikumi · {len(LABS)} ta ish", "Laboratoriya ishlariga kirish", "Xavfsizlik qoidalari, o‘lchash va xatoliklar, grafik qurish va hisobot talablari.", [("c", f"{len(LABS)} ta ish")], read="xavfsizlik")
-            + doc(toc, S, pager((f"mavzu{NM}.html", f"{NM}-mavzu"), ("lab1.html", "1-laboratoriya ishi"))) + "</main>" + footer())
+            + hero([("index.html", "Bosh sahifa"), ("index.html#laboratoriya", "Laboratoriya"), ("", "Kirish")], f"Laboratoriya praktikumi · {len(LABS)} ta ish", "Laboratoriya ishlariga kirish", "Xavfsizlik qoidalari, o‘lchash xatoliklari, grafik qurish va hisobot talablari.", [("c", f"{len(LABS)} ta ish")], read="xavfsizlik")
+            + doc(toc, S, pager((f"mavzu{NM}.html", f"{NM}-mavzu"), (f"mavzu{LABS[0]['n']}.html", "1-laboratoriya ishi"))) + "</main>" + footer())
     write("laboratoriya.html", body)
 
 
@@ -178,10 +243,10 @@ def index_page():
     mods = ""
     for r, name, k, intl, _ in BOBLAR:
         ms = [m for m in MAVZULAR if m["bob"] == k]
-        cards = "".join(card_link(f"mavzu{m['n']}.html", f"§{m['n']}", m["title"], "") for m in ms)
+        cards = "".join(card_link(f"mavzu{m['n']}.html", f"§{m['n']}" + (" · Lab" if m["lab"] else "") + (" · Video" if m["n"] in VIDEO else ""), m["title"], goal_of(m["n"])) for m in ms)
         mods += f'<h3 class="mod-h" style="margin:1.6rem 0 .8rem">{r}. {name} <span class="muted" style="font-weight:500;font-size:.9rem">· §{ms[0]["n"]}–§{ms[-1]["n"]}</span></h3><div class="grid grid-3">{cards}</div>'
     lab_cards = card_link("laboratoriya.html", "Kirish", "Xavfsizlik, o‘lchash va xatoliklar", "Laboratoriya ishlaridan oldin o‘qiladi: xatoliklar, grafik, hisobot.")
-    lab_cards += "".join(card_link(f"lab{b['n']}.html", f"L{b['n']}", b["title"], f"{BOB[b['bob']][1]} · §{b['mav']}") for b in LABS)
+    lab_cards += "".join(card_link(f"mavzu{b['n']}.html", f"§{b['n']}", b["title"], BOB[b['bob']][1]) for b in LABS)
     steps = [("1", "Motivatsiya", "Muammoli savol yoki qisqa tajriba bilan mavzuga qiziqish uyg‘otish."),
              ("2", "Nazariya", "Asosiy qonunlar, formulalar va SI birliklari; qo‘llanish chegaralari."),
              ("3", "Interaktiv model", "Bashorat qil → kuzat → tushuntir: parametrni o‘zgartirib, qonunni sinab ko‘rish."),
@@ -190,9 +255,9 @@ def index_page():
              ("6", "STEAM va loyiha", "Fizikaning hayot va texnikadagi qo‘llanilishi; kichik tadqiqot loyihalari.")]
     st = "".join(f'<article class="card"><span class="badge">QADAM {a}</span><h3>{b}</h3><p class="muted">{c}</p></article>' for a, b, c in steps)
     feats = [("lec", "#mavzular", "01", f"{NM} ta mavzu", f"{len(BOBLAR)} bob: nazariya, ishlangan misollar, ovozli o‘qish va test."),
-             ("lab", "#laboratoriya", "02", f"{len(LABS)} ta laboratoriya ishi", "Tartib, o‘lchash jadvali, xatolik hisobi va nazorat savollari."),
+             ("lab", "#laboratoriya", "02", f"{len(LABS)} ta laboratoriya ishi", "Asboblar, ish tartibi, o‘lchash jadvali, xatolik hisobi va virtual laboratoriya."),
              ("mt", "standartlar.html", "03", "Xalqaro standartlar", "Cambridge, IB DP, NGSS va PISA ilmiy savodxonlik mezonlariga muvofiqlik."),
-             ("sim", "#modellar", "04", "Interaktiv modellar", "PhET virtual laboratoriyalari va darslikning o‘z modellari.")]
+             ("sim", "#mavzular", "04", f"{len(DARS)} ta interaktiv dars", "Simulyatsiya, VR laboratoriya, 3D video, test, o‘yinlar va reyting.")]
     fc = "".join(f'<a class="card feat" href="{h}"><span class="feat-ic">{FEAT_IC[i]}</span><div class="feat-head"><div class="feat-n">{n}</div><h3>{t}</h3></div><p>{d}</p></a>' for i, h, n, t, d in feats)
     phet_all = []
     for _, name, k, _, ph in BOBLAR:
@@ -212,8 +277,8 @@ def index_page():
 </div></div></section>
 <section id="model" class="section"><div class="container"><div class="section-head"><div class="eyebrow">O‘quv modeli</div><h2>Har bir mavzu bo‘yicha olti qadam</h2><p class="muted">Nazariya, interaktiv model, masala va laboratoriya tajribasi bitta o‘quv sikliga birlashtirilgan.</p></div><div class="grid grid-3">{st}</div></div></section>
 <section id="mavzular" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Mavzular</div><h2>{NM} ta mavzu — {len(BOBLAR)} bob</h2><p class="muted">Har bir mavzu sahifasida “Tinglash” tugmasi bor: matn tabiiy o‘zbekcha ovozda o‘qiladi.</p></div>{mods}</div></section>
-<section id="laboratoriya" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Laboratoriya ishlari</div><h2>{len(LABS)} ta laboratoriya ishi</h2><p class="muted">Har birida maqsad, asbob-jihozlar, bajarish tartibi, o‘lchash jadvali, xatolik hisobi va nazorat savollari.</p></div><div class="grid grid-3">{lab_cards}</div></div></section>
-<section id="modellar" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Interaktiv modellar</div><h2>Virtual laboratoriyalar</h2><p class="muted">Kolorado universitetining bepul PhET simulyatorlari; darslikning o‘z 3D modellari bosqichma-bosqich qo‘shiladi.</p></div><div class="grid grid-3">{phet_cards}</div></div></section>
+<section id="laboratoriya" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Laboratoriya ishlari</div><h2>{len(LABS)} ta laboratoriya ishi</h2><p class="muted">Har birida maqsad, asbob-jihozlar, bajarish tartibi, o‘lchash jadvali, xatolik hisobi, virtual laboratoriya va nazorat savollari.</p></div><div class="grid grid-3">{lab_cards}</div></div></section>
+<section id="modellar" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Interaktiv modellar</div><h2>Virtual laboratoriyalar</h2><p class="muted">Har bir mavzuning interaktiv darsidagi simulyatsiya va VR laboratoriyalarga qo‘shimcha — Kolorado universitetining bepul PhET simulyatorlari.</p></div><div class="grid grid-3">{phet_cards}</div></div></section>
 <section id="ai-lab" class="section"><div class="container"><div class="section-head"><div class="eyebrow">Sun’iy intellekt</div><h2>Prompt generatori</h2><p class="muted">Mavzu va rolni tanlang — tekshiruv qoidalari kiritilgan tayyor prompt hosil bo‘ladi.</p></div><div class="grid grid-2"><div class="card"><label class="control">Mavzu<select id="p-topic">{''.join(f'<option>{strip_tags(m["title"])}</option>' for m in MAVZULAR)}</select></label><label class="control" style="margin-top:.8rem">Daraja<select id="p-level"><option>Boshlang‘ich</option><option selected>O‘rta</option><option>Ilg‘or</option></select></label><label class="control" style="margin-top:.8rem">Rol<select id="p-role"><option value="student">o‘quvchi</option><option value="teacher">o‘qituvchi</option></select></label><button class="primary" id="gen-prompt" style="margin-top:1rem" type="button">Prompt yaratish</button></div><div class="card"><div class="prompt-box"><button class="secondary copy" type="button" data-copy="p-out">Nusxalash</button><pre id="p-out">Prompt shu yerda ko‘rinadi…</pre></div></div></div></div></section>
 <section id="muallif" class="section"><div class="container"><div class="card author-card" style="grid-template-columns:260px minmax(0,1fr)"><img class="author-photo" src="img/muallif.webp" alt="{AUTHOR} — muallif surati" width="293" height="219" loading="lazy" style="aspect-ratio:auto;object-fit:contain"><div class="author-info"><div class="eyebrow">Muallif</div><h2>{AUTHOR}</h2><p class="author-role">Fizika va astronomiya kafedrasi v.v.b. dotsenti, PhD</p><p class="muted">Qo‘qon davlat universiteti. «Umumiy fizika» interaktiv elektron darsligi muallifi.</p></div></div></div></section>
 </main>""" + footer()
@@ -226,8 +291,8 @@ def annot_page():
     mund = ""
     for r, name, k, _, _ in BOBLAR:
         mund += f"<h3>{r}. {name}</h3>" + ul([f'<a href="mavzu{m["n"]}.html">§{m["n"]}. {m["title"]}</a>' for m in MAVZULAR if m["bob"] == k])
-    mund += "<h3>Laboratoriya ishlari</h3>" + ul(['<a href="laboratoriya.html">Laboratoriya ishlariga kirish</a>'] + [f'<a href="lab{b["n"]}.html">{b["n"]}. {b["title"]}</a>' for b in LABS])
-    S = [sec("ann", 1, "Annotatsiya", f"<p>Elektron darslik umumta’lim maktablarining 10-sinf o‘quvchilari uchun mo‘ljallangan va fizika kursining {len(BOBLAR)} bobini — kinematika, dinamika, saqlanish qonunlari, statika va gidrostatika, molekulyar-kinetik nazariya, termodinamika, elektrostatika va o‘zgarmas elektr tokini — {NM} ta mavzu va {len(LABS)} ta laboratoriya ishi asosida bayon etadi. Mazmun O‘zbekiston umumiy o‘rta ta’lim fizika dasturi hamda xalqaro dasturlar (Cambridge International, IB Diploma Programme, NGSS) va PISA ilmiy savodxonlik mezonlariga muvofiqlashtirilgan.</p>"),
+    mund += "<h3>Laboratoriya ishlari</h3>" + ul(['<a href="laboratoriya.html">Laboratoriya ishlariga kirish</a>'] + [f'<a href="mavzu{b["n"]}.html">§{b["n"]}. {b["title"]}</a>' for b in LABS])
+    S = [sec("ann", 1, "Annotatsiya", f"<p>Elektron darslik umumta’lim maktablarining 10-sinf o‘quvchilari uchun mo‘ljallangan va fizika kursining {len(BOBLAR)} bobini — {", ".join(b[1].lower() for b in BOBLAR)} — {NM} ta mavzu va {len(LABS)} ta laboratoriya ishi asosida bayon etadi. {len(DARS)} ta mavzuda simulyatsiya, VR laboratoriya, 3D video, test va o‘yinlardan iborat to‘liq interaktiv dars bor. Mazmun O‘zbekiston umumiy o‘rta ta’lim fizika dasturi hamda xalqaro dasturlar (Cambridge International, IB Diploma Programme, NGSS) va PISA ilmiy savodxonlik mezonlariga muvofiqlashtirilgan.</p>"),
          sec("tuzilma", 2, "Darslik tuzilishi", "<p>Har bir mavzu sahifasi bir xil tuzilishga ega:</p>" + ul(["Maqsad va o‘lchanadigan natijalar («Men … bilaman / qila olaman»)", "Tayanch tushunchalar", "Nazariy qism (formulalar KaTeX bilan)", "Ishlangan misollar", "Interaktiv model va PhET virtual laboratoriyasi", "Fizika hayotda va texnikada (STEAM)", "Tipik xato tushunchalar", "Nazorat testi (o‘z-o‘zini tekshirish)", "Uch darajadagi savol va masalalar", "Manbalar va o‘qituvchi uchun dars rejasi"], True) + "<p>Laboratoriya ishi sahifasi: maqsad, jihozlar, nazariy asos, bajarish tartibi, o‘lchash jadvali, xatolik hisobi, virtual tajriba, nazorat savollari, xavfsizlik va hisobot.</p>"),
          sec("mund", 3, "Mundarija", mund),
          sec("foyd", 4, "Foydalanish tavsiyalari", ul(["<b>O‘quvchiga:</b> mavzuni tartib bilan o‘qing yoki tinglang; misolni yechimni ochmasdan avval o‘zingiz yeching; modelda bashorat qiling, keyin tekshiring; testni oxirida bajaring.", "<b>Tinglash:</b> sarlavha yonidagi “Tinglash” tugmasi matnni o‘zbekcha ovozda o‘qiydi.", "<b>Til:</b> yuqoridagi UZ / RU / EN tugmalari sahifani tarjima qiladi; kun/tun rejimi ko‘zni charchatmaydi."]))]
@@ -274,33 +339,43 @@ def teacher_page():
 
 
 GLOSS = [
-    ("Tezlik", "Скорость", "Velocity", "Ko‘chishning shu ko‘chish sodir bo‘lgan vaqtga nisbati; vektor kattalik, birligi m/s.", 3),
-    ("Tezlanish", "Ускорение", "Acceleration", "Tezlik o‘zgarishining shu o‘zgarish sodir bo‘lgan vaqtga nisbati; birligi m/s².", 4),
-    ("Ko‘chish", "Перемещение", "Displacement", "Jismning boshlang‘ich vaziyatidan oxirgi vaziyatiga yo‘nalgan vektor.", 2),
-    ("Kuch", "Сила", "Force", "Jismlarning o‘zaro ta’sir o‘lchovi; birligi nyuton (N).", 10),
-    ("Massa", "Масса", "Mass", "Jismning inertlik va gravitatsion xossalari o‘lchovi; birligi kg.", 10),
+    ("Tezlik", "Скорость", "Velocity", "Ko‘chishning shu ko‘chish sodir bo‘lgan vaqtga nisbati; vektor kattalik, birligi m/s.", 1),
+    ("Tezlanish", "Ускорение", "Acceleration", "Tezlik o‘zgarishining shu o‘zgarish sodir bo‘lgan vaqtga nisbati; birligi m/s².", 3),
+    ("Ko‘chish", "Перемещение", "Displacement", "Jismning boshlang‘ich vaziyatidan oxirgi vaziyatiga yo‘nalgan vektor.", 1),
+    ("Kuch", "Сила", "Force", "Jismlarning o‘zaro ta’sir o‘lchovi; birligi nyuton (N).", 9),
+    ("Massa", "Масса", "Mass", "Jismning inertlik va gravitatsion xossalari o‘lchovi; birligi kg.", 9),
     ("Impuls", "Импульс", "Momentum", "Massaning tezlikka ko‘paytmasi, \\(\\vec p=m\\vec v\\).", 16),
-    ("Energiya", "Энергия", "Energy", "Jismning ish bajarish qobiliyatini tavsiflovchi kattalik; birligi joul (J).", 19),
-    ("Quvvat", "Мощность", "Power", "Bajarilgan ishning vaqtga nisbati; birligi vatt (W).", 18),
-    ("Kuch momenti", "Момент силы", "Torque", "Kuchning shu kuch yelkasiga ko‘paytmasi; birligi N·m.", 21),
-    ("Bosim", "Давление", "Pressure", "Sirtga perpendikulyar ta’sir etuvchi kuchning yuzaga nisbati; birligi paskal (Pa).", 23),
-    ("Modda miqdori", "Количество вещества", "Amount of substance", "Moddadagi zarralar sonining Avogadro soniga nisbati; birligi mol.", 26),
-    ("Temperatura", "Температура", "Temperature", "Jismning issiqlik holatini tavsiflovchi kattalik; SI birligi kelvin (K).", 29),
-    ("Ichki energiya", "Внутренняя энергия", "Internal energy", "Jism zarralarining kinetik va o‘zaro ta’sir potensial energiyalari yig‘indisi.", 32),
-    ("Elektr zaryad", "Электрический заряд", "Electric charge", "Zarralarning elektromagnit ta’sirlashuvini tavsiflovchi kattalik; birligi kulon (C).", 39),
-    ("Maydon kuchlanganligi", "Напряжённость поля", "Electric field strength", "Sinov zaryadiga ta’sir etuvchi kuchning shu zaryadga nisbati; birligi N/C (V/m).", 41),
-    ("Elektr sig‘imi", "Электроёмкость", "Capacitance", "O‘tkazgich zaryadining uning potensialiga nisbati; birligi farad (F).", 44),
-    ("Tok kuchi", "Сила тока", "Electric current", "O‘tkazgich ko‘ndalang kesimidan vaqt birligida o‘tgan zaryad; birligi amper (A).", 45),
-    ("Qarshilik", "Сопротивление", "Resistance", "O‘tkazgichning elektr tokiga qarshilik ko‘rsatish xossasi; birligi om (Ω).", 46),
-    ("Elektr yurituvchi kuch", "Электродвижущая сила", "Electromotive force", "Chet kuchlarning zaryadni ko‘chirishda bajargan ishining zaryadga nisbati; birligi volt (V).", 49),
+    ("Energiya", "Энергия", "Energy", "Jismning ish bajarish qobiliyatini tavsiflovchi kattalik; birligi joul (J).", 14),
+    ("Quvvat", "Мощность", "Power", "Bajarilgan ishning vaqtga nisbati; birligi vatt (W).", 14),
+    ("Kuch momenti", "Момент силы", "Torque", "Kuchning shu kuch yelkasiga ko‘paytmasi; birligi N·m.", 17),
+    ("Bosim", "Давление", "Pressure", "Sirtga perpendikulyar ta’sir etuvchi kuchning yuzaga nisbati; birligi paskal (Pa).", 20),
+    ("Ichki energiya", "Внутренняя энергия", "Internal energy", "Jism zarralarining kinetik va o‘zaro ta’sir potensial energiyalari yig‘indisi.", 27),
+    ("Elektr zaryad", "Электрический заряд", "Electric charge", "Zarralarning elektromagnit ta’sirlashuvini tavsiflovchi kattalik; birligi kulon (C).", 30),
+    ("Maydon kuchlanganligi", "Напряжённость поля", "Electric field strength", "Sinov zaryadiga ta’sir etuvchi kuchning shu zaryadga nisbati; birligi N/C (V/m).", 30),
+    ("Elektr sig‘imi", "Электроёмкость", "Capacitance", "O‘tkazgich zaryadining uning potensialiga nisbati; birligi farad (F).", 34),
+    ("Tok kuchi", "Сила тока", "Electric current", "O‘tkazgich ko‘ndalang kesimidan vaqt birligida o‘tgan zaryad; birligi amper (A).", 36),
+    ("Qarshilik", "Сопротивление", "Resistance", "O‘tkazgichning elektr tokiga qarshilik ko‘rsatish xossasi; birligi om (Ω).", 35),
+    ("Elektr yurituvchi kuch", "Электродвижущая сила", "Electromotive force", "Chet kuchlarning zaryadni ko‘chirishda bajargan ishining zaryadga nisbati; birligi volt (V).", 37),
 ]
 
 
 def gloss_page():
+    """Asosiy atamalar (uz–ru–en) va interaktiv darslar kutubxonasidagi lug‘atlar."""
     rows = "".join(f'<tr class="g-row"><td><b>{u}</b></td><td><span lang="ru">{r}</span></td><td><i lang="en">{e}</i></td><td>{d}</td><td><a href="mavzu{m}.html">§{m}</a></td></tr>' for u, r, e, d, m in sorted(GLOSS, key=lambda x: x[0].lower()))
-    body = f'<input class="search" type="text" placeholder="Atama qidirish (o‘zbekcha, ruscha yoki inglizcha)…" data-filter=".g-row" data-count="g-count" aria-label="Atama qidirish"><p class="muted" id="g-count">{len(GLOSS)} ta natija</p><div class="tw"><table class="t"><thead><tr><th>Atama</th><th>Русский</th><th>English</th><th>Ta’rif</th><th>Mavzu</th></tr></thead><tbody>{rows}</tbody></table></div>'
+    seen, extra = {g[0].lower() for g in GLOSS}, []
+    for n in sorted(DARS):
+        for _, title, items in DARS[n].get("LB") or []:
+            if "lug" not in title.lower():
+                continue
+            for it in items:
+                t, _, d = it.partition(" — ")
+                if d and t.lower() not in seen:
+                    seen.add(t.lower()); extra.append((t, d, n))
+    rows += "".join(f'<tr class="g-row"><td><b>{t}</b></td><td></td><td></td><td>{d}</td><td><a href="mavzu{n}.html">§{n}</a></td></tr>' for t, d, n in sorted(extra, key=lambda x: x[0].lower()))
+    total = len(GLOSS) + len(extra)
+    body = f'<input class="search" type="text" placeholder="Atama qidirish (o‘zbekcha, ruscha yoki inglizcha)…" data-filter=".g-row" data-count="g-count" aria-label="Atama qidirish"><p class="muted" id="g-count">{total} ta natija</p><div class="tw"><table class="t"><thead><tr><th>Atama</th><th>Русский</th><th>English</th><th>Ta’rif</th><th>Mavzu</th></tr></thead><tbody>{rows}</tbody></table></div>'
     html = (head("Atamalar lug‘ati", "10-sinf fizika atamalari: o‘zbekcha–ruscha–inglizcha lug‘at") + header("glossariy.html") + '<main id="main">'
-            + hero([("index.html", "Bosh sahifa"), ("", "Lug‘at")], "Ilova", "Atamalar lug‘ati", "O‘zbekcha atama, ruscha va inglizcha muqobili, qisqa ta’rif va u o‘rganiladigan mavzu.", [("c", f"{len(GLOSS)} atama")])
+            + hero([("index.html", "Bosh sahifa"), ("", "Lug‘at")], "Ilova", "Atamalar lug‘ati", "Asosiy atamalarning ruscha va inglizcha muqobili hamda har bir mavzuning qisqacha lug‘ati.", [("c", f"{total} atama")])
             + f'<div class="container" style="padding:2rem 0 3rem"><section class="doc-sec">{body}</section></div></main>' + footer())
     write("glossariy.html", html)
 
@@ -314,11 +389,10 @@ def notfound():
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     assert [m["n"] for m in MAVZULAR] == list(range(1, NM + 1)), "mavzular 1..N tartibda bo‘lishi kerak"
-    assert [b["n"] for b in LABS] == list(range(1, len(LABS) + 1)), "laboratoriya ishlari 1..N tartibda bo‘lishi kerak"
-    assert all(m["bob"] in BOB for m in MAVZULAR) and all(b["mav"] in MAV and b["bob"] == MAV[b["mav"]]["bob"] for b in LABS), "bob/mavzu havolasi noto‘g‘ri"
+    assert all(m["bob"] in BOB for m in MAVZULAR), "bob kaliti noto‘g‘ri"
+    assert all(n in DARS or n in REJA for n in MAV), "har bir mavzuning mazmuni (darslar.json yoki reja.json) bo‘lishi kerak"
+    assert all(REJA[n] in REJA_D for n in REJA) and all(os.path.exists(os.path.join(OUT, f"video/mavzu{n}.mp4")) for n in VIDEO)
     for M in MAVZULAR:
         mavzu_page(M)
-    for b in LABS:
-        lab_page(b)
     lab_intro_page(); index_page(); annot_page(); standards_page(); teacher_page(); gloss_page(); notfound()
     print("OK:", NM, "mavzu,", len(LABS), "laboratoriya ishi ->", os.path.abspath(OUT))

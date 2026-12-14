@@ -40,7 +40,7 @@ def ids_of(path: Path):
 
 
 def main():
-    pages = sorted(p for p in ROOT.rglob("*.html") if not p.name.startswith("_") and "vendor" not in p.parts and ".git" not in p.parts)
+    pages = sorted(p for p in ROOT.rglob("*.html") if not p.name.startswith("_") and "vendor" not in p.parts and "darslar" not in p.parts and ".git" not in p.parts)  # darslar/ — mustaqil ilovalar, havolalari JS ichida
     bad, checked = [], 0
     for page in pages:
         txt = page.read_text(encoding="utf-8", errors="replace")

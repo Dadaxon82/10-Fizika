@@ -1,0 +1,613 @@
+[
+ {
+  "t": "Suyuqliklarda elektr toki",
+  "k": "Elektrolit",
+  "s": "elec",
+  "f": "Dissotsiatsiya: molekula → ionlar",
+  "th": [
+   "Elektrolit — eritma yoki suyuqlik; molekulalar ionlarga ajraladi (dissotsiatsiya).",
+   "Ionlar maydonda harakatlanib tok hosil qiladi.",
+   "Katodga musbat, anodga manfiy ionlar boradi."
+  ],
+  "y": "Elektroliz tajribasi",
+  "m": "Savol-javob",
+  "u": "Elektrolitga 3 misol",
+  "q": [
+   [
+    "Elektrolitda tok tashuvchilar",
+    "neytral atomlar|ionlar|faqat elektronlar",
+    1
+   ],
+   [
+    "Katodga boradi",
+    "musbat ionlar|manfiy ionlar|elektronlar",
+    0
+   ],
+   [
+    "Elektrolit harorati ortsa R",
+    "ortadi|o‘zgarmaydi|kamayadi",
+    2
+   ],
+   [
+    "Distillangan suv",
+    "faqat qizdirilganda|deyarli tok o‘tkazmaydi|yaxshi o‘tkazadi",
+    1
+   ]
+  ],
+  "cq": 2,
+  "n": 44,
+  "x": {
+   "key": "Elektrolit, dissotsiatsiya, anod, katod, ion.",
+   "life": "Akkumulator, galvanik qoplama.",
+   "ex": [
+    "Cu²⁺ ionining zaryadi 2e (e=1,6·10⁻¹⁹ C). q=?",
+    "q=3,2·10⁻¹⁹ C."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Faradeyning birinchi va ikkinchi qonuni",
+  "k": "m = kIt",
+  "s": "elec",
+  "f": "m = k·I·t ; k = M/(F·n)",
+  "th": [
+   "Faradeyning 1-qonuni: m=k·q=k·I·t.",
+   "2-qonun: k=M/(F·n), F=96500 C/mol.",
+   "Elektrokimyoviy ekvivalent k — moddaga xos."
+  ],
+  "y": "Qonunlarni keltirib chiqarish",
+  "m": "Masalalar",
+  "u": "2 ta masala",
+  "q": [
+   [
+    "Faradeyning 1-qonuni",
+    "m=kIt|m=k/(It)|m=I/(kt)",
+    0
+   ],
+   [
+    "I 2 marta oshsa m",
+    "2 marta kamayadi|o‘zgarmaydi|2 marta ortadi",
+    2
+   ],
+   [
+    "F=",
+    "6·10²³|96500 C/mol|9,8 C/mol",
+    1
+   ],
+   [
+    "Faradey qonuni bo‘yicha m ning t ga bog‘liqligi",
+    "to‘g‘ri proporsional|teskari proporsional|bog‘liq emas",
+    0
+   ]
+  ],
+  "cq": 2,
+  "n": 45,
+  "x": {
+   "key": "Elektrokimyoviy ekvivalent k, molyar massa, valentlik, Faradey soni.",
+   "life": "Metallni nikel yoki xrom bilan qoplash.",
+   "ex": [
+    "k=0,33 mg/C, I=2 A, t=100 s. m=?",
+    "m=kIt=0,33·2·100=66 mg."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Elektrolizdan turmushda va texnikada foydalanish",
+  "k": "Galvanostegiya",
+  "s": "elec",
+  "f": "m=kIt ; h = m/(ρ·S)",
+  "th": [
+   "Galvanostegiya — buyum sirtini metall bilan qoplash.",
+   "Galvanoplastika — relyefli nusxa olish.",
+   "Rafinatsiya — metallni tozalash; alyuminiy olish."
+  ],
+  "y": "Qo‘llanish sohalari",
+  "m": "Misollar",
+  "u": "Elektroliz qo‘llanishi haqida qisqa referat",
+  "q": [
+   [
+    "Galvanostegiya —",
+    "tok o‘lchash|metall bilan qoplash|metallni eritish",
+    1
+   ],
+   [
+    "Qoplanadigan buyum",
+    "katod bo‘ladi|anod bo‘ladi|ulanmaydi",
+    0
+   ],
+   [
+    "Alyuminiy olinadi",
+    "isitish bilan|siqish bilan|elektroliz bilan",
+    2
+   ],
+   [
+    "Rafinatsiya maqsadi",
+    "tokni oshirish|metallni tozalash|buyumni bo‘yash",
+    1
+   ]
+  ],
+  "cq": 2,
+  "n": 47,
+  "x": {
+   "key": "Galvanostegiya, galvanoplastika, rafinatsiya, qoplama.",
+   "life": "Nikel va xrom qoplama, zargarlik, mis tozalash.",
+   "ex": [
+    "m=89 mg mis (ρ=8900 kg/m³), S=10 sm². h=?",
+    "h=m/(ρS)=89·10⁻⁶/(8900·10⁻³)=10⁻⁵ m=10 μm."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Gazlarda elektr toki. Vakuumda elektr toki",
+  "k": "Gaz razryadi",
+  "s": "gas",
+  "f": "Ionlanish → razryad",
+  "th": [
+   "Gaz odatda dielektrik; ionlanganda tok o‘tkazadi.",
+   "Mustaqil razryadlar: uchqun, toj, yoy, yog‘du.",
+   "Vakuumda tok termoelektron emissiya (qizigan katod) tufayli hosil bo‘ladi."
+  ],
+  "y": "Razryad turlari, vakuumli diod",
+  "m": "Misollar",
+  "u": "Razryad turlariga misol",
+  "q": [
+   [
+    "Gaz tok o‘tkazishi uchun",
+    "sovitilishi kerak|siqilishi kerak|ionlanishi kerak",
+    2
+   ],
+   [
+    "Chaqmoq — bu",
+    "yog‘du razryadi|uchqun razryad|yoy razryadi",
+    1
+   ],
+   [
+    "Vakuumda tok hosil bo‘ladi",
+    "termoelektron emissiya bilan|ionlar bilan|kovaklar bilan",
+    0
+   ],
+   [
+    "Neon reklama ishlaydi",
+    "yoy razryadida|uchqunda|yog‘du razryadida",
+    2
+   ]
+  ],
+  "cq": 2,
+  "n": 49,
+  "x": {
+   "key": "Ionlanish, razryad, termoelektron emissiya, vakuum.",
+   "life": "Chaqmoq, neon reklama, lyuminessent lampa, kineskop.",
+   "ex": [
+    "Elektron U=100 V da tezlashdi. A=eU=?",
+    "A=1,6·10⁻¹⁹·100=1,6·10⁻¹⁷ J."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Magnit maydon induksiyasi. Tokli o‘tkazgichlarning magnit maydoni",
+  "k": "B, Ersted tajribasi",
+  "s": "wire",
+  "f": "B = μ₀I/(2πr) ; B = F/(I·L)",
+  "th": [
+   "Magnit maydonni harakatlanuvchi zaryadlar (tok) hosil qiladi; Ersted tajribasi (1820).",
+   "B — magnit induksiya vektori, birligi tesla (T). Tok yo‘nalishi bo‘yicha — parma qoidasi.",
+   "To‘g‘ri tok maydon chizig‘i — konsentrik aylanalar: B=μ₀I/2πr."
+  ],
+  "y": "Ersted tajribasi, parma qoidasi",
+  "m": "Parma qoidasi bilan yo‘nalish topish",
+  "u": "μ₀=4π·10⁻⁷ ni yodlang; 2 ta masala",
+  "q": [
+   [
+    "Magnit induksiya birligi",
+    "amper|tesla|veber",
+    1
+   ],
+   [
+    "Tok hosil qilgan maydon chizig‘i",
+    "tokni o‘rab olgan yopiq aylana|tok bo‘ylab to‘g‘ri chiziq|nuqta",
+    0
+   ],
+   [
+    "I 2 marta oshsa B",
+    "2 marta kamayadi|o‘zgarmaydi|2 marta ortadi",
+    2
+   ],
+   [
+    "Solenoid ichida maydon",
+    "aylanasimon|bir jinsli|nolga teng",
+    1
+   ]
+  ],
+  "cq": 3,
+  "n": 55,
+  "x": {
+   "key": "B, tesla, parma qoidasi, μ₀, magnit maydon chiziqlari.",
+   "life": "Elektromagnit kran, MRT, kompas.",
+   "ex": [
+    "I=10 A tokdan r=5 sm da B=? (μ₀=4π·10⁻⁷)",
+    "B=μ₀I/(2πr)=2·10⁻⁷·10/0,05=4·10⁻⁵ T."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Magnit maydonning tokli o‘tkazgichga ta’siri",
+  "k": "Amper kuchi",
+  "s": "force",
+  "f": "F = B·I·L·sinα",
+  "th": [
+   "Magnit maydon tokli o‘tkazgichga Amper kuchi bilan ta’sir qiladi.",
+   "F=BIL·sinα; yo‘nalishi chap qo‘l qoidasi bilan aniqlanadi.",
+   "α=90° da kuch maksimal, α=0° da nol."
+  ],
+  "y": "Chap qo‘l qoidasi, tajriba",
+  "m": "Kuch yo‘nalishi va miqdorini topish",
+  "u": "3 ta masala",
+  "q": [
+   [
+    "Amper kuchi yo‘nalishi qaysi qoida bilan?",
+    "chap qo‘l qoidasi|o‘ng qo‘l qoidasi|Lens qoidasi",
+    0
+   ],
+   [
+    "α=0° bo‘lsa F",
+    "maksimal|BIL/2|0",
+    2
+   ],
+   [
+    "I 2 marta oshsa F",
+    "o‘zgarmaydi|2 marta ortadi|2 marta kamayadi",
+    1
+   ],
+   [
+    "Tok bilan B parallel (α=0°) bo‘lsa F",
+    "0|maksimal|BIL",
+    0
+   ]
+  ],
+  "cq": 3,
+  "n": 56,
+  "x": {
+   "key": "Amper kuchi, chap qo‘l qoidasi, α burchak, B.",
+   "life": "Elektr dvigatel, karnay, o‘lchov asboblari.",
+   "ex": [
+    "B=0,4 T, I=5 A, L=0,2 m, α=90°. F=?",
+    "F=BIL=0,4·5·0,2=0,4 N."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Tokli o‘tkazgichlarning o‘zaro ta’siri",
+  "k": "Parallel toklar",
+  "s": "pair",
+  "f": "F/L = μ₀I₁I₂/(2πd)",
+  "th": [
+   "Parallel toklar: bir yo‘nalishli — tortishadi, qarama-qarshi — itarishadi.",
+   "Birlik uzunlikka kuch F/L=μ₀I₁I₂/(2πd).",
+   "1 A ta’rifi shu o‘zaro ta’sirga asoslangan."
+  ],
+  "y": "Amper tajribasi",
+  "m": "2 ta masala",
+  "u": "Masalalar",
+  "q": [
+   [
+    "Bir yo‘nalishli parallel toklar",
+    "itarishadi|ta’sirlashmaydi|tortishadi",
+    2
+   ],
+   [
+    "d 2 marta oshsa F/L",
+    "o‘zgarmaydi|2 marta kamayadi|4 marta kamayadi",
+    1
+   ],
+   [
+    "Qarama-qarshi toklar",
+    "itarishadi|tortishadi|ta’sirlashmaydi",
+    0
+   ],
+   [
+    "I₁ 2 marta oshsa F/L",
+    "4 marta ortadi|o‘zgarmaydi|2 marta ortadi",
+    2
+   ]
+  ],
+  "cq": 3,
+  "n": 57,
+  "x": {
+   "key": "Parallel toklar, F/L, masofa d, tortishish va itarilish.",
+   "life": "Qisqa tutashuvda kabellar orasida katta kuch paydo bo‘ladi.",
+   "ex": [
+    "I₁=I₂=10 A, d=0,1 m. F/L=?",
+    "F/L=2·10⁻⁷·100/0,1=2·10⁻⁴ N/m."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Tokli o‘tkazgichni magnit maydonda ko‘chirishda bajarilgan ish",
+  "k": "A = I·ΔΦ",
+  "s": "force",
+  "f": "A = F·s = B·I·L·s = I·ΔΦ",
+  "th": [
+   "Amper kuchi o‘tkazgichni ko‘chirsa ish bajaradi: A=F·s.",
+   "A=BILs=I·ΔΦ, bunda ΔΦ=B·L·s — magnit oqimi o‘zgarishi.",
+   "Elektr energiyasi mexanik energiyaga aylanadi."
+  ],
+  "y": "Formulani keltirib chiqarish",
+  "m": "2 ta masala",
+  "u": "Masalalar",
+  "q": [
+   [
+    "Magnit oqimi birligi",
+    "amper|veber|tesla",
+    1
+   ],
+   [
+    "A=",
+    "I·ΔΦ|I/ΔΦ|ΔΦ/I",
+    0
+   ],
+   [
+    "s 2 marta ortsa ish",
+    "2 marta kamayadi|o‘zgarmaydi|2 marta ortadi",
+    2
+   ],
+   [
+    "Φ=BS da S ortsa Φ",
+    "o‘zgarmaydi|ortadi|kamayadi",
+    1
+   ]
+  ],
+  "cq": 3,
+  "n": 58,
+  "x": {
+   "key": "Magnit oqimi Φ, veber, ish A=IΔΦ.",
+   "life": "Elektr dvigatel rotori ishi.",
+   "ex": [
+    "I=5 A, B=0,4 T, L=0,2 m, s=0,5 m. A=?",
+    "A=BILs=0,4·5·0,2·0,5=0,2 J."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Magnit maydonda zaryadning harakati",
+  "k": "Lorens kuchi",
+  "s": "lorentz",
+  "f": "F = q·v·B·sinα ; r = m·v/(q·B)",
+  "th": [
+   "Magnit maydonda harakatlanuvchi zaryadga Lorens kuchi ta’sir qiladi: F=qvB·sinα.",
+   "Kuch tezlikka perpendikulyar — ish bajarmaydi, tezlik kattaligi o‘zgarmaydi.",
+   "v⊥B bo‘lsa zaryad aylana bo‘ylab harakatlanadi: r=mv/(qB)."
+  ],
+  "y": "Lorens kuchi, aylanma harakat",
+  "m": "Masalalar",
+  "u": "2 ta masala",
+  "q": [
+   [
+    "Lorens kuchi ish",
+    "bajarmaydi|musbat ish bajaradi|manfiy ish bajaradi",
+    0
+   ],
+   [
+    "v⊥B bo‘lsa zaryad trayektoriyasi",
+    "to‘g‘ri chiziq|parabola|aylana",
+    2
+   ],
+   [
+    "B 2 marta oshsa r",
+    "o‘zgarmaydi|2 marta kamayadi|2 marta ortadi",
+    1
+   ],
+   [
+    "Lorens kuchi aylanma harakatda qanday rol o‘ynaydi?",
+    "markazga intilma kuch|tortishish|ishqalanish",
+    0
+   ]
+  ],
+  "cq": 3,
+  "n": 59,
+  "x": {
+   "key": "Lorens kuchi, aylanma harakat, radius r, davr T.",
+   "life": "Elektron-nurli trubka, qutb yog‘dulari, massa-spektrometr.",
+   "ex": [
+    "Elektron v=10⁶ m/s, B=1 mT. r=? (m=9,1·10⁻³¹, e=1,6·10⁻¹⁹)",
+    "r=mv/(eB)=9,1·10⁻³¹·10⁶/(1,6·10⁻¹⁹·10⁻³)≈5,7·10⁻³ m."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "O‘zgarmas tok elektr dvigateli",
+  "k": "Dvigatel",
+  "s": "motor",
+  "f": "M = B·I·S·sinα",
+  "th": [
+   "Dvigatel Amper kuchi ta’siridagi ramka aylanishiga asoslangan.",
+   "Kollektor ramkadagi tok yo‘nalishini har yarim aylanishda o‘zgartiradi.",
+   "Aylantiruvchi moment M=BIS·sinα; FIK η=Af/Ae·100 %."
+  ],
+  "y": "Dvigatel modeli, kollektor vazifasi",
+  "m": "FIK masalasi",
+  "u": "Dvigatel tuzilishini chizing",
+  "q": [
+   [
+    "Kollektor vazifasi",
+    "sovitish|tok yo‘nalishini o‘zgartirish|kuchlanishni oshirish",
+    1
+   ],
+   [
+    "α=0° da moment",
+    "0|maksimal|BIS/2",
+    0
+   ],
+   [
+    "I 2 marta oshsa M",
+    "2 marta kamayadi|o‘zgarmaydi|2 marta ortadi",
+    2
+   ],
+   [
+    "Dvigatel FIK η=",
+    "Af·Ae|Af/Ae·100 %|Ae/Af",
+    1
+   ]
+  ],
+  "cq": 3,
+  "n": 61,
+  "x": {
+   "key": "Rotor, stator, kollektor, aylantiruvchi moment, FIK.",
+   "life": "Elektromobil, kir yuvish mashinasi, hisoblagich.",
+   "ex": [
+    "B=0,2 T, I=5 A, S=0,01 m², α=90°. M=?",
+    "M=BIS=0,2·5·0,01=0,01 N·m."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Elektromagnit induksiya",
+  "k": "Faradey qonuni",
+  "s": "induct",
+  "f": "ε = −ΔΦ/Δt",
+  "th": [
+   "Faradey (1831): o‘zgaruvchan magnit oqimi konturda induksion tok hosil qiladi.",
+   "ε=−ΔΦ/Δt (Faradey qonuni); Lens qoidasi tok yo‘nalishini beradi.",
+   "Harakatlanuvchi o‘tkazgichda ε=B·L·v·sinα."
+  ],
+  "y": "Faradey tajribalari",
+  "m": "Lens qoidasi",
+  "u": "2 ta masala",
+  "q": [
+   [
+    "Induksion tok qachon hosil bo‘ladi?",
+    "magnit tinch tursa|oqim o‘zgarmasa|magnit oqimi o‘zgarganda",
+    2
+   ],
+   [
+    "Lens qoidasi nimani aniqlaydi?",
+    "massani|tok yo‘nalishini|qarshilikni",
+    1
+   ],
+   [
+    "Magnit tezroq harakatlansa ε",
+    "ortadi|kamayadi|o‘zgarmaydi",
+    0
+   ],
+   [
+    "Magnit g‘altak ichida tinch tursa ε",
+    "maksimal|doimiy|0",
+    2
+   ]
+  ],
+  "cq": 3,
+  "n": 63,
+  "x": {
+   "key": "Induksiya EYK, Lens qoidasi, magnit oqimi o‘zgarishi.",
+   "life": "Generator, induksion pechka, simsiz zaryadlash.",
+   "ex": [
+    "ΔΦ=0,02 Vb, Δt=0,1 s. |ε|=?",
+    "|ε|=0,02/0,1=0,2 V."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "O‘zinduksiya. Induktivlik",
+  "k": "L, o‘zinduksiya",
+  "s": "rl",
+  "f": "ε = −L·ΔI/Δt ; Φ = L·I",
+  "th": [
+   "O‘zinduksiya — konturdagi tok o‘zgarganda o‘z maydoni hosil qilgan induksiya.",
+   "Induktivlik L (genri, Gn) kontur shakliga va muhitga bog‘liq: Φ=LI.",
+   "|ε|=L·ΔI/Δt; tok sekin o‘sadi, τ=L/R."
+  ],
+  "y": "O‘zinduksiya tajribasi (lampa)",
+  "m": "Masalalar",
+  "u": "2 ta masala",
+  "q": [
+   [
+    "Induktivlik birligi",
+    "genri|farada|veber",
+    0
+   ],
+   [
+    "Φ=",
+    "I/L|L/I|L·I",
+    2
+   ],
+   [
+    "L ortsa tok o‘sishi",
+    "o‘zgarmaydi|sekinlashadi|tezlashadi",
+    1
+   ],
+   [
+    "τ=L/R da R ortsa τ",
+    "kamayadi|ortadi|o‘zgarmaydi",
+    0
+   ]
+  ],
+  "cq": 3,
+  "n": 65,
+  "x": {
+   "key": "Induktivlik L, genri, o‘zinduksiya EYK, τ=L/R.",
+   "life": "Drossel, transformator, avtomobil o‘t oldirish g‘altagi.",
+   "ex": [
+    "L=2 H, ΔI=1 A, Δt=0,1 s. |ε|=?",
+    "|ε|=LΔI/Δt=2·1/0,1=20 V."
+   ],
+   "q": []
+  }
+ },
+ {
+  "t": "Tokning magnit maydon energiyasi. Moddalarning magnit xossalari",
+  "k": "W=LI²/2",
+  "s": "rl",
+  "f": "W = L·I²/2",
+  "th": [
+   "Tokli g‘altak magnit maydonida energiya to‘planadi: W=LI²/2.",
+   "Moddalar: dia-, para- va ferromagnetiklar.",
+   "Ferromagnetikda domenlar bor; Kyuri nuqtasida magnitlik yo‘qoladi."
+  ],
+  "y": "Energiya formulasi, magnit xossalar",
+  "m": "Masalalar",
+  "u": "Moddalarga misollar",
+  "q": [
+   [
+    "W=",
+    "LI|L/I²|LI²/2",
+    2
+   ],
+   [
+    "Ferromagnetikka misol",
+    "suv|temir|mis",
+    1
+   ],
+   [
+    "I 2 marta oshsa W",
+    "4 marta ortadi|2 marta ortadi|o‘zgarmaydi",
+    0
+   ],
+   [
+    "Paramagnetikka misol",
+    "mis|suv|alyuminiy",
+    2
+   ]
+  ],
+  "cq": 3,
+  "n": 66,
+  "x": {
+   "key": "Magnit energiya W, dia-, para-, ferromagnetik, domen.",
+   "life": "Elektromagnit, magnit tasma, qattiq disk.",
+   "ex": [
+    "L=2 H, I=3 A. W=?",
+    "W=LI²/2=9 J."
+   ],
+   "q": []
+  }
+ }
+]

@@ -9,23 +9,24 @@ Sayt (GitHub Pages yoqilgach): https://dadaxon82.github.io/10-Fizika/
 
 | Bo‘lim | Fayllar |
 |---|---|
-| Bosh sahifa: boblar va mavzular, laboratoriya ishlari, PhET modellari, prompt generatori | `index.html` |
-| 51 ta mavzu (8 bob): maqsad va natijalar, tayanch tushunchalar, nazariya, ishlangan misollar, interaktiv model, «Fizika hayotda», tipik xatolar, test, A/B/C darajadagi masalalar, manbalar, 45 daqiqalik dars rejasi | `mavzu1.html` … `mavzu51.html` |
-| Laboratoriyaga kirish: xavfsizlik, o‘lchash xatoliklari, grafik, hisobot | `laboratoriya.html` |
-| 20 ta laboratoriya ishi: maqsad, jihozlar, nazariy asos, tartib, jadval, xatolik hisobi, virtual tajriba, savollar, xavfsizlik | `lab1.html` … `lab20.html` |
-| Annotatsiya va mundarija | `annotatsiya.html` |
-| Xalqaro standartlar: Cambridge 9702, IB DP Physics, NGSS, PISA | `standartlar.html` |
-| O‘qituvchi uchun qo‘llanma, atamalar lug‘ati | `oqituvchi.html`, `glossariy.html` |
+| Bosh sahifa: 10 bob bo‘yicha 58 mavzu, laboratoriya ishlari, PhET modellari, prompt generatori | `index.html` |
+| 58 ta mavzu sahifasi: dars rejasi va maqsad, nazariya, ishlangan masalalar, interaktiv dars, video, fizika hayotda, tarixiy ma’lumot, formulalar va lug‘at, test, xulosa va savollar, o‘qituvchi uchun tavsiyalar | `mavzu1.html` … `mavzu58.html` |
+| 45 ta interaktiv dars ilovasi (§1–§45): taqdimot, simulyatsiyalar, VR laboratoriya, 3D video, test, 10 ta o‘yin, reyting, sertifikat | `darslar/mavzu1.html` … `darslar/mavzu45.html` |
+| Video darslar (§11, §13, §34, §36) | `video/` |
+| Laboratoriyaga kirish; laboratoriya ishlari — §8, §15, §24, §40, §45 | `laboratoriya.html` |
+| Annotatsiya va mundarija, xalqaro standartlar (Cambridge 9702, IB DP, NGSS, PISA), o‘qituvchi qo‘llanmasi, lug‘at | `annotatsiya.html`, `standartlar.html`, `oqituvchi.html`, `glossariy.html` |
 
-Boblar: I. Kinematika · II. Dinamika · III. Saqlanish qonunlari · IV. Statika, gidro- va aerostatika · V. Molekulyar-kinetik nazariya · VI. Termodinamika va moddaning agregat holatlari · VII. Elektrostatika · VIII. O‘zgarmas elektr toki.
+Boblar: I. Kinematika · II. Dinamika · III. Saqlanish qonunlari · IV. Statika va gidrodinamika · V. Mexanik tebranishlar va to‘lqinlar · VI. Termodinamika asoslari · VII. Elektrodinamika · VIII. O‘zgarmas tok qonunlari · IX. Turli muhitlarda elektr toki · X. Magnit maydon. Elektromagnit induksiya.
 
-Hozircha mavzu va laboratoriya sahifalarida tuzilma tayyor; mazmuni yozilmagan bo‘limlarda «Tayyorlanmoqda» belgisi turadi.
+§46–§58 yillik tematik rejadan olingan (elektroliz, gazlarda tok, magnit maydon): nazariya, masala va test bor, interaktiv dars ilovasi hali tayyorlanmagan.
 
 ## Mazmunni tahrirlash
 
 Sahifalar `gen/` papkasidagi Python fayllaridan yaratiladi (HTML fayllarni qo‘lda tahrirlamang):
 
-- `gen/mavzular.py` — boblar (xalqaro muvofiqlik, PhET), mavzular va laboratoriya ishlari ro‘yxati. Mavzuga `goal`, `outcomes`, `terms`, `theory`, `examples`, `life`, `mistakes`, `quiz`, `tasks` maydonlarini, laboratoriya ishiga `theory`, `steps`, `questions` maydonlarini qo‘shsangiz, «Tayyorlanmoqda» o‘rniga mazmun chiqadi;
+- `gen/mavzular.py` — boblar (xalqaro muvofiqlik, PhET) va mavzular ro‘yxati;
+- `gen/data/darslar.json` — §1–§45 mazmuni (taqdimot, test, formulalar, lug‘at). Dars ilovasini (`darslar/mavzuN.html`) o‘zgartirgach qayta ajrating: `node tools/darslar_data.js gen/data/darslar.json darslar/*.html`;
+- `gen/data/reja.json` — §46–§58 mazmuni (tematik reja);
 - `gen/build.py` — sahifa shablonlari; `gen/common.py` — sarlavha, menyu, footer, xalqaro manbalar; `gen/alifbo.py` — yangi o‘zbek alifbosi.
 
 ```bash
@@ -37,4 +38,4 @@ Ovoz: `main` ga yuklangach `.github/workflows/ovoz.yml` o‘zbekcha MP3 fayllarn
 
 ## Litsenziya
 
-Darslik mazmuni — CC BY-NC-SA 4.0; dastur kodi — MIT (`LICENSE-CODE`). KaTeX — MIT, shriftlar — SIL OFL 1.1 (`vendor/`).
+Darslik mazmuni — CC BY-NC-SA 4.0; dastur kodi — MIT (`LICENSE-CODE`). KaTeX va Three.js — MIT, shriftlar — SIL OFL 1.1 (`vendor/`).
