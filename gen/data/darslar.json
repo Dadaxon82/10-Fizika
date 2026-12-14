@@ -12246,5 +12246,3028 @@
    "<b>1. Diodning VAX si:</b> tok kuchlanishga eksponensial bog'liq: <b>I = I₀(e^(qU/kT) − 1)</b>. Kuchlanish va diod turini tanlang.",
    "<b>2. To'g'ri va teskari ulanish:</b> to'g'ri ulanishda tok o'tadi, teskari ulanishda deyarli o'tmaydi."
   ]
+ },
+ "46": {
+  "file": "mavzu46.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Suyuqliklarda elektr toki» (IX bob. Turli muhitlarda elektr toki).</li><li><b>Maqsad:</b> elektrolitlarda erkin zaryad tashuvchilar qanday paydo bo'lishini (elektrolitik dissotsiatsiya) tushuntirish; elektrolitlar o'tkazuvchanligining haroratga bog'liqligini metallar bilan taqqoslash; elektroliz hodisasini tavsiflash.</li><li><b>1. Qiziqtirish (5 daq):</b> «Nega distillangan suv tokni deyarli o'tkazmaydi, osh tuzi eritmasi esa yaxshi o'tkazadi?» — ikki stakan va lampochka bilan namoyish.</li><li><b>2. Yangi bilim (20 daq):</b> dissotsiatsiya, ionlar, elektrolit va noelektrolit, ionli o'tkazuvchanlik, elektroliz, elektrodlardagi jarayonlar.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> dissotsiatsiya va elektroliz simulyatsiyalari, R(t) grafigini metall bilan taqqoslash.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Suyuqliklar: o'tkazgich va dielektrik",
+    "<ul><li>Toza (distillangan) suv, kerosin, spirt, shakar eritmasi — tokni deyarli o'tkazmaydi: ularda erkin zaryadlar juda kam.</li><li>Tuzlar, kislotalar va ishqorlarning suvdagi eritmalari hamda suyuqlantirilgan tuzlar — tokni yaxshi o'tkazadi. Bunday moddalar <b>elektrolitlar</b> deyiladi.</li><li>Suyuq metallar (simob, erigan metall) ham o'tkazadi, lekin ularda tokni elektronlar tashiydi — bu metall o'tkazuvchanlik.</li><li>Elektrolitlarda zaryadni <b>ionlar</b> tashiydi: tok o'tishi modda ko'chishi bilan birga boradi.</li></ul>"
+   ],
+   [
+    "Elektrolitik dissotsiatsiya",
+    "<ul><li>Suv molekulasi qutbli (dipol): uning dielektrik singdiruvchanligi ε ≈ 81. Eritmada ionlar orasidagi Kulon tortishishi 81 marta susayadi.</li><li>Shu sababli issiqlik harakati natijasida molekulalar ionlarga ajraladi: <b>elektrolitik dissotsiatsiya</b>.</li><li>Misollar: NaCl → Na⁺ + Cl⁻; CuSO₄ → Cu²⁺ + SO₄²⁻; H₂SO₄ → 2H⁺ + SO₄²⁻.</li><li>Teskari jarayon — qarama-qarshi ionlarning qayta birikishi — <b>rekombinatsiya</b>. Muvozanatda ajralgan molekulalar ulushi — dissotsiatsiya darajasi α.</li><li>Harorat oshsa, α ortadi: erkin ionlar ko'payadi.</li></ul>"
+   ],
+   [
+    "Ionli o'tkazuvchanlik",
+    "<ul><li>Elektr maydonida musbat ionlar (<b>kationlar</b>) katodga (−), manfiy ionlar (<b>anionlar</b>) anodga (+) siljiydi.</li><li>Tok kuchi ikkala tur ionlar oqimining yig'indisi:</li></ul><div class=\"f\">I = q₀·n·S·(v₊ + v₋)</div><ul><li>Ionlar elektronlardan minglab marta og'ir va eritmada «ishqalanish» katta — ularning tartibli tezligi juda kichik (~10⁻⁶–10⁻⁷ m/s).</li><li>Elektrolit uchun Om qonuni bajariladi: I = U/R.</li></ul>"
+   ],
+   [
+    "Elektrolit qarshiligining haroratga bog'liqligi",
+    "<ul><li>Metallarda harorat oshsa, ionlar tebranishi kuchayib, qarshilik <b>ortadi</b>: R = R₀(1 + αΔt), α > 0.</li><li>Elektrolitlarda harorat oshsa: (1) dissotsiatsiya kuchayadi — ionlar soni ortadi; (2) eritma qovushqoqligi kamayadi — ionlar tezroq harakatlanadi.</li><li>Natijada elektrolit qarshiligi <b>kamayadi</b> (har 1 °C da taxminan 2 % ga): temperatura koeffitsienti manfiy.</li><li>Buni simulyatsiyadagi R(t) grafigida metall bilan solishtiring.</li></ul>"
+   ],
+   [
+    "Elektroliz",
+    "<ul><li>Elektrolitdan tok o'tganda elektrodlarda moddalar ajralib chiqishi — <b>elektroliz</b>.</li><li>Katodda kationlar elektron oladi (qaytariladi): Cu²⁺ + 2e⁻ → Cu.</li><li>Anodda anionlar elektron beradi (oksidlanadi) yoki anod moddasi eriydi: Cu − 2e⁻ → Cu²⁺.</li><li>Suvni elektroliz qilganda (oz kislota qo'shib) katodda vodorod, anodda kislorod ajraladi: hajmlar nisbati V(H₂) : V(O₂) = 2 : 1.</li><li>Ajralgan modda massasi o'tgan zaryadga bog'liq — bu Faradey qonunlarida o'rganiladi.</li></ul><div class=\"f\">m = k·q = k·I·t</div>"
+   ],
+   [
+    "Masala: ionlar tezligi va elektroliz",
+    "<ul><li><b>1.</b> Mis kuporosi eritmasidan 2 A tok 10 minut o'tdi. Katodda qancha mis ajraladi? (k = 0,33 mg/C)</li><li>q = It = 2·600 = 1200 C; m = kq = 0,33·1200 ≈ 396 mg ≈ 0,4 g.</li><li><b>2.</b> Suv elektrolizida 9650 C zaryad o'tdi. Qancha vodorod ajraladi?</li><li>n(H₂) = q/(2F) = 9650/(2·96 485) = 0,05 mol; V = 0,05·22,4 = 1,12 l (n.sh.).</li><li><b>3.</b> 20 °C da eritma qarshiligi 10 Ω. 40 °C da taxminan qancha? (har gradusda −2 %)</li><li>R ≈ 10·e^(−0,02·20) ≈ 6,7 Ω — qizdirilgan eritma tokni yaxshiroq o'tkazadi.</li></ul>"
+   ],
+   [
+    "Turmushda va texnikada",
+    "<ul><li>🔋 Akkumulyator va galvanik elementlar ichida elektrolit bor (sulfat kislota, ishqor, litiy tuzlari).</li><li>🩺 Inson tanasi — elektrolit: shuning uchun nam qo'l bilan elektr asboblarga tegish xavfli; EKG va EEG ionli toklarni qayd etadi.</li><li>🏭 Elektroliz bilan alyuminiy, natriy, toza mis, vodorod va xlor olinadi.</li><li>🚿 Suv sifati o'lchagichlari (TDS-metr) eritmaning elektr o'tkazuvchanligini o'lchaydi.</li><li>🌊 Dengiz suvi chuchuk suvdan ancha yaxshi o'tkazadi — undagi tuz ionlari ko'p.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Hamfri Devi</b> (1807) — suyuqlantirilgan ishqorlarni elektroliz qilib, kaliy va natriyni birinchi bo'lib ajratib olgan.</li><li><b>Maykl Faradey</b> (1833–1834) — elektroliz qonunlarini kashf etgan; «elektrod», «anod», «katod», «ion», «elektrolit» atamalarini (V. Uyuell bilan) kiritgan.</li><li><b>Svante Arrenius</b> (1887) — elektrolitik dissotsiatsiya nazariyasi; 1903-yilda Nobel mukofoti.</li><li><b>Vilgelm Ostvald</b> — kuchsiz elektrolitlar uchun suyultirish qonuni.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">I = q₀·n·S·(v₊ + v₋)</div><div class=\"f\">R ≈ R₂₀·e<sup>−0,02(t − 20)</sup> (elektrolit)</div><div class=\"f\">R = R₀(1 + αΔt) (metall)</div><div class=\"f\">m = k·I·t</div><div class=\"f\">V(H₂) : V(O₂) = 2 : 1</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Qanday suyuqliklar elektrolit deyiladi? Misollar keltiring.</li><li>2. Elektrolitik dissotsiatsiya qanday sodir bo'ladi? Suvning roli nimada?</li><li>3. Elektrolitlarda zaryadni kimlar tashiydi?</li><li>4. Nega elektrolit qarshiligi qizdirilganda kamayadi?</li><li>5. Elektroliz nima? Katod va anodda qanday jarayonlar boradi?</li><li>6. Suv elektrolizida vodorod hajmi kisloroddan necha marta ko'p?</li></ul>"
+   ],
+   [
+    "Uyda bajariladigan tajriba",
+    "<ul><li>Ikki qalam grafiti (elektrod), 4,5 V batareya va osh tuzi eritmasi bilan suvni elektroliz qiling.</li><li>Qaysi elektrodda pufakchalar ko'proq chiqishini kuzating va tushuntiring.</li><li>Xavfsizlik: faqat batareya ishlating, tarmoq kuchlanishidan foydalanmang!</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> tok manbai, ampermetr, lampochka, distillangan suv, osh tuzi, mis kuporosi eritmasi, ko'mir va mis elektrodlar, qizdirgich, termometr.</li><li><b>Namoyishlar:</b> distillangan suv va tuz eritmasi o'tkazuvchanligini taqqoslash; mis kuporosi elektrolizi; eritmani qizdirib ampermetr ko'rsatishi ortishini ko'rsatish.</li><li><b>Metodik maslahat:</b> metall va elektrolit o'tkazuvchanligini jadvalda taqqoslating (zaryad tashuvchi, modda ko'chishi, R(t) bog'lanishi).</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Elektrolit — bu…",
+    [
+     "Eritmasi yoki suyuqlanmasi ionlar hisobiga tok o'tkazadigan modda",
+     "Har qanday suyuqlik",
+     "Faqat suyuq metall"
+    ],
+    0,
+    "Tuzlar, kislotalar, ishqorlar eritmalari."
+   ],
+   [
+    "Elektrolitlarda tokni kimlar tashiydi?",
+    [
+     "Musbat va manfiy ionlar",
+     "Faqat elektronlar",
+     "Faqat protonlar"
+    ],
+    0,
+    "Ionli o'tkazuvchanlik."
+   ],
+   [
+    "Elektrolitik dissotsiatsiya — bu…",
+    [
+     "Molekulalarning erituvchi ta'sirida ionlarga ajralishi",
+     "Ionlarning qayta birikishi",
+     "Elektrodlarda modda ajralishi"
+    ],
+    0,
+    "Masalan NaCl → Na⁺ + Cl⁻."
+   ],
+   [
+    "Suvning dielektrik singdiruvchanligi taxminan…",
+    [
+     "81",
+     "1",
+     "8"
+    ],
+    0,
+    "Shu sabab ionlar orasidagi tortishish 81 marta susayadi."
+   ],
+   [
+    "Kationlar qaysi elektrodga boradi?",
+    [
+     "Katodga (−)",
+     "Anodga (+)",
+     "Hech qaysiga"
+    ],
+    0,
+    "Musbat ionlar manfiy elektrodga tortiladi."
+   ],
+   [
+    "Harorat oshsa, elektrolit qarshiligi…",
+    [
+     "kamayadi",
+     "ortadi",
+     "o'zgarmaydi"
+    ],
+    0,
+    "Ionlar soni ortadi, qovushqoqlik kamayadi."
+   ],
+   [
+    "Harorat oshsa, metall qarshiligi…",
+    [
+     "ortadi",
+     "kamayadi",
+     "o'zgarmaydi"
+    ],
+    0,
+    "Panjara tebranishlari kuchayadi."
+   ],
+   [
+    "Distillangan suv tokni yomon o'tkazadi, chunki…",
+    [
+     "Unda erkin ionlar juda kam",
+     "Unda elektronlar ko'p",
+     "Suv metall emas"
+    ],
+    0,
+    "Tuz qo'shilsa ionlar paydo bo'ladi."
+   ],
+   [
+    "Elektrolitda tok o'tganda nima sodir bo'ladi?",
+    [
+     "Modda ko'chadi va elektrodlarda ajraladi",
+     "Hech narsa o'zgarmaydi",
+     "Faqat yorug'lik chiqadi"
+    ],
+    0,
+    "Elektroliz."
+   ],
+   [
+    "Suv elektrolizida V(H₂) : V(O₂) = ?",
+    [
+     "2 : 1",
+     "1 : 2",
+     "1 : 1"
+    ],
+    0,
+    "H₂O da ikkita vodorod atomi bor."
+   ],
+   [
+    "Katodda qanday jarayon boradi?",
+    [
+     "Qaytarilish (ion elektron oladi)",
+     "Oksidlanish",
+     "Dissotsiatsiya"
+    ],
+    0,
+    "Cu²⁺ + 2e⁻ → Cu."
+   ],
+   [
+    "Elektrolitik dissotsiatsiya nazariyasi muallifi?",
+    [
+     "Arrenius",
+     "Om",
+     "Amper"
+    ],
+    0,
+    "1887-yil, Nobel mukofoti 1903."
+   ],
+   [
+    "Faradey doimiysi F ≈ ?",
+    [
+     "96 485 C/mol",
+     "1,6·10⁻¹⁹ C",
+     "6·10²³ mol⁻¹"
+    ],
+    0,
+    "F = e·N_A."
+   ],
+   [
+    "Qaysi biri elektrolit emas?",
+    [
+     "Shakar eritmasi",
+     "Osh tuzi eritmasi",
+     "Sulfat kislota eritmasi"
+    ],
+    0,
+    "Shakar ionlarga ajralmaydi."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "m = kIt — elektrolizda ajralgan massa",
+     "I = q₀n S(v₊ + v₋) — elektrolitdagi tok",
+     "R ≈ R₂₀e^(−0,02(t−20)) — elektrolit qarshiligi",
+     "V(H₂) = It·22,4 l/(2F)",
+     "F = eN_A ≈ 96 485 C/mol"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "I — tok kuchi, A",
+     "q — zaryad, C",
+     "m — massa, kg (mg)",
+     "k — elektrokimyoviy ekvivalent, kg/C",
+     "F — Faradey doimiysi, C/mol"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Elektrolit — ionli o'tkazgich modda",
+     "Dissotsiatsiya — molekulaning ionlarga ajralishi",
+     "Rekombinatsiya — ionlarning qayta birikishi",
+     "Kation / anion — musbat / manfiy ion",
+     "Elektroliz — tok bilan moddalarni ajratish"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Hamfri Devi (1807) — elektroliz bilan K va Na olgan",
+     "Maykl Faradey (1833) — elektroliz qonunlari",
+     "Svante Arrenius (1887) — dissotsiatsiya nazariyasi",
+     "Vilgelm Ostvald — suyultirish qonuni"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Elektrolitik dissotsiatsiya:</b> osh tuzi eritmasida suv molekulalari ta'sirida NaCl molekulalari Na⁺ va Cl⁻ ionlariga ajraladi. Harorat va konsentratsiyani o'zgartiring — ajralgan ionlar ulushi qanday o'zgaradi?",
+   "<b>2. Mis kuporosi elektrolizi:</b> CuSO₄ eritmasida Cu²⁺ ionlari katodga borib, unga mis qatlami bo'lib o'tiradi. «Boshlash» ni bosing; vaqt tezlashtirilgan (1 s → 1 min).",
+   "<b>3. Qarshilikning haroratga bog'liqligi:</b> ko'k chiziq — elektrolit (NaCl eritmasi), qizil — mis sim. 20 °C dagi qarshiliklar bir xil. Harorat oshganda ular qarama-qarshi o'zgaradi.",
+   "<b>4. Suvning elektrolizi:</b> ozgina sulfat kislota qo'shilgan suv. Katodda vodorod, anodda kislorod pufakchalari ajraladi; hajmlar nisbati 2 : 1."
+  ]
+ },
+ "47": {
+  "file": "mavzu47.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Faradeyning birinchi va ikkinchi qonuni» (IX bob. Turli muhitlarda elektr toki).</li><li><b>Maqsad:</b> elektrolizda ajralgan modda massasining o'tgan zaryadga bog'liqligini (I qonun) va elektrokimyoviy ekvivalentning kimyoviy ekvivalentga bog'liqligini (II qonun) o'rganish; birlashgan Faradey qonuni bilan masalalar yechish; elementar zaryadni elektrolizdan aniqlash.</li><li><b>1. Qiziqtirish (5 daq):</b> «Qancha vaqtda 1 g kumush qoplash mumkin?» — zargarlik buyumlari misolida.</li><li><b>2. Yangi bilim (20 daq):</b> Faradeyning I qonuni m = kq, elektrokimyoviy ekvivalent, Faradeyning II qonuni k = M/(nF), Faradey doimiysi, birlashgan qonun.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> ketma-ket ulangan vannalar simulyatsiyasi, m(t) va m(q) grafiklari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Faradeyning I qonuni",
+    "<ul><li>Elektrolizda elektrodda ajralgan modda massasi elektrolitdan o'tgan zaryadga to'g'ri proporsional:</li></ul><div class=\"f\">m = k·q = k·I·t</div><ul><li><b>k</b> — moddaning <b>elektrokimyoviy ekvivalenti</b>: 1 C zaryad o'tganda ajralgan massa. Birligi kg/C (amalda mg/C).</li><li>Mis: k = 0,329 mg/C; kumush: 1,118 mg/C; alyuminiy: 0,093 mg/C; vodorod: 0,0104 mg/C.</li><li>Agar tok o'zgaruvchan bo'lsa, q — I(t) grafigi ostidagi yuza.</li></ul>"
+   ],
+   [
+    "Qonunning molekulyar ma'nosi",
+    "<ul><li>Har bir ion zaryadi q₀ = n·e (n — ion valentligi). N ta ion katodga yetsa, q = N·n·e zaryad o'tadi.</li><li>Ajralgan massa m = N·m₀ = N·M/N_A. Bularni birlashtirsak:</li></ul><div class=\"f\">m = (M / (n·e·N_A))·q</div><ul><li>Demak k = M/(n·e·N_A) — modda turiga (M, n) bog'liq, tok va vaqtga bog'liq emas.</li></ul>"
+   ],
+   [
+    "Faradeyning II qonuni",
+    "<ul><li>Moddaning elektrokimyoviy ekvivalenti uning kimyoviy ekvivalenti M/n ga proporsional:</li></ul><div class=\"f\">k = (1/F)·M/n</div><div class=\"f\">F = e·N_A ≈ 96 485 C/mol</div><ul><li><b>F</b> — Faradey doimiysi: istalgan moddaning 1 mol ekvivalentini ajratish uchun zarur zaryad.</li><li>Ketma-ket ulangan vannalarda (bir xil q) ajralgan massalar kimyoviy ekvivalentlarga proporsional: m₁ : m₂ = (M₁/n₁) : (M₂/n₂).</li></ul>"
+   ],
+   [
+    "Birlashgan Faradey qonuni",
+    "<div class=\"f\">m = (1/F)·(M/n)·I·t</div><ul><li>M — molyar massa (kg/mol), n — valentlik, I — tok kuchi, t — vaqt.</li><li>Elektroliz yordamida elementar zaryadni aniqlash mumkin: e = F/N_A ≈ 1,6·10⁻¹⁹ C — bu zaryadning diskretligiga birinchi dalillardan biri.</li><li>Elektrolizda tok kuchini aniq o'lchash mumkin edi: 1948-yilgacha amper kumush voltametri orqali aniqlangan (1 A tok 1 s da 1,118 mg kumush ajratadi).</li></ul>"
+   ],
+   [
+    "Masala: Faradey qonunlari",
+    "<ul><li><b>1.</b> Kumush nitrat eritmasidan 0,5 A tok 1 soat o'tdi. Qancha kumush ajraladi?</li><li>m = kIt = 1,118·0,5·3600 ≈ 2012 mg ≈ 2,0 g.</li><li><b>2.</b> Alyuminiy uchun k ni hisoblang (M = 0,027 kg/mol, n = 3).</li><li>k = M/(nF) = 0,027/(3·96 485) ≈ 9,3·10⁻⁸ kg/C = 0,093 mg/C.</li><li><b>3.</b> Ketma-ket ulangan CuSO₄ va AgNO₃ vannalarida 6,4 g mis ajraldi. Kumush-chi?</li><li>m(Ag)/m(Cu) = (108/1)/(64/2) = 3,375 ⇒ m(Ag) = 21,6 g.</li></ul>"
+   ],
+   [
+    "Laboratoriyada: elektrokimyoviy ekvivalentni aniqlash",
+    "<ul><li>Katodni tozalab, analitik tarozida tortamiz (m₁).</li><li>Zanjirni ulab, tok kuchini reostat bilan o'zgarmas ushlab turamiz; vaqtni sekundomer bilan o'lchaymiz.</li><li>Katodni quritib qayta tortamiz (m₂): m = m₂ − m₁.</li><li>k = m/(It) ni hisoblab, jadvaldagi qiymat bilan taqqoslaymiz; nisbiy xatolikni topamiz.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Maykl Faradey</b> (1791–1867) — 1833–1834-yillarda elektroliz qonunlarini tajribada kashf etgan; «elektroliz», «elektrod», «ion» atamalari uning asarlarida paydo bo'lgan.</li><li>1874-yilda <b>J. Stoni</b> Faradey qonunlaridan «elektr atomi» — elementar zaryad qiymatini baholagan.</li><li>1897-yilda <b>J. J. Tomson</b> elektronni kashf etdi; elektron zaryadini 1909-yilda <b>R. Milliken</b> aniq o'lchagan.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">m = k·I·t</div><div class=\"f\">k = M/(n·F)</div><div class=\"f\">F = e·N_A ≈ 96 485 C/mol</div><div class=\"f\">m = M·I·t/(n·F)</div><div class=\"f\">m₁ : m₂ = (M₁/n₁) : (M₂/n₂)</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Faradeyning I qonunini ta'riflang.</li><li>2. Elektrokimyoviy ekvivalent nima? Birligi?</li><li>3. Faradeyning II qonuni nimani ifodalaydi?</li><li>4. Faradey doimiysi qanday fizik ma'noga ega?</li><li>5. Birlashgan Faradey qonunini yozing.</li><li>6. Elektrolizdan elementar zaryadni qanday topish mumkin?</li></ul>"
+   ],
+   [
+    "Xulosa",
+    "<ul><li>Ajralgan massa zaryadga proporsional (I qonun).</li><li>Elektrokimyoviy ekvivalent kimyoviy ekvivalentga proporsional (II qonun).</li><li>Faradey qonunlari zaryadning diskret (e karrali) ekanligini ko'rsatadi.</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> mis kuporosi eritmasi, mis elektrodlar, ampermetr, reostat, sekundomer, elektron tarozi (0,01 g).</li><li><b>Namoyishlar:</b> katod massasini tajribadan oldin va keyin tortish; ikki vannani ketma-ket ulab, massalar nisbatini topish.</li><li><b>Metodik maslahat:</b> simulyatsiyada vaqt tezlashtirilganini eslating; o'quvchilar m(t) grafikdan k ni og'ma (tangens) sifatida topsin.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Faradeyning I qonuni?",
+    [
+     "m = kIt",
+     "m = k/(It)",
+     "m = kI/t"
+    ],
+    0,
+    "Massa zaryadga proporsional."
+   ],
+   [
+    "Elektrokimyoviy ekvivalent birligi?",
+    [
+     "kg/C",
+     "C/kg",
+     "kg·C"
+    ],
+    0,
+    "Amalda mg/C."
+   ],
+   [
+    "Faradeyning II qonuni?",
+    [
+     "k = M/(nF)",
+     "k = nF/M",
+     "k = MF/n"
+    ],
+    0,
+    "k kimyoviy ekvivalentga proporsional."
+   ],
+   [
+    "Faradey doimiysi?",
+    [
+     "F = eN_A ≈ 96 485 C/mol",
+     "F = e/N_A",
+     "F = 8,31 J/(mol·K)"
+    ],
+    0,
+    "1 mol ekvivalent uchun zaryad."
+   ],
+   [
+    "Tok 2 marta, vaqt 3 marta oshsa, massa…",
+    [
+     "6 marta ortadi",
+     "5 marta ortadi",
+     "1,5 marta ortadi"
+    ],
+    0,
+    "m ∝ It."
+   ],
+   [
+    "k(Cu) = 0,33 mg/C, q = 1000 C. m = ?",
+    [
+     "330 mg",
+     "33 mg",
+     "3,3 g"
+    ],
+    0,
+    "m = kq."
+   ],
+   [
+    "Ketma-ket ulangan vannalardan…",
+    [
+     "bir xil zaryad o'tadi",
+     "bir xil massa ajraladi",
+     "har xil tok o'tadi"
+    ],
+    0,
+    "Tarmoqsiz zanjir."
+   ],
+   [
+    "Kumush (M=108, n=1) va mis (M=64, n=2) uchun m(Ag)/m(Cu) = ?",
+    [
+     "3,375",
+     "1,69",
+     "0,3"
+    ],
+    0,
+    "(108/1)/(64/2)."
+   ],
+   [
+    "Ion valentligi oshsa (M o'zgarmas), k…",
+    [
+     "kamayadi",
+     "ortadi",
+     "o'zgarmaydi"
+    ],
+    0,
+    "k = M/(nF)."
+   ],
+   [
+    "Faradey qonunlari nimani tasdiqlaydi?",
+    [
+     "Zaryadning diskretligini",
+     "Energiya saqlanishini",
+     "Om qonunini"
+    ],
+    0,
+    "Har bir ion e karrali zaryad tashiydi."
+   ],
+   [
+    "m = M·I·t/(n·F) — bu…",
+    [
+     "birlashgan Faradey qonuni",
+     "Om qonuni",
+     "Joul–Lens qonuni"
+    ],
+    0,
+    "I va II qonunlar birlashmasi."
+   ],
+   [
+    "1 A tok 1 s da qancha kumush ajratadi?",
+    [
+     "1,118 mg",
+     "0,329 mg",
+     "96 485 mg"
+    ],
+    0,
+    "Kumushning k qiymati."
+   ],
+   [
+    "Elektroliz qonunlarini kim kashf etgan?",
+    [
+     "Faradey",
+     "Arrenius",
+     "Kulon"
+    ],
+    0,
+    "1833–1834-yillar."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "m = kIt — Faradeyning I qonuni",
+     "k = M/(nF) — Faradeyning II qonuni",
+     "m = MIt/(nF) — birlashgan qonun",
+     "F = eN_A ≈ 96 485 C/mol",
+     "e = F/N_A ≈ 1,6·10⁻¹⁹ C"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "m — massa, kg",
+     "k — elektrokimyoviy ekvivalent, kg/C",
+     "M — molyar massa, kg/mol",
+     "n — valentlik (birliksiz)",
+     "F — Faradey doimiysi, C/mol"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Elektrokimyoviy ekvivalent — 1 C zaryadda ajralgan massa",
+     "Kimyoviy ekvivalent — M/n",
+     "Faradey doimiysi — 1 mol ekvivalent uchun zaryad",
+     "Voltametr (kulonometr) — zaryadni elektroliz bilan o'lchovchi asbob"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Maykl Faradey (1833–1834) — elektroliz qonunlari",
+     "Jorj Stoni (1874) — «elektron» atamasi, e ni baholagan",
+     "Jozef Jon Tomson (1897) — elektron kashfiyoti",
+     "Robert Milliken (1909) — e ni aniq o'lchagan"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Faradeyning I qonuni:</b> CuSO₄ eritmasi elektrolizi. Tok kuchini tanlang va «Boshlash» ni bosing: ajralgan mis massasi m = kIt (vaqt: 1 s → 1 min).",
+   "<b>2. Faradeyning II qonuni:</b> uchta vanna ketma-ket ulangan — ulardan bir xil zaryad o'tadi. Ajralgan massalar kimyoviy ekvivalent M/n ga proporsional.",
+   "<b>3. m(t) grafigi:</b> o'zgarmas tokda ajralgan massa vaqtga chiziqli bog'liq. Grafik og'masi kI ga teng.",
+   "<b>4. m(q): turli moddalar:</b> bir xil zaryad o'tganda turli moddalardan qancha ajraladi? Og'malar — elektrokimyoviy ekvivalentlar."
+  ]
+ },
+ "48": {
+  "file": "mavzu48.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Elektrolizdan turmushda va texnikada foydalanish» (IX bob. Turli muhitlarda elektr toki).</li><li><b>Maqsad:</b> elektrolizning texnikadagi asosiy qo'llanishlari — galvanostegiya, galvanoplastika, metallarni rafinatsiyalash, alyuminiy va vodorod olish, akkumulyatorlar bilan tanishish; qoplama qalinligi va energiya sarfini hisoblash.</li><li><b>1. Qiziqtirish (5 daq):</b> Xromlangan kran, zarhal uzuk, alyuminiy idish — «Ular qanday tayyorlangan?»</li><li><b>2. Yangi bilim (20 daq):</b> galvanostegiya (nikellash, xromlash, oltin suvi berish), galvanoplastika, rafinatsiya, elektrometallurgiya, xlor-ishqor ishlab chiqarish, akkumulyator, korroziyadan himoya.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> nikellash va rafinatsiya simulyatsiyalari, energiya sarfi grafiklari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Galvanostegiya",
+    "<ul><li><b>Galvanostegiya</b> — buyum sirtini elektroliz yordamida boshqa metallning yupqa qatlami bilan qoplash.</li><li>Buyum katod qilib olinadi; anod — qoplanadigan metall; elektrolit — shu metall tuzining eritmasi.</li><li>Nikellash, xromlash — korroziyadan himoya va chiroyli ko'rinish; ruxlash — temir tunuka; oltin va kumush suvi — zargarlik buyumlari.</li><li>Qoplama qalinligi:</li></ul><div class=\"f\">d = m/(ρ·S) = k·I·t/(ρ·S)</div>"
+   ],
+   [
+    "Galvanoplastika",
+    "<ul><li><b>Galvanoplastika</b> — elektroliz yordamida buyumning aniq metall nusxasini olish (B. S. Yakobi, 1838).</li><li>Buyumdan mum yoki gipsdan qolip olinadi, sirti grafit bilan o'tkazuvchan qilinadi va katod sifatida misli vannaga tushiriladi.</li><li>Qolipda qalin mis qatlami o'sadi — u ajratib olinadi: medallar, haykalchalar, bosmaxona klishelari, audioplastinka matritsalari shu usulda tayyorlangan.</li></ul>"
+   ],
+   [
+    "Metallarni tozalash (rafinatsiya)",
+    "<ul><li>Xom (aralashmali) mis anod, toza mis yupqa plastinka katod qilib olinadi; elektrolit — CuSO₄ eritmasi.</li><li>Anodda mis eriydi (Cu → Cu²⁺ + 2e⁻), katodda faqat toza mis o'tiradi; kumush, oltin kabi qimmatbaho aralashmalar «anod shlami» bo'lib cho'kadi.</li><li>Shu usulda 99,95 % gacha toza mis olinadi — elektrotexnika uchun zarur, chunki aralashmalar qarshilikni oshiradi.</li></ul>"
+   ],
+   [
+    "Elektrometallurgiya",
+    "<ul><li><b>Alyuminiy</b> — suyuqlantirilgan kriolit (Na₃AlF₆) dagi glinozem (Al₂O₃) elektrolizi bilan olinadi (Xoll–Eru usuli, 1886), harorat ~950 °C.</li><li>1 t alyuminiy uchun ~13–15 MW·soat elektr energiyasi sarflanadi — shuning uchun zavodlar arzon energiya (GES) yonida quriladi.</li><li>Natriy, kaliy, magniy, kalsiy ham suyuqlanmalar elektrolizida olinadi.</li><li>Energiya sarfi:</li></ul><div class=\"f\">W = U·I·t = U·q = U·m/k</div>"
+   ],
+   [
+    "Kimyo sanoati va energetika",
+    "<ul><li>Osh tuzi eritmasi elektrolizi: xlor, vodorod va o'yuvchi natriy (NaOH) olinadi.</li><li>Suv elektrolizi — «yashil vodorod»: quyosh va shamol energiyasi vodorod ko'rinishida saqlanadi.</li><li><b>Akkumulyatorlar</b>: zaryadlashda elektroliz, razryadlashda — teskari kimyoviy reaksiya. Qo'rg'oshin-kislotali (avtomobil), litiy-ionli (telefon, elektromobil).</li><li>Elektrokimyoviy himoya: quvurlar va kemalar korpusi tok manbaining manfiy qutbiga ulanadi — korroziya to'xtaydi.</li></ul>"
+   ],
+   [
+    "Masala: qoplama qalinligi",
+    "<ul><li><b>Masala.</b> Yuzi 100 sm² buyum nikellanmoqda. Tok 2 A, vaqt 1 soat. Qoplama qalinligi? (k = 0,304 mg/C, ρ = 8,9 g/sm³)</li><li>m = kIt = 0,304·2·3600 ≈ 2189 mg ≈ 2,19 g.</li><li>d = m/(ρS) = 2,19/(8,9·100) ≈ 2,46·10⁻³ sm ≈ 25 μm.</li><li><b>Masala 2.</b> 1 kg alyuminiy olish uchun qancha energiya kerak? (U = 5 V, k = 0,093 mg/C)</li><li>q = m/k = 1/(9,3·10⁻⁸) ≈ 1,08·10⁷ C; W = Uq ≈ 5,4·10⁷ J ≈ 15 kW·soat.</li></ul>"
+   ],
+   [
+    "Turmushda va texnikada",
+    "<ul><li>🚿 Xromlangan kran va velosiped qismlari — chiroyli va zanglamaydi.</li><li>💍 Zargarlik buyumlariga oltin va rodiy suvi beriladi.</li><li>🥫 Konserva bankalari qalaylangan, tom tunukasi ruxlangan.</li><li>📱 Telefon akkumulyatorini zaryadlash — elektrokimyoviy jarayon.</li><li>🔌 Elektr simlari uchun elektrolitik toza mis ishlatiladi.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Boris Yakobi</b> (1838, Sankt-Peterburg) — galvanoplastikani ixtiro qilgan; Isaakiy sobori haykallari shu usulda tayyorlangan.</li><li><b>Charlz Xoll</b> (AQSh) va <b>Pol Eru</b> (Fransiya) — 1886-yilda bir-biridan mustaqil ravishda alyuminiyni elektroliz bilan arzon olish usulini topgan.</li><li>XIX asr o'rtalarigacha alyuminiy oltindan qimmat bo'lgan.</li><li><b>Gaston Plante</b> (1859) — qo'rg'oshin-kislotali akkumulyator ixtirochisi.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">m = k·I·t</div><div class=\"f\">d = k·I·t/(ρ·S)</div><div class=\"f\">W = U·I·t = U·m/k</div><div class=\"f\">k = M/(n·F)</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Galvanostegiya va galvanoplastikaning farqi nimada?</li><li>2. Misni rafinatsiyalashda anod va katod nimadan iborat?</li><li>3. Nega alyuminiy zavodlari GES yaqinida quriladi?</li><li>4. Qoplama qalinligi qanday hisoblanadi?</li><li>5. Akkumulyator zaryadlanganda qanday jarayon boradi?</li><li>6. Elektrokimyoviy himoya qanday ishlaydi?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> mis kuporosi eritmasi, mis plastinka, temir mix yoki kalit (katod), tok manbai, ampermetr, mum qolip, grafit kukuni.</li><li><b>Namoyishlar:</b> kalitni mis bilan qoplash (5–10 daqiqa); kollektsiya: xromlangan, ruxlangan, qalaylangan buyumlar.</li><li><b>Metodik maslahat:</b> o'quvchilar guruhlarda bitta texnologiya bo'yicha 1 daqiqalik taqdimot tayyorlasin (STEAM yondashuv).</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Galvanostegiya — bu…",
+    [
+     "Buyumni elektroliz bilan metall qatlam bilan qoplash",
+     "Metall nusxa olish",
+     "Metallni eritish"
+    ],
+    0,
+    "Nikellash, xromlash, ruxlash."
+   ],
+   [
+    "Galvanoplastika — bu…",
+    [
+     "Elektroliz bilan buyumning metall nusxasini olish",
+     "Buyumni bo'yash",
+     "Metallni payvandlash"
+    ],
+    0,
+    "Yakobi, 1838."
+   ],
+   [
+    "Qoplanadigan buyum qaysi elektrod bo'ladi?",
+    [
+     "Katod",
+     "Anod",
+     "Ikkalasi ham"
+    ],
+    0,
+    "Metall ionlari katodga o'tiradi."
+   ],
+   [
+    "Misni rafinatsiyalashda xom mis…",
+    [
+     "anod bo'ladi",
+     "katod bo'ladi",
+     "elektrolitga tashlanadi"
+    ],
+    0,
+    "Anod eriydi, katodda toza mis."
+   ],
+   [
+    "Alyuminiy qanday olinadi?",
+    [
+     "Kriolitdagi glinozem suyuqlanmasi elektrolizi bilan",
+     "Rudani ko'mir bilan qaytarib",
+     "Dengiz suvidan bug'latib"
+    ],
+    0,
+    "Xoll–Eru usuli."
+   ],
+   [
+    "Alyuminiy zavodlari GES yonida quriladi, chunki…",
+    [
+     "Elektroliz juda ko'p energiya talab qiladi",
+     "Suv sovutish uchun",
+     "Transport arzon"
+    ],
+    0,
+    "~15 MW·soat/t."
+   ],
+   [
+    "Qoplama qalinligi formulasi?",
+    [
+     "d = kIt/(ρS)",
+     "d = ρS/(kIt)",
+     "d = kIρ/S"
+    ],
+    0,
+    "m = ρSd."
+   ],
+   [
+    "Akkumulyator zaryadlanganda…",
+    [
+     "elektroliz sodir bo'ladi",
+     "tok hosil bo'ladi",
+     "hech narsa bo'lmaydi"
+    ],
+    0,
+    "Elektr energiyasi kimyoviyga aylanadi."
+   ],
+   [
+    "Osh tuzi eritmasi elektrolizida olinmaydigan modda?",
+    [
+     "Alyuminiy",
+     "Xlor",
+     "Vodorod"
+    ],
+    0,
+    "Xlor, vodorod va NaOH olinadi."
+   ],
+   [
+    "Elektrokimyoviy himoyada quvur…",
+    [
+     "manba manfiy qutbiga ulanadi",
+     "musbat qutbga ulanadi",
+     "yerga ulanmaydi"
+    ],
+    0,
+    "Katod bo'lib, oksidlanmaydi."
+   ],
+   [
+    "Anod shlami nima?",
+    [
+     "Rafinatsiyada cho'kadigan qimmatbaho aralashmalar",
+     "Katoddagi toza mis",
+     "Elektrolit"
+    ],
+    0,
+    "Oltin, kumush va h.k."
+   ],
+   [
+    "W = Um/k formulasi nimani hisoblaydi?",
+    [
+     "Elektrolizga sarflangan energiyani",
+     "Tok kuchini",
+     "Qarshilikni"
+    ],
+    0,
+    "W = Uq, q = m/k."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "m = kIt",
+     "d = kIt/(ρS) — qoplama qalinligi",
+     "W = UIt = Um/k — energiya sarfi",
+     "j = I/S — tok zichligi"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "d — qalinlik, m (μm)",
+     "ρ — zichlik, kg/m³ (g/sm³)",
+     "S — yuza, m² (sm², dm²)",
+     "W — energiya, J (kW·soat)",
+     "j — tok zichligi, A/m² (A/dm²)"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Galvanostegiya — elektrolitik qoplash",
+     "Galvanoplastika — elektrolitik nusxa olish",
+     "Rafinatsiya — metallni tozalash",
+     "Anod shlami — cho'kkan qimmatbaho aralashmalar",
+     "Elektrokimyoviy himoya — korroziyadan himoya"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Boris Yakobi (1838) — galvanoplastika",
+     "Charlz Xoll va Pol Eru (1886) — alyuminiy elektrolizi",
+     "Gaston Plante (1859) — qo'rg'oshin akkumulyatori",
+     "Jon Gudinaf (2019 Nobel) — litiy-ionli akkumulyator"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Nikellash (galvanostegiya):</b> yuzi 50 sm² buyum (katod) nikel sulfat eritmasida nikellanmoqda. Ajralgan massa va qoplama qalinligi d = m/(ρS) ni kuzating (vaqt: 1 s → 1 min).",
+   "<b>2. Misni rafinatsiyalash:</b> xom mis anodda eriydi, toza mis katodda o'tiradi. Anod yupqalashib, katod qalinlashadi.",
+   "<b>3. Qoplama qalinligi va vaqt:</b> turli metallar bilan qoplash: qalinlik vaqtga chiziqli o'sadi. Tok zichligi j = I/S.",
+   "<b>4. Alyuminiy olishda energiya sarfi:</b> elektroliz vannasidagi kuchlanish U ga qarab 1 t alyuminiy uchun energiya W = U·m/k. Haqiqiy vannada U ≈ 4–5 V."
+  ]
+ },
+ "49": {
+  "file": "mavzu49.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Gazlarda elektr toki» (IX bob. Turli muhitlarda elektr toki).</li><li><b>Maqsad:</b> gazlarning ionlanishi va gaz razryadi turlarini (nomustaqil va mustaqil razryad) tushuntirish; gaz razryadining volt-amper xarakteristikasini tahlil qilish; tabiat va texnikadagi razryadlar (chaqmoq, toj, yoy, shu'lali) bilan tanishish.</li><li><b>1. Qiziqtirish (5 daq):</b> Elektroskopni zaryadlab, yoniga gugurt alangasini keltirish — u tez zaryadsizlanadi. Nega?</li><li><b>2. Yangi bilim (20 daq):</b> ionlovchilar, ionlanish energiyasi, rekombinatsiya, nomustaqil va mustaqil razryad, zarbli ionlanish, VAX, razryad turlari, plazma.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> gaz razryadi naychasi, VAX grafigi, chaqmoq energiyasi simulyatsiyalari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Gazlar — dielektrik",
+    "<ul><li>Odatdagi sharoitda gazlar (havo) neytral atom va molekulalardan iborat — tokni deyarli o'tkazmaydi. Shuning uchun havo yaxshi izolyator: elektr uzatish liniyalari simlari havoda ochiq tortiladi.</li><li>Gaz o'tkazgichga aylanishi uchun uni <b>ionlash</b> kerak: atomdan elektron urib chiqariladi — musbat ion va erkin elektron hosil bo'ladi.</li><li>Ionlash energiyasi: vodorod — 13,6 eV, azot — 14,5 eV, neon — 21,6 eV.</li></ul>"
+   ],
+   [
+    "Ionlovchilar va rekombinatsiya",
+    "<ul><li><b>Ionlovchilar:</b> yuqori harorat (alanga), ultrabinafsha, rentgen va radioaktiv nurlanish, kosmik nurlar, tez elektronlar zarbasi.</li><li>Ionlovchi ta'sirida gazda elektronlar, musbat va manfiy ionlar paydo bo'ladi.</li><li>Teskari jarayon — <b>rekombinatsiya</b>: elektron va ion qayta birikib, neytral atom hosil qiladi (yorug'lik chiqishi mumkin).</li><li>Ionlovchi olinsa, rekombinatsiya tufayli gaz yana dielektrikka aylanadi.</li></ul>"
+   ],
+   [
+    "Nomustaqil razryad",
+    "<ul><li>Tashqi ionlovchi ta'sirida mavjud bo'ladigan tok — <b>nomustaqil razryad</b>. Ionlovchi olinsa, tok to'xtaydi.</li><li>Kichik kuchlanishda tok U ga deyarli proporsional (Om qonuniga o'xshash).</li><li>Kuchlanish oshirilsa, vaqt birligida hosil bo'lgan barcha ionlar elektrodlarga yetib boradi — tok <b>to'yinadi</b>: I<sub>to'y</sub> = e·N (N — 1 s da hosil bo'lgan ion juftlari).</li><li>To'yinish tokini ionlovchi kuchi belgilaydi, kuchlanish emas.</li></ul>"
+   ],
+   [
+    "Mustaqil razryad va zarbli ionlanish",
+    "<ul><li>Kuchlanish yanada oshirilsa, elektronlar erkin yugurish yo'lida ionlash uchun yetarli energiya oladi: <b>zarbli ionlanish</b>.</li><li>Har bir elektron yangi elektron urib chiqaradi — elektron ko'chkisi hosil bo'ladi; musbat ionlar katoddan ikkilamchi elektronlar uradi.</li><li>Shundan so'ng razryad tashqi ionlovchisiz ham davom etadi — <b>mustaqil razryad</b>.</li><li>Shart: </li></ul><div class=\"f\">e·E·λ ≥ W<sub>ion</sub></div><ul><li>E — maydon kuchlanganligi, λ — erkin yugurish yo'li. Havo uchun teshilish maydoni ~3·10⁶ V/m.</li></ul>"
+   ],
+   [
+    "Mustaqil razryad turlari",
+    "<ul><li>⚡ <b>Uchqun razryadi</b> — katta kuchlanishda qisqa muddatli kanal: chaqmoq, uchqunli o't oldirish (sham).</li><li>👑 <b>Toj razryadi</b> — uchli o'tkazgichlar va yuqori kuchlanish liniyalari atrofida kuchli notekis maydonda; «Avliyo Elm chiroqlari».</li><li>🔥 <b>Yoy razryadi</b> — katta tok, past kuchlanish, termoelektron emissiya; elektr payvandlash, yoyli pechlar, projektorlar.</li><li>💡 <b>Shu'lali (tlejuvchi) razryad</b> — past bosimda (bir necha mm sim. ust.); reklama naychalari, lyuminessent lampalar.</li></ul>"
+   ],
+   [
+    "Plazma",
+    "<ul><li>Kuchli ionlangan gaz — <b>plazma</b> — moddaning to'rtinchi holati. Unda musbat va manfiy zaryadlar soni deyarli teng (kvazineytrallik).</li><li>Koinotdagi moddaning 99 % dan ortig'i plazma holatida: yulduzlar, Quyosh toji, ionosfera.</li><li>Qutb shafag'i — Quyosh shamoli zarralari atmosfera atomlarini qo'zg'atishi natijasi.</li><li>Boshqariladigan termoyadro sintezi (tokamak, ITER) — yuqori haroratli plazma.</li></ul>"
+   ],
+   [
+    "Masala: chaqmoq va ionlanish",
+    "<ul><li><b>1.</b> Chaqmoqda q = 20 C zaryad U = 50 MV kuchlanishda o'tdi. Ajralgan energiya?</li><li>W = qU = 20·5·10⁷ = 10⁹ J = 1 GJ ≈ 280 kW·soat.</li><li><b>2.</b> Elektron neon atomini ionlashi uchun qanday tezlik kerak? (W = 21,6 eV)</li><li>v = √(2W/m) = √(2·21,6·1,6·10⁻¹⁹/9,1·10⁻³¹) ≈ 2,8·10⁶ m/s.</li><li><b>3.</b> Ionlovchi har sekundda 10¹⁰ ion jufti hosil qiladi. To'yinish toki?</li><li>I = eN = 1,6·10⁻¹⁹·10¹⁰ = 1,6·10⁻⁹ A.</li></ul>"
+   ],
+   [
+    "Tabiatda va texnikada",
+    "<ul><li>🌩 Chaqmoq — ulkan uchqun razryadi; chaqmoq qaytargich (B. Franklin) binolarni himoya qiladi.</li><li>💡 Neon reklamalari, lyuminessent va natriy lampalar — shu'lali razryad.</li><li>🔥 Elektr payvandlash va plazma kesish — yoy razryadi.</li><li>📺 Plazma panellar, gaz lazerlari, Geyger–Myuller hisoblagichi.</li><li>🌌 Qutb shafag'i va ionosfera — tabiiy plazma.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Vasiliy Petrov</b> (1802) — elektr yoyini birinchi bo'lib kuzatgan va tavsiflagan.</li><li><b>Bendjamin Franklin</b> (1752) — chaqmoqning elektr tabiatini isbotlagan, chaqmoq qaytargichni ixtiro qilgan.</li><li><b>Jon Taunsend</b> (1900-yillar) — zarbli ionlanish va elektron ko'chkisi nazariyasi.</li><li><b>Irving Lengmyur</b> (1928) — «plazma» atamasini kiritgan.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">I<sub>to'y</sub> = e·N</div><div class=\"f\">e·E·λ ≥ W<sub>ion</sub></div><div class=\"f\">W = q·U</div><div class=\"f\">mv²/2 ≥ W<sub>ion</sub></div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Nega odatdagi sharoitda havo izolyator?</li><li>2. Gazni qanday usullar bilan ionlash mumkin?</li><li>3. Nomustaqil va mustaqil razryad farqi nimada?</li><li>4. To'yinish toki nimaga bog'liq?</li><li>5. Zarbli ionlanish qanday sodir bo'ladi?</li><li>6. Mustaqil razryad turlarini sanang va misollar keltiring.</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> elektroskop, gugurt yoki spirt lampa, elektrofor mashinasi, neon lampa, gaz razryadi naychalari (bo'lsa).</li><li><b>Namoyishlar:</b> alanga ta'sirida elektroskop zaryadsizlanishi; elektrofor mashinasida uchqun; neon lampa ma'lum kuchlanishda yonishi.</li><li><b>Metodik maslahat:</b> VAX grafigini bosqichlarga bo'lib (Om sohasi → to'yinish → mustaqil razryad) tahlil qildiring; xavfsizlik: yuqori kuchlanish!</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Odatdagi sharoitda havo…",
+    [
+     "izolyator",
+     "yaxshi o'tkazgich",
+     "yarimo'tkazgich"
+    ],
+    0,
+    "Erkin zaryadlar juda kam."
+   ],
+   [
+    "Gazni ionlash — bu…",
+    [
+     "Atomdan elektron urib chiqarish",
+     "Gazni siqish",
+     "Gazni sovitish"
+    ],
+    0,
+    "Ion va erkin elektron hosil bo'ladi."
+   ],
+   [
+    "Gazlarda tokni kimlar tashiydi?",
+    [
+     "Elektronlar va ionlar",
+     "Faqat ionlar",
+     "Faqat protonlar"
+    ],
+    0,
+    "Elektron-ionli o'tkazuvchanlik."
+   ],
+   [
+    "Nomustaqil razryad…",
+    [
+     "tashqi ionlovchi bo'lgandagina mavjud",
+     "ionlovchisiz davom etadi",
+     "faqat vakuumda bo'ladi"
+    ],
+    0,
+    "Ionlovchi olinsa tok to'xtaydi."
+   ],
+   [
+    "To'yinish toki nimaga bog'liq?",
+    [
+     "Ionlovchi kuchiga",
+     "Kuchlanishga",
+     "Elektrod rangiga"
+    ],
+    0,
+    "I = eN."
+   ],
+   [
+    "Mustaqil razryadning asosiy sababi?",
+    [
+     "Zarbli ionlanish",
+     "Rekombinatsiya",
+     "Dissotsiatsiya"
+    ],
+    0,
+    "Elektron ko'chkisi."
+   ],
+   [
+    "Chaqmoq — qaysi razryad?",
+    [
+     "Uchqun",
+     "Shu'lali",
+     "Toj"
+    ],
+    0,
+    "Qisqa muddatli kuchli razryad."
+   ],
+   [
+    "Neon reklamalarida qaysi razryad?",
+    [
+     "Shu'lali (past bosimda)",
+     "Yoy",
+     "Uchqun"
+    ],
+    0,
+    "Past bosimli gaz shu'lalanadi."
+   ],
+   [
+    "Elektr payvandlashda qaysi razryad?",
+    [
+     "Yoy",
+     "Toj",
+     "Shu'lali"
+    ],
+    0,
+    "Katta tok, yuqori harorat."
+   ],
+   [
+    "Plazma — bu…",
+    [
+     "Kuchli ionlangan kvazineytral gaz",
+     "Qattiq jism",
+     "Elektrolit"
+    ],
+    0,
+    "Moddaning to'rtinchi holati."
+   ],
+   [
+    "Chaqmoq energiyasi formulasi?",
+    [
+     "W = qU",
+     "W = q/U",
+     "W = U/q"
+    ],
+    0,
+    "Zaryad × kuchlanish."
+   ],
+   [
+    "Elektr yoyini birinchi kuzatgan olim?",
+    [
+     "V. Petrov",
+     "M. Faradey",
+     "A. Volta"
+    ],
+    0,
+    "1802-yil."
+   ],
+   [
+    "Havoning teshilish maydoni taxminan…",
+    [
+     "3·10⁶ V/m",
+     "3 V/m",
+     "3·10¹² V/m"
+    ],
+    0,
+    "~30 kV/sm."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "I_to'y = eN — to'yinish toki",
+     "eEλ ≥ W_ion — zarbli ionlanish sharti",
+     "W = qU — razryad energiyasi",
+     "U = E·d — teshilish kuchlanishi"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "U — kuchlanish, V (kV, MV)",
+     "E — maydon kuchlanganligi, V/m",
+     "W_ion — ionlanish energiyasi, eV (1 eV = 1,6·10⁻¹⁹ J)",
+     "λ — erkin yugurish yo'li, m"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Ionlanish — atomdan elektron ajralishi",
+     "Rekombinatsiya — ion va elektron qayta birikishi",
+     "Nomustaqil razryad — ionlovchi ta'siridagi tok",
+     "Mustaqil razryad — o'zini o'zi ta'minlovchi razryad",
+     "Plazma — ionlangan kvazineytral gaz"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Bendjamin Franklin (1752) — chaqmoq tabiati",
+     "Vasiliy Petrov (1802) — elektr yoyi",
+     "Jon Taunsend — elektron ko'chkisi",
+     "Irving Lengmyur (1928) — plazma"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Gaz razryadi naychasi:</b> naycha ichidagi gaz tashqi ionlovchi bilan ionlanmoqda. Kuchlanishni oshiring: 5 kV dan keyin zarbli ionlanish boshlanib, razryad mustaqil bo'ladi va gaz shu'lalanadi.",
+   "<b>2. Gaz razryadining VAX:</b> tok kuchining kuchlanishga bog'liqligi: Om sohasi, to'yinish va mustaqil razryad (keskin o'sish). Ionlovchi kuchini o'zgartiring — to'yinish toki o'zgaradi.",
+   "<b>3. Teshilish kuchlanishi va masofa:</b> havoda uchqun chiqishi uchun elektrodlar orasidagi maydon ~3 MV/m bo'lishi kerak: U = E·d. Masofa ortsa, katta kuchlanish kerak.",
+   "<b>4. Chaqmoq:</b> bulut va Yer orasida uchqun razryadi. Chaqmoq energiyasi W = qU."
+  ]
+ },
+ "50": {
+  "file": "mavzu50.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Magnit maydon induksiyasi. Tokli o'tkazgichlarning magnit maydoni» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> magnit maydon va uning kuch xarakteristikasi — magnit induksiya vektori bilan tanishish; magnit induksiya chiziqlari; to'g'ri tok, aylanma tok va solenoid maydonini hisoblash; parma (o'ng qo'l) qoidasini qo'llash.</li><li><b>1. Qiziqtirish (5 daq):</b> Ersted tajribasi: tokli sim ostidagi kompas strelkasi buriladi. «Tok va magnit qanday bog'langan?»</li><li><b>2. Yangi bilim (20 daq):</b> magnit maydon, magnit induksiya B (Tesla), induksiya chiziqlari (uyurmali maydon), parma qoidasi, B = μ₀I/(2πr), halqa markazida B = μ₀I/(2R), solenoid B = μ₀nI, superpozitsiya.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> to'g'ri tok, B(r) grafigi, solenoid va halqa simulyatsiyalari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Magnit maydon",
+    "<ul><li>Harakatlanayotgan zaryadlar (tok) atrofida <b>magnit maydon</b> mavjud. U boshqa toklar va magnitlarga kuch bilan ta'sir qiladi.</li><li>Ersted (1820): tokli o'tkazgich yonidagi magnit strelkasi buriladi. Amper: ikki tokli o'tkazgich o'zaro ta'sirlashadi.</li><li>Doimiy magnitlarning maydoni ham atomlardagi elektronlarning «molekulyar toklari» bilan bog'liq (Amper gipotezasi).</li><li>Magnit maydonni kichik magnit strelkasi yoki tokli ramka yordamida aniqlash mumkin.</li></ul>"
+   ],
+   [
+    "Magnit induksiya vektori",
+    "<ul><li>Maydonning kuch xarakteristikasi — <b>magnit induksiya</b> B. Uning moduli tokli ramkaga ta'sir qiluvchi maksimal aylantiruvchi momentning tok kuchi va yuzaga ko'paytmasiga nisbati:</li></ul><div class=\"f\">B = M<sub>max</sub> / (I·S)</div><ul><li>Birligi — <b>tesla</b> (T): 1 T = 1 N/(A·m).</li><li>B yo'nalishi — erkin magnit strelkasining shimoliy (N) qutbi ko'rsatgan yo'nalish.</li><li>Misollar: Yer maydoni ≈ 50 μT; doimiy magnit ≈ 0,1–1 T; MRT tomografi 1,5–3 T.</li></ul>"
+   ],
+   [
+    "Magnit induksiya chiziqlari",
+    "<ul><li>Har bir nuqtasida urinmasi B vektori bo'ylab yo'nalgan chiziqlar — <b>induksiya chiziqlari</b>.</li><li>Ular doimo <b>yopiq</b> (boshlanishi va oxiri yo'q) — magnit maydon <b>uyurmali</b>. Tabiatda magnit zaryadlari (monopollar) topilmagan.</li><li>Chiziqlar zich joyda maydon kuchli. Magnit tashqarisida chiziqlar N dan S ga yo'nalgan.</li><li>Temir qipiqlari induksiya chiziqlarini ko'rinadigan qiladi.</li></ul>"
+   ],
+   [
+    "To'g'ri tokning maydoni",
+    "<ul><li>To'g'ri tok atrofidagi induksiya chiziqlari — o'tkazgichni o'rab olgan <b>konsentrik aylanalar</b>.</li><li><b>Parma qoidasi:</b> parmaning ilgarilanma harakati tok yo'nalishida bo'lsa, dastasining aylanishi B chiziqlari yo'nalishini ko'rsatadi. (O'ng qo'l: bosh barmoq — tok, bukilgan barmoqlar — B.)</li><li>Induksiya moduli masofaga teskari proporsional:</li></ul><div class=\"f\">B = μ₀I/(2πr), μ₀ = 4π·10⁻⁷ T·m/A</div>"
+   ],
+   [
+    "Aylanma tok va solenoid",
+    "<ul><li>Aylanma tok (halqa) markazidagi maydon:</li></ul><div class=\"f\">B = μ₀I/(2R)</div><ul><li>N o'ramli g'altak: B = μ₀NI/(2R).</li><li><b>Solenoid</b> — uzun silindrik g'altak. Ichida maydon bir jinsli:</li></ul><div class=\"f\">B = μ₀nI, n = N/l</div><ul><li>Solenoid tashqi maydoni polosali magnit maydoniga o'xshaydi: tok soat mili yo'nalishiga teskari ko'rinadigan uchi — N qutb.</li></ul>"
+   ],
+   [
+    "Superpozitsiya prinsipi",
+    "<ul><li>Bir nechta tok hosil qilgan maydonlar vektor ravishda qo'shiladi:</li></ul><div class=\"f\">B = B₁ + B₂ + … (vektor yig'indi)</div><ul><li>Masalan, Ersted tajribasida strelka Yer maydoni va tok maydoni yig'indisi bo'ylab joylashadi: tg α = B<sub>tok</sub>/B<sub>Yer</sub>.</li><li>Qarama-qarshi yo'nalgan teng toklar o'rtasidagi nuqtada maydonlar qo'shiladi, bir yo'nalishdagi toklar o'rtasida — ayiriladi.</li></ul>"
+   ],
+   [
+    "Masala: magnit induksiya",
+    "<ul><li><b>1.</b> 10 A tokli to'g'ri simdan 5 sm masofadagi B?</li><li>B = 2·10⁻⁷·10/0,05 = 4·10⁻⁵ T = 40 μT — Yer maydoniga yaqin.</li><li><b>2.</b> Uzunligi 20 sm, 400 o'ramli solenoiddan 2 A tok o'tmoqda. B?</li><li>n = 400/0,2 = 2000 m⁻¹; B = 4π·10⁻⁷·2000·2 ≈ 5·10⁻³ T = 5 mT.</li><li><b>3.</b> Radiusi 10 sm halqadan 5 A tok. Markazdagi B?</li><li>B = 4π·10⁻⁷·5/(2·0,1) ≈ 3,1·10⁻⁵ T = 31 μT.</li></ul>"
+   ],
+   [
+    "Tabiatda va texnikada",
+    "<ul><li>🌍 Yer magnit maydoni bizni Quyosh shamolidan himoya qiladi; qutb shafag'i shu bilan bog'liq.</li><li>🧭 Kompas — Yer maydonida yo'nalish topish.</li><li>🏥 MRT tomografi — o'ta o'tkazuvchan solenoidning kuchli bir jinsli maydoni (1,5–3 T).</li><li>🔔 Elektromagnit qo'ng'iroq, rele, magnitli kran.</li><li>🐦 Qushlar va dengiz toshbaqalari Yer magnit maydoni bo'yicha mo'ljal oladi.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Hans Kristian Ersted</b> (1820) — tokning magnit ta'sirini kashf etgan.</li><li><b>Andre-Mari Amper</b> (1820) — toklarning o'zaro ta'siri, molekulyar toklar gipotezasi.</li><li><b>Jan-Batist Bio va Feliks Savar</b> (1820), <b>Laplas</b> — tok elementining maydoni qonuni.</li><li><b>Nikola Tesla</b> sharafiga induksiya birligi «tesla» deb atalgan (1960).</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">B = M<sub>max</sub>/(IS)</div><div class=\"f\">B = μ₀I/(2πr)</div><div class=\"f\">B = μ₀I/(2R)</div><div class=\"f\">B = μ₀nI = μ₀NI/l</div><div class=\"f\">μ₀ = 4π·10⁻⁷ T·m/A</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Magnit maydon qanday manbalar tomonidan hosil qilinadi?</li><li>2. Magnit induksiya qanday aniqlanadi? Birligi?</li><li>3. Nega magnit induksiya chiziqlari yopiq?</li><li>4. Parma qoidasini tushuntiring.</li><li>5. To'g'ri tokdan masofa 2 marta ortsa, B qanday o'zgaradi?</li><li>6. Solenoid ichidagi maydon nimalarga bog'liq?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> tok manbai, to'g'ri sim, kompaslar, temir qipiqlari, karton, solenoid, magnit strelkalar, Xoll datchigi yoki smartfon magnitometri (phyphox).</li><li><b>Namoyishlar:</b> Ersted tajribasi; temir qipiqlari bilan to'g'ri tok va solenoid maydon spektrlari; smartfon magnitometri bilan B(r) ni o'lchash.</li><li><b>Metodik maslahat:</b> elektr va magnit maydonlarni taqqoslash jadvali tuzdiring (manbai, chiziqlari, kuch xarakteristikasi).</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Magnit maydon manbai?",
+    [
+     "Harakatlanayotgan zaryadlar (tok)",
+     "Tinch turgan zaryadlar",
+     "Faqat Yer"
+    ],
+    0,
+    "Doimiy magnitlarda — molekulyar toklar."
+   ],
+   [
+    "Magnit induksiya birligi?",
+    [
+     "Tesla (T)",
+     "Veber (Wb)",
+     "Genri (H)"
+    ],
+    0,
+    "1 T = 1 N/(A·m)."
+   ],
+   [
+    "Magnit induksiya chiziqlari…",
+    [
+     "doim yopiq",
+     "musbat zaryaddan boshlanadi",
+     "to'g'ri chiziqli"
+    ],
+    0,
+    "Maydon uyurmali."
+   ],
+   [
+    "To'g'ri tok maydoni formulasi?",
+    [
+     "B = μ₀I/(2πr)",
+     "B = μ₀nI",
+     "B = μ₀I/(2R)"
+    ],
+    0,
+    "Masofaga teskari proporsional."
+   ],
+   [
+    "Masofa 3 marta ortsa, to'g'ri tok maydoni…",
+    [
+     "3 marta kamayadi",
+     "9 marta kamayadi",
+     "3 marta ortadi"
+    ],
+    0,
+    "B ∝ 1/r."
+   ],
+   [
+    "Solenoid ichidagi maydon?",
+    [
+     "B = μ₀nI",
+     "B = μ₀I/(2πr)",
+     "B = μ₀/(nI)"
+    ],
+    0,
+    "n = N/l."
+   ],
+   [
+    "Halqa markazidagi maydon?",
+    [
+     "B = μ₀I/(2R)",
+     "B = μ₀IR",
+     "B = μ₀I/(4πR²)"
+    ],
+    0,
+    "R — halqa radiusi."
+   ],
+   [
+    "To'g'ri tok maydoni yo'nalishi qaysi qoida bilan topiladi?",
+    [
+     "Parma (o'ng qo'l) qoidasi",
+     "Chap qo'l qoidasi",
+     "Lens qoidasi"
+    ],
+    0,
+    "Bosh barmoq — tok."
+   ],
+   [
+    "μ₀ = ?",
+    [
+     "4π·10⁻⁷ T·m/A",
+     "8,85·10⁻¹² F/m",
+     "9·10⁹ N·m²/C²"
+    ],
+    0,
+    "Magnit doimiysi."
+   ],
+   [
+    "Yer magnit maydoni taxminan…",
+    [
+     "50 μT",
+     "5 T",
+     "0,5 T"
+    ],
+    0,
+    "Kompasni buradi."
+   ],
+   [
+    "Tokning magnit ta'sirini kim kashf etgan?",
+    [
+     "Ersted",
+     "Faradey",
+     "Tesla"
+    ],
+    0,
+    "1820-yil."
+   ],
+   [
+    "Solenoidda o'ramlar soni 2 marta (l o'zgarmas) oshsa, B…",
+    [
+     "2 marta ortadi",
+     "4 marta ortadi",
+     "o'zgarmaydi"
+    ],
+    0,
+    "B ∝ n."
+   ],
+   [
+    "B yo'nalishi — bu…",
+    [
+     "Magnit strelkasining N qutbi ko'rsatgan yo'nalish",
+     "Tok yo'nalishi",
+     "Kuch yo'nalishi"
+    ],
+    0,
+    "Ta'rif bo'yicha."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "B = M_max/(IS) — induksiya ta'rifi",
+     "B = μ₀I/(2πr) — to'g'ri tok",
+     "B = μ₀I/(2R) — halqa markazi",
+     "B = μ₀nI — solenoid",
+     "μ₀ = 4π·10⁻⁷ T·m/A"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "B — magnit induksiya, T",
+     "I — tok kuchi, A",
+     "r, R — masofa, radius, m",
+     "n — o'ramlar zichligi, m⁻¹",
+     "M — aylantiruvchi moment, N·m"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Magnit maydon — harakatlanuvchi zaryadlar maydoni",
+     "Magnit induksiya — maydonning kuch xarakteristikasi",
+     "Induksiya chiziqlari — B ga urinma yopiq chiziqlar",
+     "Uyurmali maydon — chiziqlari yopiq maydon",
+     "Solenoid — uzun silindrik g'altak"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Uilyam Gilbert (1600) — Yer magnit maydoni",
+     "Hans Ersted (1820) — tokning magnit ta'siri",
+     "Andre-Mari Amper (1820) — toklar o'zaro ta'siri",
+     "Bio, Savar, Laplas (1820) — tok elementi maydoni"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. To'g'ri tokning maydoni:</b> o'tkazgich kesimi: ⊙ — tok bizga qarab, ⊗ — bizdan. Induksiya chiziqlari konsentrik aylanalar. Tok yo'nalishini o'zgartiring — kompas strelkasi teskari buriladi.",
+   "<b>2. B(r) grafigi:</b> to'g'ri tok maydonining masofaga bog'liqligi B = μ₀I/(2πr) — giperbola. Yashil chiziq — Yer maydoni (50 μT).",
+   "<b>3. Solenoid maydoni:</b> solenoid ichida maydon bir jinsli: B = μ₀nI, n = N/l. O'ramlar soni, uzunlik va tokni o'zgartiring.",
+   "<b>4. Aylanma tok (halqa):</b> N o'ramli yassi g'altak markazidagi maydon B = μ₀NI/(2R). O'ng qo'l qoidasi bilan yo'nalishni aniqlang."
+  ]
+ },
+ "51": {
+  "file": "mavzu51.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Magnit maydonning tokli o'tkazgichga ta'siri» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> Amper kuchini va uning formulasini o'rganish; chap qo'l qoidasi bilan kuch yo'nalishini aniqlash; magnit maydonning tokli ramkaga ta'siri va magnitoelektrik asboblar ishlash prinsipini tushuntirish.</li><li><b>1. Qiziqtirish (5 daq):</b> Taqa magnit orasidagi yengil alyuminiy sterjendan tok o'tkazilsa, u «sakrab» chiqadi. Nega?</li><li><b>2. Yangi bilim (20 daq):</b> Amper kuchi F = IBL sin α, chap qo'l qoidasi, ramkaga ta'sir etuvchi moment M = NBIS sin α, ampermetr va voltmetr tuzilishi, karnay.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> Amper kuchi simulyatsiyasi, F(α) va F(I) grafiklari, magnitoelektrik asbob modeli.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Amper kuchi",
+    "<ul><li>Magnit maydonda joylashgan tokli o'tkazgichga kuch ta'sir qiladi — <b>Amper kuchi</b>:</li></ul><div class=\"f\">F<sub>A</sub> = I·B·L·sin α</div><ul><li>α — tok yo'nalishi va B vektori orasidagi burchak.</li><li>Tok B ga parallel bo'lsa (α = 0) — kuch nolga teng; perpendikulyar bo'lsa (α = 90°) — maksimal: F = IBL.</li><li>Bu formuladan B ning ta'rifi ham kelib chiqadi: B = F<sub>max</sub>/(IL).</li></ul>"
+   ],
+   [
+    "Chap qo'l qoidasi",
+    "<ul><li>Chap qo'l kaftini shunday tutamizki, magnit induksiya chiziqlari kaftga kirsin, to'rt barmoq tok yo'nalishini ko'rsatsin — shunda 90° ga ochilgan bosh barmoq <b>Amper kuchi</b> yo'nalishini ko'rsatadi.</li><li>Amper kuchi ham tokka, ham B ga perpendikulyar.</li><li>Tok yoki maydon yo'nalishi o'zgarsa — kuch teskariga o'zgaradi; ikkalasi birdan o'zgarsa — kuch yo'nalishi saqlanadi.</li></ul>"
+   ],
+   [
+    "Magnit maydonda tokli ramka",
+    "<ul><li>Bir jinsli maydondagi tokli ramkaning qarama-qarshi tomonlariga teskari yo'nalgan Amper kuchlari ta'sir qiladi — ular <b>juft kuch</b> hosil qilib, ramkani aylantiradi.</li><li>Aylantiruvchi moment:</li></ul><div class=\"f\">M = N·B·I·S·sin α</div><ul><li>α — ramka normali va B orasidagi burchak; S — ramka yuzi; N — o'ramlar soni.</li><li>Ramka tekisligi B ga perpendikulyar bo'lganda (α = 0) moment nolga teng — muvozanat holati.</li></ul>"
+   ],
+   [
+    "Magnitoelektrik asboblar",
+    "<ul><li>Ampermetr, voltmetr, galvanometr: doimiy magnit qutblari orasida yengil ramka (g'altak) joylashgan, unga strelka mahkamlangan.</li><li>Tok o'tganda Amper kuchlari momenti ramkani buradi, spiral prujina qarshilik qiladi. Muvozanatda burilish burchagi tokka proporsional: φ ~ I.</li><li>Shuning uchun bunday asboblarning shkalasi tekis (bir xil bo'laklarga bo'lingan).</li><li>Ramka tokini teskariga o'zgartirsa, strelka teskari og'adi — asbobda «+» va «−» qisqichlari bor.</li></ul>"
+   ],
+   [
+    "Amper kuchining qo'llanilishi",
+    "<ul><li>⚙️ Elektr dvigatellari — ramkaning aylanishi.</li><li>🔊 Karnay (dinamik): tovush chastotali tok g'altakka ta'sir qilib, diffuzorni tebrantiradi.</li><li>🚄 Relsli tezlatkich (railgun), elektromagnit nasoslar (suyuq metallarni haydash).</li><li>📏 Magnitoelektrik o'lchov asboblari.</li><li>🎧 Quloqchinlar, qattiq disk boshchasi aktuatori.</li></ul>"
+   ],
+   [
+    "Masala: Amper kuchi",
+    "<ul><li><b>1.</b> B = 0,5 T maydonda uzunligi 20 sm, tok kuchi 4 A bo'lgan o'tkazgich B ga 30° burchak ostida. F = ?</li><li>F = IBL sin α = 4·0,5·0,2·0,5 = 0,2 N.</li><li><b>2.</b> Massasi 10 g, uzunligi 10 sm gorizontal sterjen B = 0,2 T gorizontal maydonda «osilib» turishi uchun qanday tok kerak?</li><li>IBL = mg ⇒ I = mg/(BL) = 0,01·9,8/(0,2·0,1) = 4,9 A.</li><li><b>3.</b> 100 o'ramli, yuzi 4 sm² ramka B = 0,1 T da 2 mA tokda: M<sub>max</sub> = NBIS = 100·0,1·0,002·4·10⁻⁴ = 8·10⁻⁶ N·m.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Andre-Mari Amper</b> (1775–1836) — 1820-yilda tokli o'tkazgichlarning o'zaro ta'sirini va magnit maydonning tokka ta'sirini o'rgangan.</li><li><b>Maykl Faradey</b> (1821) — tokli simning magnit atrofida aylanishini ko'rsatgan («elektromagnit aylanish») — dvigatelning birinchi modeli.</li><li><b>Jak d'Arsonval</b> (1882) — ko'zg'usi va harakatlanuvchi g'altakli galvanometr.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">F = IBL·sin α</div><div class=\"f\">B = F<sub>max</sub>/(IL)</div><div class=\"f\">M = NBIS·sin α</div><div class=\"f\">φ ~ I (magnitoelektrik asbob)</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Amper kuchi qanday kattaliklarga bog'liq?</li><li>2. Qaysi holatda Amper kuchi nolga teng?</li><li>3. Chap qo'l qoidasini ta'riflang.</li><li>4. Magnit maydonda tokli ramka nima uchun aylanadi?</li><li>5. Magnitoelektrik asbob shkalasi nega tekis?</li><li>6. Karnay qanday ishlaydi?</li></ul>"
+   ],
+   [
+    "Xulosa",
+    "<ul><li>Magnit maydon tokli o'tkazgichga F = IBL sin α kuch bilan ta'sir qiladi.</li><li>Kuch yo'nalishi — chap qo'l qoidasi.</li><li>Ramkaga moment ta'sir qiladi — dvigatel va o'lchov asboblari asosi.</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> taqa magnit, yengil alyuminiy yoki mis sterjen, ikki rels (sim), tok manbai, reostat, ramka modeli, galvanometr, karnay.</li><li><b>Namoyishlar:</b> «qaltirovchi sterjen» tajribasi; galvanometrni ochib ichki tuzilishini ko'rsatish; karnayga batareya ulab diffuzor siljishini ko'rish.</li><li><b>Metodik maslahat:</b> chap qo'l qoidasini barcha o'quvchi qo'li bilan mashq qilsin; F(α) grafikdan sin bog'lanishini tahlil qildiring.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Amper kuchi formulasi?",
+    [
+     "F = IBL sin α",
+     "F = qvB sin α",
+     "F = μ₀I/(2πr)"
+    ],
+    0,
+    "Tokli o'tkazgichga ta'sir."
+   ],
+   [
+    "Tok B ga parallel bo'lsa, Amper kuchi…",
+    [
+     "nolga teng",
+     "maksimal",
+     "IBL ga teng"
+    ],
+    0,
+    "sin 0 = 0."
+   ],
+   [
+    "Amper kuchi yo'nalishi qaysi qoida bilan aniqlanadi?",
+    [
+     "Chap qo'l qoidasi",
+     "Parma qoidasi",
+     "Lens qoidasi"
+    ],
+    0,
+    "Kaftga B kiradi, barmoqlar — tok."
+   ],
+   [
+    "I = 2 A, B = 0,5 T, L = 0,4 m, α = 90°. F = ?",
+    [
+     "0,4 N",
+     "4 N",
+     "0,1 N"
+    ],
+    0,
+    "2·0,5·0,4."
+   ],
+   [
+    "Tok va maydon yo'nalishlari birdan o'zgarsa, kuch…",
+    [
+     "yo'nalishini saqlaydi",
+     "teskariga o'zgaradi",
+     "nolga aylanadi"
+    ],
+    0,
+    "Ikki marta teskari — avvalgi yo'nalish."
+   ],
+   [
+    "Tokli ramkaga ta'sir etuvchi moment?",
+    [
+     "M = NBIS sin α",
+     "M = NBI/S",
+     "M = IBL"
+    ],
+    0,
+    "Juft kuch momenti."
+   ],
+   [
+    "Magnitoelektrik asbob shkalasi tekis, chunki…",
+    [
+     "burilish burchagi tokka proporsional",
+     "magnit kuchsiz",
+     "prujina yo'q"
+    ],
+    0,
+    "φ ~ I."
+   ],
+   [
+    "Karnay ishlashi nimaga asoslangan?",
+    [
+     "Magnit maydonning tokli g'altakka ta'siriga",
+     "Elektrolizga",
+     "Fotoeffektga"
+    ],
+    0,
+    "Amper kuchi diffuzorni tebratadi."
+   ],
+   [
+    "Amper kuchi tokka va B ga nisbatan…",
+    [
+     "ikkalasiga ham perpendikulyar",
+     "tokka parallel",
+     "B ga parallel"
+    ],
+    0,
+    "Vektor ko'paytma."
+   ],
+   [
+    "B ning ta'rifi Amper kuchi orqali?",
+    [
+     "B = F_max/(IL)",
+     "B = FIL",
+     "B = IL/F"
+    ],
+    0,
+    "1 T = 1 N/(A·m)."
+   ],
+   [
+    "Ramka tekisligi B ga perpendikulyar bo'lsa, moment…",
+    [
+     "nolga teng",
+     "maksimal",
+     "cheksiz"
+    ],
+    0,
+    "Muvozanat holati."
+   ],
+   [
+    "Elektr dvigatel qanday hodisaga asoslangan?",
+    [
+     "Magnit maydonning tokli ramkaga ta'siri",
+     "Elektromagnit induksiya",
+     "Elektroliz"
+    ],
+    0,
+    "Amper kuchlari momenti."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "F = IBL sin α — Amper kuchi",
+     "B = F_max/(IL)",
+     "M = NBIS sin α — ramka momenti",
+     "IBL = mg — muvozanat sharti"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "F — kuch, N",
+     "B — induksiya, T",
+     "L — o'tkazgich uzunligi, m",
+     "M — moment, N·m",
+     "S — ramka yuzi, m²"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Amper kuchi — maydonning tokka ta'sir kuchi",
+     "Chap qo'l qoidasi — Amper kuchi yo'nalishi",
+     "Juft kuch — teng, qarama-qarshi, parallel kuchlar",
+     "Magnitoelektrik asbob — harakatlanuvchi g'altakli asbob"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Andre-Mari Amper (1820) — tok va maydon o'zaro ta'siri",
+     "Maykl Faradey (1821) — elektromagnit aylanish",
+     "Jak d'Arsonval (1882) — galvanometr",
+     "Ernst Verner fon Simens — dinamik karnay patenti (1877)"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Amper kuchi:</b> o'tkazgich taqa magnit qutblari orasida. Tok, induksiya, uzunlik va burchakni o'zgartiring — Amper kuchi F = IBL sin α va uning yo'nalishi (chap qo'l qoidasi).",
+   "<b>2. F(α) grafigi:</b> Amper kuchining tok va maydon orasidagi burchakka bog'liqligi — sinusoida. α = 90° da kuch maksimal.",
+   "<b>3. Magnitoelektrik asbob:</b> ampermetr modeli: magnit qutblari orasidagi ramkaga tok o'tganda moment ta'sir qiladi va strelka buriladi; prujina uni muvozanatlaydi. Burilish tokka proporsional.",
+   "<b>4. F(I) grafigi:</b> o'zgarmas maydonda Amper kuchi tok kuchiga to'g'ri proporsional. Turli B lar uchun to'g'ri chiziqlar og'malari BL ga teng."
+  ]
+ },
+ "52": {
+  "file": "mavzu52.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Tokli o'tkazgichlarning o'zaro ta'siri» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> parallel tokli o'tkazgichlarning o'zaro ta'sir kuchini Amper kuchi va to'g'ri tok maydoni orqali keltirib chiqarish; tok yo'nalishlariga ko'ra tortishish va itarishishni tushuntirish; amper birligining ta'rifi bilan tanishish.</li><li><b>1. Qiziqtirish (5 daq):</b> Ikki yengil folga tasmadan bir tomonga tok o'tkazilsa — ular yopishadi, qarama-qarshi — itariladi.</li><li><b>2. Yangi bilim (20 daq):</b> parallel toklarning o'zaro ta'siri, F/L = μ₀I₁I₂/(2πd), tortishish va itarishish, Nyutonning III qonuni, amperning ta'rifi (SI 2019).</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> ikki sim simulyatsiyasi, F/L(d) va F(I²) grafiklari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Amper tajribasi",
+    "<ul><li>1820-yilda Amper ikki parallel o'tkazgich tajribasini o'tkazdi:</li><li>Toklar <b>bir tomonga</b> oqsa — o'tkazgichlar <b>tortishadi</b>.</li><li>Toklar <b>qarama-qarshi</b> oqsa — <b>itarishadi</b>.</li><li>Bu elektr zaryadlarining ta'siriga «teskari»: bir xil zaryadlar itarishadi, bir xil yo'nalishdagi toklar esa tortishadi.</li><li>O'tkazgichlar umuman neytral — ta'sir faqat magnit maydon orqali.</li></ul>"
+   ],
+   [
+    "Ta'sir kuchini hisoblash",
+    "<ul><li>Birinchi tok ikkinchi sim joylashgan joyda maydon hosil qiladi: B₁ = μ₀I₁/(2πd).</li><li>Bu maydon ikkinchi simning L uzunlikdagi qismiga Amper kuchi bilan ta'sir qiladi: F = I₂B₁L.</li></ul><div class=\"f\">F = μ₀I₁I₂L/(2πd)</div><div class=\"f\">F/L = μ₀I₁I₂/(2πd)</div><ul><li>Nyutonning III qonuniga ko'ra ikkinchi sim birinchisiga ham shunday kuch bilan ta'sir qiladi.</li></ul>"
+   ],
+   [
+    "Yo'nalishni aniqlash",
+    "<ul><li>1) Parma qoidasi bilan I₁ ning ikkinchi sim joyidagi B₁ yo'nalishini topamiz.</li><li>2) Chap qo'l qoidasi bilan ikkinchi simga ta'sir etuvchi kuch yo'nalishini topamiz.</li><li>Natija: bir yo'nalishdagi toklar — tortishish, qarama-qarshi — itarishish.</li><li>Bitta o'tkazgichning parallel «tolalari» ham bir-biriga tortiladi — kuchli toklarda o'tkazgich siqiladi (pinch-effekt, plazmada).</li></ul>"
+   ],
+   [
+    "Amper birligi",
+    "<ul><li>Eski ta'rif (1948–2019): vakuumda 1 m masofada joylashgan ikki cheksiz uzun parallel o'tkazgichdan o'tib, har 1 m uzunlikka 2·10⁻⁷ N kuch bilan ta'sirlashuvchi o'zgarmas tok — <b>1 amper</b>.</li><li>Shundan μ₀ = 4π·10⁻⁷ T·m/A aniq qiymatga ega edi.</li><li>2019-yildan SI da amper elementar zaryadning aniq qiymati orqali ta'riflanadi: e = 1,602 176 634·10⁻¹⁹ C, 1 A = 1 C/s. Endi μ₀ tajribada o'lchanadi (≈ 4π·10⁻⁷).</li></ul>"
+   ],
+   [
+    "Texnikada hisobga olinishi",
+    "<ul><li>⚡ Qisqa tutashuvda toklar o'n minglab amperga yetadi — shinalar (yo'g'on o'tkazgichlar) orasidagi kuchlar ularni egib yuborishi mumkin; shinalar mustahkam izolyatorlarga mahkamlanadi.</li><li>🔌 Ikki simli kabelda toklar qarama-qarshi — simlar itarishadi.</li><li>🌀 G'altak o'ramlari bir yo'nalishdagi toklar — bir-biriga tortiladi (solenoid siqiladi).</li><li>☀️ Plazmadagi pinch-effekt — termoyadro qurilmalarida plazmani siqish usuli.</li></ul>"
+   ],
+   [
+    "Masala: o'zaro ta'sir",
+    "<ul><li><b>1.</b> Ikki parallel simdan 10 A va 20 A toklar bir tomonga o'tadi, orasi 5 sm. 1 m uzunlikka ta'sir kuchi?</li><li>F/L = 2·10⁻⁷·10·20/0,05 = 8·10⁻⁴ N/m; tortishish.</li><li><b>2.</b> Qisqa tutashuvda shinalardan 20 kA tok qarama-qarshi o'tadi, orasi 10 sm. 1 m ga kuch?</li><li>F/L = 2·10⁻⁷·(2·10⁴)²/0,1 = 800 N/m — juda katta!</li><li><b>3.</b> Masofa 2 marta oshsa, kuch? — 2 marta kamayadi; har ikki tok 2 marta oshsa — 4 marta ortadi.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Andre-Mari Amper</b> — 1820-yil sentyabrida Ersted kashfiyotidan bir hafta o'tib parallel toklar o'zaro ta'sirini ko'rsatdi.</li><li>Maksvell Amperni «elektrning Nyutoni» deb atagan.</li><li>1881-yilda tok birligiga Amper nomi berilgan.</li><li>2019-yil 20-maydan SI asosiy birliklari fundamental doimiylar orqali qayta ta'riflandi.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">B₁ = μ₀I₁/(2πd)</div><div class=\"f\">F = I₂B₁L</div><div class=\"f\">F/L = μ₀I₁I₂/(2πd)</div><div class=\"f\">μ₀/(2π) = 2·10⁻⁷ T·m/A</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Qanday holatda parallel toklar tortishadi, qanday holatda itarishadi?</li><li>2. Ta'sir kuchi formulasini keltirib chiqaring.</li><li>3. Kuch masofaga qanday bog'liq?</li><li>4. Amperning eski ta'rifini ayting.</li><li>5. Nega qisqa tutashuv shinalarni egishi mumkin?</li><li>6. Solenoid o'ramlari bir-biriga qanday ta'sir qiladi?</li></ul>"
+   ],
+   [
+    "Xulosa",
+    "<ul><li>Parallel toklar magnit maydon orqali ta'sirlashadi.</li><li>Bir yo'nalishli toklar tortishadi, qarama-qarshilari itarishadi.</li><li>F/L = μ₀I₁I₂/(2πd).</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> ikki yengil alyuminiy folga tasma, kuchli tok manbai (akkumulyator, qisqa muddat!), kalit, shtativ.</li><li><b>Namoyishlar:</b> folga tasmalar tortishishi va itarishishi; animatsiyada kuch vektorlarini ko'rsatish.</li><li><b>Metodik maslahat:</b> elektr (Kulon) va magnit (Amper) ta'sirlarini taqqoslash jadvali; kuchli tok bilan tajribani qisqa muddat bajaring — xavfsizlik!</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Bir tomonga oqayotgan parallel toklar…",
+    [
+     "tortishadi",
+     "itarishadi",
+     "ta'sirlashmaydi"
+    ],
+    0,
+    "Amper tajribasi."
+   ],
+   [
+    "Qarama-qarshi toklar…",
+    [
+     "itarishadi",
+     "tortishadi",
+     "aylanadi"
+    ],
+    0,
+    "Kuch yo'nalishi teskari."
+   ],
+   [
+    "F/L formulasi?",
+    [
+     "μ₀I₁I₂/(2πd)",
+     "μ₀I₁I₂d/(2π)",
+     "kq₁q₂/d²"
+    ],
+    0,
+    "Amper kuchi + to'g'ri tok maydoni."
+   ],
+   [
+    "Masofa 2 marta ortsa, kuch…",
+    [
+     "2 marta kamayadi",
+     "4 marta kamayadi",
+     "o'zgarmaydi"
+    ],
+    0,
+    "F ∝ 1/d."
+   ],
+   [
+    "Har ikki tok 3 marta ortsa, kuch…",
+    [
+     "9 marta ortadi",
+     "3 marta ortadi",
+     "6 marta ortadi"
+    ],
+    0,
+    "F ∝ I₁I₂."
+   ],
+   [
+    "Simlar o'zaro ta'siri qaysi maydon orqali?",
+    [
+     "Magnit",
+     "Elektr",
+     "Gravitatsion"
+    ],
+    0,
+    "Simlar neytral."
+   ],
+   [
+    "Amperning eski ta'rifida 1 m ga kuch?",
+    [
+     "2·10⁻⁷ N",
+     "1 N",
+     "9·10⁹ N"
+    ],
+    0,
+    "1 m masofada, 1 A tok."
+   ],
+   [
+    "2019-yildan amper nimaga asoslanadi?",
+    [
+     "Elementar zaryadning aniq qiymatiga",
+     "Kumush voltametriga",
+     "Platina etaloniga"
+    ],
+    0,
+    "e = 1,602 176 634·10⁻¹⁹ C."
+   ],
+   [
+    "I₁ = I₂ = 10 A, d = 0,1 m. F/L = ?",
+    [
+     "2·10⁻⁴ N/m",
+     "2·10⁻³ N/m",
+     "2·10⁻⁵ N/m"
+    ],
+    0,
+    "2·10⁻⁷·100/0,1."
+   ],
+   [
+    "Solenoid o'ramlari bir-biriga…",
+    [
+     "tortiladi",
+     "itariladi",
+     "ta'sir qilmaydi"
+    ],
+    0,
+    "Toklar bir yo'nalishda."
+   ],
+   [
+    "Ikkinchi sim birinchisiga qanday kuch bilan ta'sir qiladi?",
+    [
+     "Teng va qarama-qarshi",
+     "Ikki marta katta",
+     "Nol"
+    ],
+    0,
+    "Nyutonning III qonuni."
+   ],
+   [
+    "Pinch-effekt — bu…",
+    [
+     "Tokli plazmaning o'z maydonida siqilishi",
+     "Simning qizishi",
+     "Elektroliz"
+    ],
+    0,
+    "Parallel tok tolalari tortishadi."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "F/L = μ₀I₁I₂/(2πd)",
+     "B₁ = μ₀I₁/(2πd)",
+     "F = I₂B₁L",
+     "1 A = 1 C/s"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "F/L — uzunlik birligiga kuch, N/m",
+     "I₁, I₂ — toklar, A",
+     "d — masofa, m",
+     "μ₀ — magnit doimiysi, T·m/A (H/m)"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Parallel toklar ta'siri — magnit o'zaro ta'sir",
+     "Pinch-effekt — tokli plazma siqilishi",
+     "Shina — yo'g'on to'g'ri o'tkazgich",
+     "SI — xalqaro birliklar tizimi"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Andre-Mari Amper (1820) — parallel toklar tajribasi",
+     "Jeyms Klerk Maksvell — Amperni «elektrning Nyutoni» degan",
+     "Xalqaro o'lchovlar byurosi (2019) — SI qayta ta'rifi"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Ikki parallel tok:</b> ikki parallel simdagi toklar va ular orasidagi masofani o'zgartiring. Toklar bir tomonga oqsa — tortishadi, qarama-qarshi — itarishadi. F/L = μ₀I₁I₂/(2πd).",
+   "<b>2. F/L — masofa grafigi:</b> o'zaro ta'sir kuchi masofaga teskari proporsional (giperbola).",
+   "<b>3. Qisqa tutashuvda shinalar:</b> qarama-qarshi toklar o'tuvchi shinalar modeli. Toklarni oshiring va shinalarni yaqinlashtiring — itarishish kuchi qanday o'zgaradi? Haqiqiy qisqa tutashuvda toklar o'n minglab amperga yetadi.",
+   "<b>4. F — tok kvadrati:</b> ikkala tok teng bo'lsa (I₁ = I₂ = I), kuch I² ga proporsional: tok 2 marta oshsa — kuch 4 marta."
+  ]
+ },
+ "53": {
+  "file": "mavzu53.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Tokli o'tkazgichni magnit maydonda ko'chirishda bajarilgan ish» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> Amper kuchining ishini hisoblash; magnit oqimi tushunchasini kiritish; ishni magnit oqimi o'zgarishi orqali ifodalash (A = IΔΦ); energiya saqlanishi nuqtai nazaridan ishning manbaini tushuntirish.</li><li><b>1. Qiziqtirish (5 daq):</b> «Relsdagi sterjen o'z-o'zidan dumalaydi — bu energiya qayerdan?»</li><li><b>2. Yangi bilim (20 daq):</b> Amper kuchining ishi A = IBLs, magnit oqimi Φ = BS cos α, veber, A = IΔΦ, ramkani burishdagi ish, energiya manbai.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> relslardagi sterjen, A(s), Φ(α) va A(B) grafiklari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Amper kuchining ishi",
+    "<ul><li>Bir jinsli maydonda relslar ustida turgan L uzunlikdagi sterjenga F = IBL kuch ta'sir qiladi (I ⊥ B).</li><li>Sterjen kuch yo'nalishida s masofaga ko'chsa, Amper kuchi ish bajaradi:</li></ul><div class=\"f\">A = F·s = I·B·L·s</div><ul><li>L·s = ΔS — sterjen «chizgan» yuza (kontur yuzining o'zgarishi).</li></ul>"
+   ],
+   [
+    "Magnit oqimi",
+    "<ul><li>Yuzasi S bo'lgan tekis kontur orqali <b>magnit oqimi</b> (induksiya oqimi):</li></ul><div class=\"f\">Φ = B·S·cos α</div><ul><li>α — B va kontur normali orasidagi burchak.</li><li>Birligi — <b>veber</b> (Wb): 1 Wb = 1 T·m².</li><li>Φ kontur orqali o'tuvchi induksiya chiziqlari soniga proporsional. α = 90° da (chiziqlar konturga parallel) Φ = 0.</li></ul>"
+   ],
+   [
+    "Ish va magnit oqimi",
+    "<ul><li>Sterjen ko'chganda kontur orqali oqim ΔΦ = B·ΔS = BLs ga o'zgaradi. Demak:</li></ul><div class=\"f\">A = I·ΔΦ</div><ul><li>Tokli kontur maydonda harakatlanganda yoki deformatsiyalanganda Amper kuchlari ishi tok kuchi va oqim o'zgarishi ko'paytmasiga teng.</li><li>Bu formula ixtiyoriy shakldagi kontur uchun ham o'rinli (I o'zgarmas bo'lsa).</li></ul>"
+   ],
+   [
+    "Ramkani burishda bajarilgan ish",
+    "<ul><li>Tokli ramka maydonda burilganda oqim Φ = BS cos α o'zgaradi. Ramka 90° dan 0° gacha burilsa: ΔΦ = BS.</li><li>Bajarilgan ish:</li></ul><div class=\"f\">A = N·I·B·S·(cos α₂ − cos α₁)</div><ul><li>Ramka o'z-o'zidan shunday buriladiki, u orqali oqim ortadi (ramka maydoni tashqi maydon bilan bir yo'nalishga intiladi).</li></ul>"
+   ],
+   [
+    "Energiya qayerdan?",
+    "<ul><li>Amper kuchi bajargan ish tok manbaining energiyasi hisobidan bajariladi — magnit maydon faqat «vositachi».</li><li>Sterjen harakatlanganda unda induksiya EYuK hosil bo'ladi va u manba EYuK iga qarshi yo'nalgan (Lens qoidasi) — manba qo'shimcha ish bajaradi.</li><li>Shunday qilib, elektr energiya → mexanik energiya: elektr dvigatelining fizik asosi.</li></ul>"
+   ],
+   [
+    "Masala: Amper kuchi ishi",
+    "<ul><li><b>1.</b> B = 0,4 T, L = 0,5 m, I = 10 A. Sterjen 20 sm siljidi. A = ?</li><li>A = IBLs = 10·0,4·0,5·0,2 = 0,4 J.</li><li><b>2.</b> Yuzi 100 sm² ramka B = 0,2 T da. Normal B bilan 60° burchak hosil qiladi. Φ = ?</li><li>Φ = BS cos 60° = 0,2·0,01·0,5 = 10⁻³ Wb = 1 mWb.</li><li><b>3.</b> 2 A tokli kontur orqali oqim 3 mWb dan 8 mWb gacha ortdi. A = ?</li><li>A = IΔΦ = 2·5·10⁻³ = 10⁻² J = 10 mJ.</li></ul>"
+   ],
+   [
+    "Turmushda va texnikada",
+    "<ul><li>⚙️ Elektr dvigatellari — Amper kuchlari ishi mexanik ishga aylanadi.</li><li>🚄 Elektromagnit tezlatkichlar (relsli to'p, aviatashuvchi katapultasi).</li><li>🧲 Lineyka dvigatellar — magnit levitatsiyali poyezdlar (Maglev), avtomatik eshiklar.</li><li>🔈 Karnay: g'altakni siljitishda Amper kuchi ishi tovush energiyasiga aylanadi.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Maykl Faradey</b> — «kuch chiziqlari» va ular sonini (oqimni) fizik tasavvur sifatida kiritgan.</li><li><b>Vilgelm Veber</b> (1804–1891) — elektromagnit o'lchovlar tizimi; oqim birligi uning nomi bilan.</li><li><b>Moritz Yakobi</b> (1834) — birinchi amaliy elektr dvigateli; 1838-yilda u bilan qayiq Neva daryosida suzgan.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">A = I·B·L·s</div><div class=\"f\">Φ = B·S·cos α</div><div class=\"f\">A = I·ΔΦ</div><div class=\"f\">1 Wb = 1 T·m²</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Amper kuchining ishi qanday hisoblanadi?</li><li>2. Magnit oqimi nima? Birligi?</li><li>3. Qaysi holatda oqim nolga teng?</li><li>4. A = IΔΦ formulasini keltirib chiqaring.</li><li>5. Amper kuchi ishi qaysi energiya hisobidan bajariladi?</li><li>6. Ramka maydonda qaysi holatga intiladi?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> ikki rels, yengil silindr (alyuminiy trubka), taqa magnitlar, akkumulyator, kalit, chizg'ich.</li><li><b>Namoyishlar:</b> relsdagi silindr dumalashi; tok yo'nalishini o'zgartirib, harakat yo'nalishi o'zgarishini ko'rsatish.</li><li><b>Metodik maslahat:</b> magnit oqimini «chiziqlar soni» orqali grafik tushuntiring; keyingi mavzu (elektromagnit induksiya) uchun asos ekanini ta'kidlang.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Amper kuchining ishi?",
+    [
+     "A = IBLs",
+     "A = IBL/s",
+     "A = qU"
+    ],
+    0,
+    "F = IBL, A = Fs."
+   ],
+   [
+    "Magnit oqimi formulasi?",
+    [
+     "Φ = BS cos α",
+     "Φ = B/S",
+     "Φ = BIL"
+    ],
+    0,
+    "α — B va normal orasidagi burchak."
+   ],
+   [
+    "Magnit oqimi birligi?",
+    [
+     "Veber (Wb)",
+     "Tesla (T)",
+     "Genri (H)"
+    ],
+    0,
+    "1 Wb = 1 T·m²."
+   ],
+   [
+    "Kontur tekisligi B ga parallel bo'lsa, oqim…",
+    [
+     "nolga teng",
+     "maksimal",
+     "BS ga teng"
+    ],
+    0,
+    "α = 90°."
+   ],
+   [
+    "Ishni oqim orqali ifodalash?",
+    [
+     "A = IΔΦ",
+     "A = Φ/I",
+     "A = IΦ²"
+    ],
+    0,
+    "ΔΦ = BLs."
+   ],
+   [
+    "I = 2 A, ΔΦ = 0,5 Wb. A = ?",
+    [
+     "1 J",
+     "4 J",
+     "0,25 J"
+    ],
+    0,
+    "A = IΔΦ."
+   ],
+   [
+    "Amper kuchi ishi qaysi energiya hisobidan?",
+    [
+     "Tok manbai energiyasi",
+     "Magnit maydon energiyasi",
+     "Issiqlik"
+    ],
+    0,
+    "Maydon — vositachi."
+   ],
+   [
+    "B = 0,5 T, S = 0,02 m², α = 0. Φ = ?",
+    [
+     "0,01 Wb",
+     "0,1 Wb",
+     "0,025 Wb"
+    ],
+    0,
+    "0,5·0,02."
+   ],
+   [
+    "Ramka maydonda qanday buriladi?",
+    [
+     "U orqali oqim ortadigan tomonga",
+     "Oqim kamayadigan tomonga",
+     "Burilmaydi"
+    ],
+    0,
+    "Ish musbat."
+   ],
+   [
+    "Birinchi amaliy elektr dvigatelini kim yaratgan?",
+    [
+     "M. Yakobi",
+     "V. Veber",
+     "Ersted"
+    ],
+    0,
+    "1834-yil."
+   ],
+   [
+    "1 Wb = ?",
+    [
+     "1 T·m²",
+     "1 T/m²",
+     "1 A·m"
+    ],
+    0,
+    "Oqim = induksiya × yuza."
+   ],
+   [
+    "Sterjen siljishi 2 marta ortsa, ish…",
+    [
+     "2 marta ortadi",
+     "4 marta ortadi",
+     "o'zgarmaydi"
+    ],
+    0,
+    "A ∝ s."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "A = IBLs — Amper kuchi ishi",
+     "Φ = BS cos α — magnit oqimi",
+     "A = IΔΦ",
+     "A = NIBS(cos α₂ − cos α₁) — ramka"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "A — ish, J",
+     "Φ — magnit oqimi, Wb",
+     "s — siljish, m",
+     "S — yuza, m²"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Magnit oqimi — konturdan o'tuvchi induksiya oqimi",
+     "Veber — oqim birligi (T·m²)",
+     "Kontur — yopiq o'tkazgich",
+     "Lineyka dvigatel — to'g'ri chiziqli harakat dvigateli"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Maykl Faradey — kuch chiziqlari tushunchasi",
+     "Vilgelm Veber — elektromagnit birliklar",
+     "Moritz Yakobi (1834) — amaliy elektr dvigatel"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Relsdagi sterjen: Amper kuchi ishi:</b> bir jinsli maydondagi (⊗ — bizdan) relslar ustida tokli sterjen. Amper kuchi uni s masofaga siljitadi va A = IBLs ish bajaradi; kontur yuzi ortib, oqim ΔΦ = BLs ga o'zgaradi.",
+   "<b>2. A(s) grafigi:</b> Amper kuchi o'zgarmas — ish ko'chishga to'g'ri proporsional.",
+   "<b>3. Magnit oqimi Φ(α):</b> kontur orqali oqim Φ = BS cos α. Burchak 90° bo'lganda oqim nol, 0° da maksimal.",
+   "<b>4. Ishning induksiyaga bog'liqligi:</b> I = 5 A, L = 0,5 m, s = 0,2 m bo'lganda ish induksiyaga proporsional: A = IΔΦ."
+  ]
+ },
+ "54": {
+  "file": "mavzu54.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Magnit maydonda zaryadning harakati» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> Lorens kuchini Amper kuchidan keltirib chiqarish; zaryadli zarraning bir jinsli magnit maydondagi aylanma va spiral harakatini tahlil qilish; mass-spektrometr, siklotron va qutb shafag'i bilan tanishish.</li><li><b>1. Qiziqtirish (5 daq):</b> Qutb shafag'i fotosuratlari: «Nega shafaq faqat qutblar yaqinida?»</li><li><b>2. Yangi bilim (20 daq):</b> Lorens kuchi F = qvB sin α, chap qo'l qoidasi (musbat zaryad uchun), aylana radiusi r = mv/(qB), davr T = 2πm/(qB), spiral harakat, mass-spektrometr, siklotron.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> Lorens kuchi va aylanma harakat, spiral, mass-spektrometr simulyatsiyalari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Lorens kuchi",
+    "<ul><li>Amper kuchi — o'tkazgichdagi harakatlanayotgan zaryadlarga ta'sir etuvchi kuchlar yig'indisi. Bitta zaryadga ta'sir etuvchi kuch — <b>Lorens kuchi</b>:</li></ul><div class=\"f\">F<sub>L</sub> = |q|·v·B·sin α</div><ul><li>α — tezlik va B orasidagi burchak.</li><li>Yo'nalishi: musbat zaryad uchun chap qo'l qoidasi (to'rt barmoq — v bo'ylab); manfiy zaryad uchun — teskari.</li><li>Lorens kuchi tezlikka perpendikulyar — u <b>ish bajarmaydi</b>, zarra kinetik energiyasini o'zgartirmaydi, faqat yo'nalishini o'zgartiradi.</li></ul>"
+   ],
+   [
+    "Aylana bo'ylab harakat",
+    "<ul><li>Zarra B ga perpendikulyar (α = 90°) uchib kirsa, Lorens kuchi markazga intilma kuch vazifasini bajaradi: qvB = mv²/r.</li></ul><div class=\"f\">r = m·v/(|q|·B)</div><div class=\"f\">T = 2π·m/(|q|·B)</div><ul><li>Aylanish davri tezlikka va radiusga <b>bog'liq emas</b> — siklotron ishlashi shunga asoslangan.</li><li>Og'ir zarra katta radiusli, yengil zarra kichik radiusli aylana chizadi.</li></ul>"
+   ],
+   [
+    "Spiral bo'ylab harakat",
+    "<ul><li>Agar tezlik B ga α burchak ostida yo'nalgan bo'lsa, uni ikki tashkil etuvchiga ajratamiz: v⊥ = v sin α va v∥ = v cos α.</li><li>v⊥ — aylanma harakat (r = mv sin α/(qB)), v∥ — maydon bo'ylab tekis harakat. Natija — <b>vint chizig'i (spiral)</b>.</li><li>Spiral qadami:</li></ul><div class=\"f\">h = v∥·T = 2πm·v·cos α/(|q|B)</div><ul><li>Zarralar maydon chiziqlari bo'ylab «o'raladi» — Yerning radiatsiya kamarlari va qutb shafag'i shundan.</li></ul>"
+   ],
+   [
+    "Mass-spektrometr",
+    "<ul><li>Ionlar bir xil tezlikda (tezlik selektori orqali) bir jinsli magnit maydonga kiradi va yarim aylana chizib, fotoplastinka yoki detektorga tushadi.</li><li>Tushish nuqtasi: x = 2r = 2mv/(qB) — ion massasiga proporsional.</li><li>Izotoplarni ajratish, moddalar tarkibini aniqlash, kriminalistika va tibbiyotda qo'llanadi.</li><li>Tezlik selektori: elektr va magnit kuchlar teng bo'lganda (qE = qvB) faqat v = E/B tezlikdagi zarralar to'g'ri o'tadi.</li></ul>"
+   ],
+   [
+    "Siklotron va tezlatkichlar",
+    "<ul><li><b>Siklotron</b> (E. Lourens, 1931): ikki yarim silindrsimon «duant» orasidagi tirqishda o'zgaruvchan elektr maydon zarrani har yarim aylanishda tezlatadi; magnit maydon uni aylana bo'ylab buradi.</li><li>Generator chastotasi zarra aylanish chastotasiga teng: ν = qB/(2πm).</li><li>Zamonaviy tezlatkichlar: Katta adron kollayderi (LHC, 27 km), tibbiyot siklotronlari (proton terapiya, izotoplar).</li></ul>"
+   ],
+   [
+    "Masala: Lorens kuchi",
+    "<ul><li><b>1.</b> Proton 10⁶ m/s tezlikda B = 0,1 T maydonga perpendikulyar uchib kirdi. F, r, T = ?</li><li>F = qvB = 1,6·10⁻¹⁹·10⁶·0,1 = 1,6·10⁻¹⁴ N.</li><li>r = mv/(qB) = 1,67·10⁻²⁷·10⁶/(1,6·10⁻¹⁹·0,1) ≈ 0,104 m ≈ 10 sm.</li><li>T = 2πm/(qB) ≈ 6,6·10⁻⁷ s.</li><li><b>2.</b> Elektron uchun (shu v va B da) r ≈ 5,7·10⁻⁵ m — 1840 marta kichik.</li></ul>"
+   ],
+   [
+    "Tabiatda va texnikada",
+    "<ul><li>🌌 Qutb shafag'i: Quyosh shamoli zarralari Yer magnit maydoni chiziqlari bo'ylab spiral harakatlanib, qutblar yaqinida atmosferaga kiradi.</li><li>🛡 Van Allen radiatsiya kamarlari — Yer maydonida «qamalgan» zarralar.</li><li>📺 Eski kineskop televizorlar va elektron mikroskoplarda nurni magnit bilan og'dirish.</li><li>🏥 Proton terapiya va PET uchun izotoplar — siklotronlarda.</li><li>☀️ Tokamak — plazmani magnit maydon bilan ushlab turish.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Hendrik Lorens</b> (1853–1928) — elektron nazariyasi, 1895-yilda zaryadga ta'sir kuchi ifodasini bergan; 1902-yil Nobel mukofoti.</li><li><b>J. J. Tomson</b> (1897) — katod nurlarini elektr va magnit maydonda og'dirib, elektronning q/m nisbatini o'lchagan.</li><li><b>Ernest Lourens</b> (1931) — siklotron ixtirochisi, 1939-yil Nobel mukofoti.</li><li><b>Frensis Aston</b> (1919) — mass-spektrograf, izotoplar kashfiyoti.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">F<sub>L</sub> = |q|vB·sin α</div><div class=\"f\">r = mv/(|q|B)</div><div class=\"f\">T = 2πm/(|q|B)</div><div class=\"f\">h = 2πmv·cos α/(|q|B)</div><div class=\"f\">v = E/B (tezlik selektori)</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Lorens kuchi nimaga bog'liq?</li><li>2. Nega Lorens kuchi ish bajarmaydi?</li><li>3. Zarra qanday holatda aylana, qanday holatda spiral chizadi?</li><li>4. Aylanish davri tezlikka bog'liqmi?</li><li>5. Mass-spektrometr qanday ishlaydi?</li><li>6. Qutb shafag'i qanday hosil bo'ladi?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> elektron-nurli trubka (ossillograf) yoki eski kineskop, kuchli doimiy magnit, Teltron trubkasi (bo'lsa).</li><li><b>Namoyishlar:</b> elektron nurini magnit bilan og'dirish; magnitni teskari qilib og'ish yo'nalishini o'zgartirish.</li><li><b>Metodik maslahat:</b> Lorens kuchi va Amper kuchi bog'lanishini ko'rsating (F_A = N·F_L); simulyatsiyada elektron va proton radiuslarini taqqoslatib, massa rolini muhokama qiling.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Lorens kuchi formulasi?",
+    [
+     "F = |q|vB sin α",
+     "F = IBL sin α",
+     "F = qE"
+    ],
+    0,
+    "Bitta zaryadga ta'sir."
+   ],
+   [
+    "Lorens kuchi ish bajaradimi?",
+    [
+     "Yo'q, u tezlikka perpendikulyar",
+     "Ha, doim",
+     "Faqat elektron uchun"
+    ],
+    0,
+    "Kinetik energiya o'zgarmaydi."
+   ],
+   [
+    "Zarra B ga perpendikulyar uchib kirsa, traektoriya…",
+    [
+     "aylana",
+     "parabola",
+     "to'g'ri chiziq"
+    ],
+    0,
+    "Markazga intilma kuch."
+   ],
+   [
+    "Aylana radiusi?",
+    [
+     "r = mv/(|q|B)",
+     "r = qB/(mv)",
+     "r = mvB/q"
+    ],
+    0,
+    "qvB = mv²/r."
+   ],
+   [
+    "Aylanish davri tezlikka…",
+    [
+     "bog'liq emas",
+     "to'g'ri proporsional",
+     "teskari proporsional"
+    ],
+    0,
+    "T = 2πm/(qB)."
+   ],
+   [
+    "Tezlik B ga parallel bo'lsa…",
+    [
+     "zarra to'g'ri chiziq bo'ylab harakatlanadi",
+     "aylana chizadi",
+     "to'xtaydi"
+    ],
+    0,
+    "sin 0 = 0."
+   ],
+   [
+    "Burchak ostida uchib kirgan zarra traektoriyasi?",
+    [
+     "Spiral (vint chizig'i)",
+     "Ellips",
+     "Giperbola"
+    ],
+    0,
+    "Aylanma + ilgarilanma."
+   ],
+   [
+    "Bir xil v va B da elektron radiusi protonnikidan…",
+    [
+     "~1840 marta kichik",
+     "~1840 marta katta",
+     "teng"
+    ],
+    0,
+    "r ∝ m."
+   ],
+   [
+    "Mass-spektrometrda ionlar nimasi bo'yicha ajratiladi?",
+    [
+     "Massasi (m/q) bo'yicha",
+     "Rangi bo'yicha",
+     "Haroratiga ko'ra"
+    ],
+    0,
+    "x = 2mv/(qB)."
+   ],
+   [
+    "Siklotron ixtirochisi?",
+    [
+     "E. Lourens",
+     "H. Lorens",
+     "J. Tomson"
+    ],
+    0,
+    "1931-yil."
+   ],
+   [
+    "Qutb shafag'i sababi?",
+    [
+     "Quyosh shamoli zarralarining Yer maydonidagi harakati",
+     "Oy nuri",
+     "Bulutlar"
+    ],
+    0,
+    "Zarralar maydon chiziqlari bo'ylab qutbga boradi."
+   ],
+   [
+    "Tezlik selektorida o'tadigan zarralar tezligi?",
+    [
+     "v = E/B",
+     "v = B/E",
+     "v = EB"
+    ],
+    0,
+    "qE = qvB."
+   ],
+   [
+    "Manfiy zaryad uchun Lorens kuchi yo'nalishi…",
+    [
+     "chap qo'l qoidasidagiga teskari",
+     "bir xil",
+     "doim pastga"
+    ],
+    0,
+    "Ishora o'zgaradi."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "F_L = |q|vB sin α — Lorens kuchi",
+     "r = mv/(|q|B)",
+     "T = 2πm/(|q|B)",
+     "h = 2πmv cos α/(|q|B) — spiral qadami",
+     "v = E/B — tezlik selektori"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "q — zaryad, C",
+     "v — tezlik, m/s",
+     "m — massa, kg (proton 1,67·10⁻²⁷, elektron 9,1·10⁻³¹)",
+     "r — radius, m",
+     "T — davr, s"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Lorens kuchi — maydonning zaryadga ta'siri",
+     "Mass-spektrometr — ionlarni massa bo'yicha ajratuvchi asbob",
+     "Siklotron — aylanma zarralar tezlatkichi",
+     "Radiatsiya kamari — Yer maydonida ushlangan zarralar"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Hendrik Lorens (1895) — Lorens kuchi",
+     "J. J. Tomson (1897) — elektron",
+     "Frensis Aston (1919) — mass-spektrograf",
+     "Ernest Lourens (1931) — siklotron"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Aylana bo'ylab harakat:</b> zarra B ga perpendikulyar uchib kirgan (⊗ — maydon bizdan). Yashil — tezlik, qizil — Lorens kuchi (markazga yo'nalgan). Proton uchun B ni 50–500 mT oralig'ida oling.",
+   "<b>2. Spiral harakat:</b> tezlik B ga α burchak ostida — zarra vint chizig'i bo'ylab harakatlanadi. α = 90° da aylana, α → 0° da to'g'ri chiziqqa yaqin.",
+   "<b>3. r(v) grafigi:</b> aylana radiusi tezlikka to'g'ri, induksiyaga teskari proporsional (proton).",
+   "<b>4. Mass-spektrometr:</b> bir xil tezlikdagi vodorod va geliy izotoplari ionlari magnit maydonda turli radiusli yarim aylana chizadi: x = 2mv/(qB)."
+  ]
+ },
+ "55": {
+  "file": "mavzu55.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «O'zgarmas tok elektr dvigateli» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> o'zgarmas tok elektr dvigatelining tuzilishi (stator, rotor-yakor, kollektor, cho'tkalar) va ishlash prinsipini tushuntirish; aylantiruvchi moment, quvvat va FIK ni hisoblash; dvigatellarning qo'llanilishini ko'rsatish.</li><li><b>1. Qiziqtirish (5 daq):</b> Elektr samokat, dron, o'yinchoq mashina — «Ularni nima aylantiradi?»</li><li><b>2. Yangi bilim (20 daq):</b> tokli ramkaga moment, kollektorning vazifasi, dvigatel qismlari, aylanish chastotasi va teskari EYuK, mexanik quvvat P = Mω, FIK.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> dvigatel modeli, M(α) grafigi, quvvat va FIK, kollektorsiz ramka simulyatsiyalari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Ishlash prinsipi",
+    "<ul><li>Magnit maydondagi tokli ramkaga Amper kuchlari juft kuch hosil qiladi: M = NBIS sin α.</li><li>Agar tok yo'nalishi o'zgarmasa, ramka muvozanat holatidan o'tgach moment teskariga o'zgaradi va ramka faqat tebranadi.</li><li>Uzluksiz aylanish uchun har yarim aylanishda ramkadagi tok yo'nalishini o'zgartirish kerak — buni <b>kollektor</b> bajaradi.</li></ul>"
+   ],
+   [
+    "Kollektor va cho'tkalar",
+    "<ul><li><b>Kollektor</b> — o'qqa mahkamlangan, bir-biridan izolyatsiyalangan mis yarim halqalar (plastinalar); ramka uchlari ularga ulangan.</li><li><b>Cho'tkalar</b> (grafit) — qo'zg'almas kontaktlar, ular orqali tok manbaidan keladi.</li><li>Ramka muvozanat holatidan o'tayotganda cho'tkalar boshqa yarim halqaga o'tadi — ramkadagi tok yo'nalishi o'zgaradi, moment yo'nalishi saqlanadi.</li><li>Ko'p o'ramli yakor va ko'p plastinali kollektor momentni tekis qiladi.</li></ul>"
+   ],
+   [
+    "Dvigatel tuzilishi",
+    "<ul><li><b>Stator</b> (qo'zg'almas qism) — doimiy magnitlar yoki elektromagnitlar (qo'zg'atish chulg'ami) — magnit maydon hosil qiladi.</li><li><b>Rotor (yakor)</b> — po'lat o'zakdagi pazlarga joylashtirilgan chulg'amlar.</li><li><b>Kollektor</b> va <b>cho'tkalar</b> — tokni yakorga uzatadi va yo'nalishini almashtiradi.</li><li>Po'lat o'zak maydonni kuchaytiradi (ferromagnetik — §58).</li></ul>"
+   ],
+   [
+    "Teskari EYuK va quvvat",
+    "<ul><li>Aylanayotgan yakor chulg'amlarida induksiya EYuK hosil bo'ladi va u manba kuchlanishiga qarshi yo'nalgan (Lens qoidasi): U = ε + IR.</li><li>Ishga tushirishda (ω = 0) ε = 0 — tok juda katta (I = U/R); shuning uchun kuchli dvigatellar ishga tushirish reostati bilan ulanadi.</li><li>Mexanik quvvat:</li></ul><div class=\"f\">P<sub>mex</sub> = ε·I = M·ω</div><div class=\"f\">η = P<sub>mex</sub>/(U·I) = ε/U</div>"
+   ],
+   [
+    "O'zgarmas tok dvigatelining afzalliklari",
+    "<ul><li>Aylanish tezligini keng oraliqda ravon boshqarish (kuchlanishni o'zgartirib).</li><li>Ishga tushirishda katta moment — tramvay, trolleybus, metro, elektrovozlarda qo'llanadi.</li><li>Akkumulyator bilan ishlaydi: avtomobil starteri, o'yinchoqlar, dronlar, elektr asboblar.</li><li>Kamchiligi: cho'tka va kollektor yeyiladi, uchqun chiqadi — zamonaviy cho'tkasiz (BLDC) dvigatellarda elektron kommutatsiya.</li></ul>"
+   ],
+   [
+    "Masala: dvigatel",
+    "<ul><li><b>1.</b> Ramka: N = 200, S = 40 sm², B = 0,5 T, I = 3 A. Maksimal moment?</li><li>M = NBIS = 200·0,5·3·4·10⁻³ = 1,2 N·m.</li><li><b>2.</b> Dvigatel 220 V da 5 A tok oladi, yakor qarshiligi 4 Ω. Teskari EYuK, mexanik quvvat va FIK?</li><li>ε = U − IR = 220 − 20 = 200 V; P = εI = 1000 W; η = 200/220 ≈ 91 %.</li><li><b>3.</b> Ishga tushirish toki (ω = 0): I = U/R = 220/4 = 55 A — nominaldan 11 marta katta!</li></ul>"
+   ],
+   [
+    "Texnikada",
+    "<ul><li>🚋 Tramvay, trolleybus, metro poyezdlari — o'zgarmas tok tortuv dvigatellari.</li><li>🚗 Avtomobil starteri, oyna ko'targich, dvorniklar.</li><li>🚁 Dronlar, elektr samokatlar — cho'tkasiz (BLDC) dvigatellar.</li><li>🛠 Drel, shurupburagich, fen, mikser.</li><li>🤖 Robotlar va 3D printerlarda servodvigatellar.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Maykl Faradey</b> (1821) — elektromagnit aylanish (birinchi «dvigatel» modeli).</li><li><b>Moritz Yakobi</b> (1834) — kollektorli birinchi amaliy dvigatel; 1838-yilda elektr qayiq.</li><li><b>Zenob Gramm</b> (1873) — dinamo mashinaning dvigatel sifatida ishlashini ko'rsatgan.</li><li><b>Frank Sprag</b> (1880-yillar) — elektr tramvay va lift dvigatellari.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">M = NBIS·sin α</div><div class=\"f\">U = ε + I·R</div><div class=\"f\">P<sub>mex</sub> = ε·I = M·ω</div><div class=\"f\">η = ε/U</div><div class=\"f\">I<sub>ishga tush.</sub> = U/R</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Dvigatel qanday fizik hodisaga asoslangan?</li><li>2. Kollektor nima uchun kerak?</li><li>3. Dvigatelning asosiy qismlarini sanang.</li><li>4. Teskari EYuK qanday hosil bo'ladi?</li><li>5. Nega ishga tushirish toki katta?</li><li>6. Dvigatel aylanish yo'nalishini qanday o'zgartirish mumkin?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> dvigatel modeli (maktab namoyish), o'yinchoq dvigatel, batareya, ampermetr, reostat; oddiy dvigatel yasash uchun: batareya, neodim magnit, mis sim.</li><li><b>Namoyishlar:</b> dvigatel qismlarini ajratib ko'rsatish; qutblarni almashtirib aylanish yo'nalishini o'zgartirish; dvigatelni to'xtatib (yuklama) tok ortishini ampermetrda ko'rsatish.</li><li><b>Metodik maslahat:</b> o'quvchilar uyda «eng sodda dvigatel» yasasin (batareya + magnit + sim) — STEAM loyiha.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Elektr dvigatel qanday hodisaga asoslangan?",
+    [
+     "Magnit maydonning tokli ramkaga ta'siri",
+     "Elektromagnit induksiya",
+     "Elektroliz"
+    ],
+    0,
+    "Amper kuchlari momenti."
+   ],
+   [
+    "Kollektor vazifasi?",
+    [
+     "Har yarim aylanishda ramkadagi tok yo'nalishini almashtirish",
+     "Tokni kuchaytirish",
+     "Magnit maydon hosil qilish"
+    ],
+    0,
+    "Uzluksiz aylanish uchun."
+   ],
+   [
+    "Dvigatelning qo'zg'almas qismi?",
+    [
+     "Stator",
+     "Rotor",
+     "Kollektor"
+    ],
+    0,
+    "Magnitlar joylashgan."
+   ],
+   [
+    "Maksimal moment?",
+    [
+     "M = NBIS",
+     "M = NBI/S",
+     "M = BIL"
+    ],
+    0,
+    "sin α = 1."
+   ],
+   [
+    "Cho'tkalar odatda nimadan yasaladi?",
+    [
+     "Grafitdan",
+     "Shishadan",
+     "Rezinadan"
+    ],
+    0,
+    "Yaxshi kontakt va kam ishqalanish."
+   ],
+   [
+    "Teskari EYuK manba kuchlanishiga…",
+    [
+     "qarshi yo'nalgan",
+     "parallel qo'shiladi",
+     "bog'liq emas"
+    ],
+    0,
+    "Lens qoidasi."
+   ],
+   [
+    "Ishga tushirishda tok katta, chunki…",
+    [
+     "Teskari EYuK hali nol",
+     "Magnit kuchsiz",
+     "Qarshilik katta"
+    ],
+    0,
+    "I = U/R."
+   ],
+   [
+    "U = 12 V, I = 2 A, R = 1 Ω. ε = ?",
+    [
+     "10 V",
+     "14 V",
+     "12 V"
+    ],
+    0,
+    "ε = U − IR."
+   ],
+   [
+    "Mexanik quvvat?",
+    [
+     "P = εI = Mω",
+     "P = I²R",
+     "P = U/I"
+    ],
+    0,
+    "Foydali quvvat."
+   ],
+   [
+    "Aylanish yo'nalishini o'zgartirish uchun…",
+    [
+     "tok yoki maydon yo'nalishini o'zgartirish kerak",
+     "kuchlanishni oshirish kerak",
+     "cho'tkalarni olib tashlash kerak"
+    ],
+    0,
+    "Chap qo'l qoidasi."
+   ],
+   [
+    "Kollektorsiz ramka…",
+    [
+     "faqat tebranadi",
+     "tezroq aylanadi",
+     "umuman qo'zg'almaydi"
+    ],
+    0,
+    "Moment ishorasi almashadi."
+   ],
+   [
+    "Birinchi amaliy elektr dvigatelini kim yaratgan?",
+    [
+     "M. Yakobi",
+     "N. Tesla",
+     "T. Edison"
+    ],
+    0,
+    "1834-yil."
+   ],
+   [
+    "Cho'tkasiz dvigatelda kommutatsiyani nima bajaradi?",
+    [
+     "Elektron sxema",
+     "Grafit cho'tka",
+     "Kollektor"
+    ],
+    0,
+    "BLDC."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "M = NBIS sin α — aylantiruvchi moment",
+     "U = ε + IR — dvigatel zanjiri",
+     "P = εI = Mω — mexanik quvvat",
+     "η = ε/U — FIK",
+     "I₀ = U/R — ishga tushirish toki"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "M — moment, N·m",
+     "ω — burchak tezlik, rad/s",
+     "P — quvvat, W",
+     "η — FIK, %",
+     "ε — teskari EYuK, V"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Stator — qo'zg'almas qism",
+     "Rotor (yakor) — aylanuvchi qism",
+     "Kollektor — tok almashtirgich",
+     "Cho'tka — sirpanuvchi kontakt",
+     "BLDC — cho'tkasiz o'zgarmas tok dvigateli"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Maykl Faradey (1821) — elektromagnit aylanish",
+     "Moritz Yakobi (1834) — amaliy dvigatel",
+     "Zenob Gramm (1873) — dinamo-dvigatel",
+     "Frank Sprag (1887) — elektr tramvay"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Kollektorli dvigatel:</b> magnit qutblari orasida tokli ramka. Kollektor har yarim aylanishda tok yo'nalishini almashtirib, uzluksiz aylanishni ta'minlaydi. Tok, induksiya va o'ramlar sonini oshiring — aylanish tezlashadi.",
+   "<b>2. Moment va burchak:</b> ko'k — kollektorsiz ramka momenti M = NBIS sin α (ishorasi almashadi), sariq — kollektorli (har doim bir tomonga).",
+   "<b>3. Quvvat va FIK:</b> dvigatel U = 24 V ga ulangan, yakor qarshiligi R. Yuklama oshsa tok ortadi, teskari EYuK ε = U − IR kamayadi. Mexanik quvvat P = εI (ko'k), FIK η = ε/U (yashil, %·0,5).",
+   "<b>4. Kollektorsiz ramka:</b> kollektor bo'lmasa, ramka muvozanat holati atrofida faqat tebranadi — moment yo'nalishi har yarim aylanishda almashadi."
+  ]
+ },
+ "56": {
+  "file": "mavzu56.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Elektromagnit induksiya» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> elektromagnit induksiya hodisasini Faradey tajribalari asosida o'rganish; Faradey qonuni va Lens qoidasini qo'llash; harakatlanuvchi o'tkazgichdagi EYuK ni hisoblash; generatorning ishlash prinsipini tushuntirish.</li><li><b>1. Qiziqtirish (5 daq):</b> Magnitni g'altakka kiritib-chiqaramiz — galvanometr strelkasi og'adi, manba esa yo'q! «Tok qayerdan?»</li><li><b>2. Yangi bilim (20 daq):</b> Faradey tajribalari, induksion tok, magnit oqimi o'zgarishi, Faradey qonuni ε = −NΔΦ/Δt, Lens qoidasi, ε = BLv, o'ng qo'l qoidasi, generator.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> magnit va g'altak, relsdagi sterjen EYuK, generator ε(t), Lens halqasi simulyatsiyalari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Faradey tajribalari (1831)",
+    "<ul><li>1) Magnit g'altakka kiritilganda yoki chiqarilganda galvanometr og'adi; magnit to'xtasa — tok yo'q.</li><li>2) Ikkinchi g'altakdagi tok ulanganda yoki uzilganda birinchi g'altakda qisqa tok paydo bo'ladi.</li><li>3) Tok kuchi o'zgartirilganda yoki g'altaklar bir-biriga nisbatan siljitilganda ham tok hosil bo'ladi.</li><li>Xulosa: yopiq kontur orqali <b>magnit oqimi o'zgarganda</b> konturda tok — <b>induksion tok</b> paydo bo'ladi. Bu hodisa — <b>elektromagnit induksiya</b>.</li></ul>"
+   ],
+   [
+    "Faradey qonuni",
+    "<ul><li>Konturdagi induksiya EYuK magnit oqimining o'zgarish tezligiga teng:</li></ul><div class=\"f\">ε<sub>i</sub> = −ΔΦ/Δt</div><div class=\"f\">ε<sub>i</sub> = −N·ΔΦ/Δt (N o'ramli g'altak)</div><ul><li>Oqimni uch usulda o'zgartirish mumkin: B ni (magnitni siljitib), S ni (konturni deformatsiyalab), α ni (konturni aylantirib).</li><li>Induksion tok: I<sub>i</sub> = ε<sub>i</sub>/R.</li></ul>"
+   ],
+   [
+    "Lens qoidasi",
+    "<ul><li>Induksion tok shunday yo'nalganki, uning magnit maydoni o'zini hosil qilgan magnit oqimi o'zgarishiga <b>qarshilik qiladi</b> (Faradey qonunidagi «−» ishorasi).</li><li>Magnit yaqinlashsa — g'altak unga bir xil qutb bilan qaraydi (itaradi); uzoqlashsa — qarama-qarshi qutb bilan (tortadi).</li><li>Lens qoidasi energiyaning saqlanish qonuni natijasi: induksion tok olish uchun ish bajarish kerak.</li><li>Tajriba: alyuminiy halqa magnitdan qochadi, kesik halqa esa qimirlamaydi.</li></ul>"
+   ],
+   [
+    "Harakatlanuvchi o'tkazgichdagi EYuK",
+    "<ul><li>Maydonda v tezlik bilan harakatlanuvchi sterjendagi erkin elektronlarga Lorens kuchi ta'sir qiladi — ular sterjen uchiga siljiydi: sterjen tok manbaiga aylanadi.</li></ul><div class=\"f\">ε<sub>i</sub> = B·L·v·sin α</div><ul><li>Yo'nalish — <b>o'ng qo'l qoidasi</b>: B chiziqlari kaftga kirsa, bosh barmoq v bo'ylab — to'rt barmoq induksion tok yo'nalishini ko'rsatadi.</li><li>Bu formula Faradey qonunidan ham chiqadi: ΔΦ = BLvΔt.</li></ul>"
+   ],
+   [
+    "Generator",
+    "<ul><li>Magnit maydonda ω burchak tezlik bilan aylanayotgan ramkadan oqim Φ = BS cos ωt o'zgaradi:</li></ul><div class=\"f\">ε = N·B·S·ω·sin ωt, ε<sub>max</sub> = NBSω</div><ul><li>Bu — <b>o'zgaruvchan tok generatori</b>ning ishlash prinsipi. Elektr stansiyalarida turbinalar (suv, bug', shamol) generator rotorini aylantiradi.</li><li>Mexanik energiya → elektr energiya (dvigatelga teskari jarayon).</li></ul>"
+   ],
+   [
+    "Masala: elektromagnit induksiya",
+    "<ul><li><b>1.</b> 200 o'ramli g'altakdan oqim 0,1 s da 5 mWb dan 1 mWb gacha kamaydi. ε = ?</li><li>ε = NΔΦ/Δt = 200·4·10⁻³/0,1 = 8 V.</li><li><b>2.</b> Samolyot qanotlari uzunligi 40 m, tezligi 250 m/s, Yer maydonining vertikal tashkil etuvchisi 50 μT. ε = ?</li><li>ε = BLv = 5·10⁻⁵·40·250 = 0,5 V.</li><li><b>3.</b> Generator: N = 100, S = 0,02 m², B = 0,5 T, ν = 50 Hz. ε<sub>max</sub> = NBS·2πν ≈ 314 V.</li></ul>"
+   ],
+   [
+    "Turmushda va texnikada",
+    "<ul><li>⚡ Elektr stansiyalari generatorlari — dunyodagi deyarli barcha elektr energiya.</li><li>🔌 Transformatorlar — kuchlanishni o'zgartirish.</li><li>🍳 Induksion plitalar — idish tubida uyurmali toklar.</li><li>📱 Simsiz zaryadlash, bank kartalari (NFC), metall detektorlar.</li><li>🎸 Elektrogitara datchiklari, dinamik mikrofon, velosiped dinamosi.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Maykl Faradey</b> — 1831-yil 29-avgustda elektromagnit induksiyani kashf etgan («magnetizmni elektrga aylantirish» vazifasini 10 yil izlagan).</li><li><b>Jozef Genri</b> (AQSh) — mustaqil ravishda induksiya va o'zinduksiyani kuzatgan.</li><li><b>Emiliy Lens</b> (1834) — induksion tok yo'nalishi qoidasi.</li><li><b>Jeyms Maksvell</b> (1860-yillar) — induksiyani elektromagnit maydon nazariyasiga kiritgan.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">ε<sub>i</sub> = −N·ΔΦ/Δt</div><div class=\"f\">ε<sub>i</sub> = B·L·v·sin α</div><div class=\"f\">I<sub>i</sub> = ε<sub>i</sub>/R</div><div class=\"f\">ε = NBSω·sin ωt</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. Elektromagnit induksiya hodisasi nima?</li><li>2. Faradey qonunini yozing.</li><li>3. Lens qoidasini ta'riflang. Uning fizik ma'nosi nima?</li><li>4. Harakatlanuvchi o'tkazgichda EYuK qanday hosil bo'ladi?</li><li>5. Induksion tok yo'nalishi qanday aniqlanadi?</li><li>6. Generator qanday ishlaydi?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> g'altak, polosali magnit, galvanometr (nol o'rtada), ikkinchi g'altak, kalit, batareya, Lens halqalari (butun va kesik), generator modeli.</li><li><b>Namoyishlar:</b> Faradey tajribalari; Lens halqalari; magnit tez/sekin harakatida strelka og'ishini taqqoslash.</li><li><b>Metodik maslahat:</b> oqimni uch usulda o'zgartirishni jadvalda umumlashtiring; «dvigatel ↔ generator» simmetriyasini ta'kidlang.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "Elektromagnit induksiya — bu…",
+    [
+     "Magnit oqimi o'zgarganda konturda tok paydo bo'lishi",
+     "Tok atrofida magnit maydon paydo bo'lishi",
+     "Magnitning temirni tortishi"
+    ],
+    0,
+    "Faradey, 1831."
+   ],
+   [
+    "Faradey qonuni?",
+    [
+     "ε = −ΔΦ/Δt",
+     "ε = ΦΔt",
+     "ε = IR"
+    ],
+    0,
+    "Oqim o'zgarish tezligi."
+   ],
+   [
+    "Magnit g'altak ichida qo'zg'almasa…",
+    [
+     "induksion tok bo'lmaydi",
+     "tok maksimal",
+     "tok doimiy"
+    ],
+    0,
+    "ΔΦ = 0."
+   ],
+   [
+    "Lens qoidasi nimani ifodalaydi?",
+    [
+     "Induksion tok o'zini hosil qilgan o'zgarishga qarshilik qiladi",
+     "Tok oqimni oshiradi",
+     "Tok har doim soat mili bo'yicha"
+    ],
+    0,
+    "Energiya saqlanishi."
+   ],
+   [
+    "Harakatlanuvchi sterjendagi EYuK?",
+    [
+     "ε = BLv",
+     "ε = BL/v",
+     "ε = Bv/L"
+    ],
+    0,
+    "Lorens kuchi natijasi."
+   ],
+   [
+    "N = 100, ΔΦ = 0,02 Wb, Δt = 0,5 s. ε = ?",
+    [
+     "4 V",
+     "1 V",
+     "0,04 V"
+    ],
+    0,
+    "100·0,02/0,5."
+   ],
+   [
+    "Induksion tok yo'nalishi (sterjen uchun) qaysi qoida bilan?",
+    [
+     "O'ng qo'l qoidasi",
+     "Chap qo'l qoidasi",
+     "Parma qoidasi"
+    ],
+    0,
+    "Bosh barmoq — v."
+   ],
+   [
+    "Magnit yaqinlashganda alyuminiy halqa…",
+    [
+     "itariladi",
+     "tortiladi",
+     "qimirlamaydi"
+    ],
+    0,
+    "Lens qoidasi."
+   ],
+   [
+    "Kesik halqa magnitga…",
+    [
+     "reaksiya qilmaydi",
+     "itariladi",
+     "tortiladi"
+    ],
+    0,
+    "Yopiq kontur yo'q — tok yo'q."
+   ],
+   [
+    "Generator qaysi energiyani elektrga aylantiradi?",
+    [
+     "Mexanik",
+     "Kimyoviy",
+     "Yadro"
+    ],
+    0,
+    "Turbina aylantiradi."
+   ],
+   [
+    "Generator EYuK amplitudasi?",
+    [
+     "NBSω",
+     "NBS/ω",
+     "BSω/N"
+    ],
+    0,
+    "ε = NBSω sin ωt."
+   ],
+   [
+    "Elektromagnit induksiyani kim kashf etgan?",
+    [
+     "Faradey",
+     "Ersted",
+     "Amper"
+    ],
+    0,
+    "1831-yil."
+   ],
+   [
+    "Oqimni o'zgartirmaydigan holat?",
+    [
+     "Kontur bir jinsli maydonda o'z tekisligida siljiydi",
+     "B o'zgaradi",
+     "Kontur aylanadi"
+    ],
+    0,
+    "B, S, α o'zgarmaydi."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "ε = −NΔΦ/Δt — Faradey qonuni",
+     "ε = BLv sin α — harakatlanuvchi o'tkazgich",
+     "I = ε/R — induksion tok",
+     "ε = NBSω sin ωt — generator"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "ε — EYuK, V",
+     "Φ — magnit oqimi, Wb",
+     "Δt — vaqt oralig'i, s",
+     "v — tezlik, m/s",
+     "ω — burchak tezlik, rad/s"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Elektromagnit induksiya — oqim o'zgarishida EYuK paydo bo'lishi",
+     "Induksion tok — induksiya natijasidagi tok",
+     "Lens qoidasi — induksion tok yo'nalishi",
+     "Generator — mexanik energiyani elektrga aylantiruvchi mashina",
+     "Uyurmali toklar (Fuko toklari) — yaxlit o'tkazgichdagi induksion toklar"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Maykl Faradey (1831) — elektromagnit induksiya",
+     "Jozef Genri (1832) — induksiya va o'zinduksiya",
+     "Emiliy Lens (1834) — induksion tok yo'nalishi",
+     "Leon Fuko (1855) — uyurmali toklar"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Magnit va g'altak:</b> magnit g'altakka kiritilib-chiqarilmoqda. Galvanometr (G) og'ishi oqim o'zgarish tezligiga mos. Tezlik va o'ramlar sonini o'zgartiring.",
+   "<b>2. Harakatlanuvchi sterjen:</b> relslar ustida sterjen v tezlik bilan harakatlanmoqda (⊗ — B bizdan). Unda ε = BLv EYuK hosil bo'lib, lampa yonadi.",
+   "<b>3. Generator: ε(t):</b> magnit maydonda aylanayotgan ramkadagi EYuK sinusoidal: ε = NBSω sin ωt. Aylanish chastotasini oshiring — amplituda va chastota ortadi.",
+   "<b>4. Lens halqasi:</b> yengil alyuminiy halqaga magnit yaqinlashsa — halqa itariladi, uzoqlashsa — ortidan tortiladi. Induksion tok oqim o'zgarishiga qarshilik qiladi."
+  ]
+ },
+ "57": {
+  "file": "mavzu57.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «O'zinduksiya. Induktivlik» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> o'zinduksiya hodisasini tajribalar asosida tushuntirish; induktivlik tushunchasini va uning birligini (genri) kiritish; o'zinduksiya EYuK ni hisoblash; RL zanjirda tokning o'sishi va kamayishini tahlil qilish.</li><li><b>1. Qiziqtirish (5 daq):</b> Ikkita bir xil lampa: biri g'altak, biri rezistor bilan ketma-ket. Kalit ulanganda g'altakli lampa kechikib yonadi. Nega?</li><li><b>2. Yangi bilim (20 daq):</b> o'zinduksiya, induktivlik L = Φ/I, genri, ε = −LΔI/Δt, solenoid induktivligi L = μ₀N²S/l, ulash va uzishdagi o'tish jarayonlari, vaqt doimiysi τ = L/R.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> RL zanjirni ulash va uzish, L(N) va ε(ΔI/Δt) grafiklari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "O'zinduksiya hodisasi",
+    "<ul><li>G'altakdan o'tayotgan tok o'zgarsa, uning o'z magnit oqimi ham o'zgaradi — g'altakning o'zida induksiya EYuK paydo bo'ladi. Bu — <b>o'zinduksiya</b>.</li><li>Lens qoidasiga ko'ra o'zinduksiya EYuK tok o'zgarishiga qarshilik qiladi: tok ortayotganda uni sekinlashtiradi, kamayayotganda — ushlab turadi.</li><li>Shu sababli induktiv zanjirda tok birdaniga o'zgara olmaydi — g'altak tok uchun «inersiya» vazifasini bajaradi.</li></ul>"
+   ],
+   [
+    "Induktivlik",
+    "<ul><li>G'altakning o'z magnit oqimi undagi tokka proporsional:</li></ul><div class=\"f\">Φ = L·I</div><ul><li><b>L</b> — <b>induktivlik</b> (o'zinduksiya koeffitsienti): o'tkazgich shakli, o'lchami, o'ramlar soni va muhitga bog'liq.</li><li>Birligi — <b>genri</b> (H): 1 H = 1 Wb/A — 1 A tokda 1 Wb oqim hosil qiluvchi g'altak induktivligi.</li><li>Uzun solenoid induktivligi:</li></ul><div class=\"f\">L = μ·μ₀·N²·S/l</div>"
+   ],
+   [
+    "O'zinduksiya EYuK",
+    "<ul><li>Faradey qonunidan:</li></ul><div class=\"f\">ε<sub>s</sub> = −L·ΔI/Δt</div><ul><li>Tok 1 A/s tezlik bilan o'zgarganda 1 V EYuK hosil qiluvchi g'altak induktivligi — 1 H.</li><li>Tok tez o'zgarganda (masalan, uzishda) ε<sub>s</sub> juda katta bo'lishi mumkin — kalitda uchqun chiqadi.</li></ul>"
+   ],
+   [
+    "Zanjirni ulash",
+    "<ul><li>Manba (ε) ga R va L ketma-ket ulansa, tok noldan asta-sekin barqaror qiymatga o'sadi:</li></ul><div class=\"f\">I(t) = (ε/R)·(1 − e<sup>−t/τ</sup>), τ = L/R</div><ul><li><b>τ</b> — vaqt doimiysi: shu vaqtda tok barqaror qiymatning ~63 % iga yetadi; ~5τ dan keyin jarayon deyarli tugaydi.</li><li>Shuning uchun g'altakli tarmoqdagi lampa kechikib yonadi.</li></ul>"
+   ],
+   [
+    "Zanjirni uzish",
+    "<ul><li>Zanjir uzilganda tok tez kamayadi, o'zinduksiya EYuK uni ushlab turishga intiladi:</li></ul><div class=\"f\">I(t) = I₀·e<sup>−t/τ</sup></div><ul><li>Agar g'altakka parallel lampa ulangan bo'lsa, uzish paytida u bir lahza yorqin chaqnaydi.</li><li>Katta induktivlikli zanjirlarni (dvigatel, elektromagnit) uzishda xavfli yuqori kuchlanish paydo bo'ladi — himoya diodlari ishlatiladi.</li></ul>"
+   ],
+   [
+    "Masala: o'zinduksiya",
+    "<ul><li><b>1.</b> L = 0,2 H g'altakda tok 0,05 s da 6 A dan 2 A gacha kamaydi. ε<sub>s</sub> = ?</li><li>ε = LΔI/Δt = 0,2·4/0,05 = 16 V.</li><li><b>2.</b> Solenoid: N = 500, S = 10 sm², l = 25 sm (havo). L = ?</li><li>L = μ₀N²S/l = 4π·10⁻⁷·250000·10⁻³/0,25 ≈ 1,26·10⁻³ H = 1,26 mH.</li><li><b>3.</b> L = 2 H, R = 10 Ω. τ = ?</li><li>τ = L/R = 0,2 s; tok ~1 s da barqarorlashadi.</li></ul>"
+   ],
+   [
+    "Texnikada",
+    "<ul><li>🚗 Avtomobil o't oldirish g'altagi: uzishda o'zinduksiya bilan ~20–30 kV hosil bo'ladi — shamda uchqun.</li><li>💡 Lyuminessent lampa drosseli — yoqishda yuqori kuchlanish impulsi.</li><li>📻 Tebranish konturlari (LC), filtrlar, radio va kompyuter ta'minot bloklari.</li><li>⚡ Drossellar — tok to'lqinlanishini tekislaydi.</li><li>🛡 Rele va dvigatellarni uzishda himoya diodlari.</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Jozef Genri</b> (1797–1878) — 1832-yilda o'zinduksiyani kashf etgan; induktivlik birligi uning nomida.</li><li><b>Maykl Faradey</b> ham 1834-yilda «ekstratoklar»ni (uzishdagi o'zinduksiya toki) tavsiflagan.</li><li><b>Oliver Xevisayd</b> — «induktivlik» atamasini kiritgan (1886).</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">Φ = L·I</div><div class=\"f\">ε<sub>s</sub> = −L·ΔI/Δt</div><div class=\"f\">L = μμ₀N²S/l</div><div class=\"f\">τ = L/R</div><div class=\"f\">I = (ε/R)(1 − e<sup>−t/τ</sup>)</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. O'zinduksiya hodisasi nima?</li><li>2. Induktivlik nimaga bog'liq? Birligi?</li><li>3. O'zinduksiya EYuK formulasini yozing.</li><li>4. Nega g'altakli tarmoqdagi lampa kechikib yonadi?</li><li>5. Uzishda kalitda nega uchqun chiqadi?</li><li>6. Vaqt doimiysi τ nimani bildiradi?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> temir o'zakli katta g'altak (~1000 o'ram), ikki bir xil lampa (3,5 V), reostat, kalit, neon lampa, 4,5 V batareya.</li><li><b>Namoyishlar:</b> ulashda lampalar yonishidagi kechikish; uzishda g'altakka parallel neon lampa chaqnashi (4,5 V dan ~80 V!).</li><li><b>Metodik maslahat:</b> o'zinduksiyani mexanik inersiya bilan taqqoslang: L — «massa», I — «tezlik», LI²/2 — «kinetik energiya» (keyingi mavzu).</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "O'zinduksiya — bu…",
+    [
+     "O'tkazgichdagi tok o'zgarganda uning o'zida EYuK paydo bo'lishi",
+     "Magnitning g'altakka kiritilishi",
+     "Tokning issiqlik ta'siri"
+    ],
+    0,
+    "Xususiy oqim o'zgaradi."
+   ],
+   [
+    "Induktivlik birligi?",
+    [
+     "Genri (H)",
+     "Veber (Wb)",
+     "Farad (F)"
+    ],
+    0,
+    "1 H = 1 Wb/A."
+   ],
+   [
+    "O'zinduksiya EYuK?",
+    [
+     "ε = −LΔI/Δt",
+     "ε = LI",
+     "ε = ΔI/(LΔt)"
+    ],
+    0,
+    "Tok o'zgarish tezligiga proporsional."
+   ],
+   [
+    "Φ va I bog'lanishi?",
+    [
+     "Φ = LI",
+     "Φ = I/L",
+     "Φ = L/I"
+    ],
+    0,
+    "Ta'rif."
+   ],
+   [
+    "Solenoid induktivligi o'ramlar soniga…",
+    [
+     "kvadratik bog'liq",
+     "chiziqli bog'liq",
+     "bog'liq emas"
+    ],
+    0,
+    "L ∝ N²."
+   ],
+   [
+    "G'altakli lampa kechikib yonadi, chunki…",
+    [
+     "o'zinduksiya tok o'sishiga qarshilik qiladi",
+     "lampa nosoz",
+     "qarshilik katta"
+    ],
+    0,
+    "Lens qoidasi."
+   ],
+   [
+    "Vaqt doimiysi τ = ?",
+    [
+     "L/R",
+     "R/L",
+     "LR"
+    ],
+    0,
+    "Tok 63 % ga yetish vaqti."
+   ],
+   [
+    "L = 0,5 H, ΔI/Δt = 20 A/s. ε = ?",
+    [
+     "10 V",
+     "40 V",
+     "0,025 V"
+    ],
+    0,
+    "0,5·20."
+   ],
+   [
+    "Uzishda kalitda uchqun chiqishi sababi?",
+    [
+     "Katta o'zinduksiya EYuK",
+     "Kontakt ifloslanishi",
+     "Statik zaryad"
+    ],
+    0,
+    "ΔI/Δt juda katta."
+   ],
+   [
+    "Temir o'zak induktivlikni…",
+    [
+     "μ marta oshiradi",
+     "kamaytiradi",
+     "o'zgartirmaydi"
+    ],
+    0,
+    "L = μμ₀N²S/l."
+   ],
+   [
+    "O'zinduksiyani kim kashf etgan?",
+    [
+     "J. Genri",
+     "G. Om",
+     "Sh. Kulon"
+    ],
+    0,
+    "1832-yil."
+   ],
+   [
+    "O't oldirish g'altagi qaysi hodisaga asoslangan?",
+    [
+     "O'zinduksiya",
+     "Elektroliz",
+     "Fotoeffekt"
+    ],
+    0,
+    "Uzishda yuqori kuchlanish."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "Φ = LI — xususiy oqim",
+     "ε = −LΔI/Δt — o'zinduksiya EYuK",
+     "L = μμ₀N²S/l — solenoid",
+     "τ = L/R; I = (ε/R)(1 − e^(−t/τ))"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "L — induktivlik, H (1 H = 1 Wb/A = 1 V·s/A)",
+     "ΔI/Δt — tok o'zgarish tezligi, A/s",
+     "τ — vaqt doimiysi, s",
+     "μ — muhitning magnit singdiruvchanligi"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "O'zinduksiya — tok o'zgarishida o'z EYuK paydo bo'lishi",
+     "Induktivlik — g'altakning «elektr inersiyasi»",
+     "Drossel — katta induktivlikli g'altak",
+     "Ekstratok — ulash/uzishdagi qo'shimcha tok"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Jozef Genri (1832) — o'zinduksiya",
+     "Maykl Faradey (1834) — ekstratoklar",
+     "Oliver Xevisayd (1886) — «induktivlik» atamasi"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Zanjirni ulash (RL):</b> «Boshlash» ni bosing: g'altakli tarmoqdagi lampa (chapda) rezistorli lampadan kechikib yonadi. Grafik — tokning o'sishi I(t), vaqt doimiysi τ = L/R.",
+   "<b>2. Zanjirni uzish:</b> «Boshlash» — kalit uzildi. O'zinduksiya EYuK tokni birdaniga yo'qolishiga yo'l qo'ymaydi: I = I₀e^(−t/τ).",
+   "<b>3. Solenoid induktivligi L(N):</b> havo o'zakli solenoid induktivligi o'ramlar soni kvadratiga proporsional: L = μ₀N²S/l (S = 10 sm², l = 25 sm). Temir o'zak L ni μ marta oshiradi.",
+   "<b>4. ε_s va tok o'zgarish tezligi:</b> o'zinduksiya EYuK tok o'zgarish tezligiga proporsional: ε = LΔI/Δt. Og'ma — induktivlik."
+  ]
+ },
+ "58": {
+  "file": "mavzu58.html",
+  "S": [
+   [
+    "Dars rejasi (45 daqiqa)",
+    "<ul><li><b>Mavzu:</b> «Tokning magnit maydon energiyasi. Moddalarning magnit xossalari» (X bob. Magnit maydon. Elektromagnit induksiya).</li><li><b>Maqsad:</b> tokli g'altak magnit maydoni energiyasini hisoblash (W = LI²/2) va energiya zichligi bilan tanishish; moddalarni magnit xossalariga ko'ra (dia-, para-, ferromagnetiklar) tasniflash; magnit singdiruvchanlik, gisterezis va Kyuri haroratini tushuntirish.</li><li><b>1. Qiziqtirish (5 daq):</b> G'altakka parallel ulangan lampa zanjir uzilganda chaqnaydi — «Energiya qayerda saqlangan edi?» Mix magnitga tortiladi, mis tanga — yo'q. Nega?</li><li><b>2. Yangi bilim (20 daq):</b> magnit maydon energiyasi W = LI²/2, energiya zichligi w = B²/(2μμ₀), magnit singdiruvchanlik μ, diamagnetik, paramagnetik, ferromagnetik, domenlar, gisterezis, Kyuri nuqtasi.</li><li><b>3. Simulyatsiya va mustahkamlash (12 daq):</b> W(I) grafigi, moddalar maydonda, energiya zichligi, gisterezis halqasi simulyatsiyalari.</li><li><b>4. Baholash (8 daq):</b> test, o'yinlar va uy vazifasi.</li></ul>"
+   ],
+   [
+    "Magnit maydon energiyasi",
+    "<ul><li>Zanjir uzilganda g'altakdagi tok yana bir oz vaqt oqadi va ish bajaradi (lampa chaqnaydi). Bu energiya g'altakning <b>magnit maydonida</b> saqlangan edi.</li><li>Tokni 0 dan I gacha oshirishda manba o'zinduksiya EYuK ga qarshi ish bajaradi; u maydon energiyasiga aylanadi:</li></ul><div class=\"f\">W = L·I²/2</div><ul><li>Mexanik o'xshashlik: kinetik energiya mv²/2 ↔ LI²/2 (L — «massa», I — «tezlik»).</li></ul>"
+   ],
+   [
+    "Energiya zichligi",
+    "<ul><li>Solenoid uchun L = μμ₀N²S/l va B = μμ₀NI/l ni qo'yib, W = B²·(S·l)/(2μμ₀) olamiz. V = S·l — maydon hajmi. Demak birlik hajmdagi energiya:</li></ul><div class=\"f\">w = B²/(2μμ₀)</div><ul><li>Bu formula har qanday magnit maydon uchun o'rinli: energiya maydonning o'zida joylashgan.</li><li>Masalan B = 1 T da havoda w ≈ 4·10⁵ J/m³.</li></ul>"
+   ],
+   [
+    "Moddalar magnit maydonda",
+    "<ul><li>Moddaga kiritilgan maydon o'zgaradi: B = μ·B₀. <b>μ</b> — moddaning <b>magnit singdiruvchanligi</b>.</li><li>Sababi — atomlardagi elektronlarning orbital va spin harakati («molekulyar toklar», Amper gipotezasi): ular tashqi maydonda tartiblanadi.</li><li>μ qiymatiga ko'ra moddalar uch guruhga bo'linadi.</li></ul>"
+   ],
+   [
+    "Dia- va paramagnetiklar",
+    "<ul><li><b>Diamagnetiklar</b> (μ < 1, biroz): mis, kumush, oltin, suv, vismut, grafit. Tashqi maydonga qarshi magnitlanadi, magnitdan sust itariladi. Kuchli maydonda qurbaqa ham «levitatsiya» qiladi!</li><li><b>Paramagnetiklar</b> (μ > 1, biroz): alyuminiy, platina, kislorod, havo. Atomlarning magnit momentlari maydon bo'ylab qisman tartiblanadi; magnitga sust tortiladi.</li><li>Ikkala holatda ham μ ≈ 1 (farq 10⁻⁶–10⁻⁴ tartibida) — amalda maydon deyarli o'zgarmaydi.</li></ul>"
+   ],
+   [
+    "Ferromagnetiklar",
+    "<ul><li><b>Ferromagnetiklar</b> (μ ≫ 1, yuzlab–yuz minglab): temir, nikel, kobalt, gadoliniy va ularning qotishmalari, ferritlar.</li><li>Ularda <b>domenlar</b> — o'z-o'zidan to'yingan magnitlanish sohalari (~10⁻⁶–10⁻⁴ m) mavjud. Tashqi maydonda domenlar maydon bo'ylab o'sadi va buriladi.</li><li>μ o'zgarmas emas — maydonga bog'liq; to'yinishga erishiladi.</li><li><b>Kyuri harorati</b>dan yuqorida ferromagnetik paramagnetikka aylanadi: temir — 770 °C, nikel — 358 °C.</li></ul>"
+   ],
+   [
+    "Gisterezis",
+    "<ul><li>Ferromagnetikni magnitlab, so'ngra tashqi maydonni olib tashlasak, u to'liq magnitsizlanmaydi — <b>qoldiq magnitlanish</b> qoladi.</li><li>Magnitsizlantirish uchun teskari maydon (koertsitiv kuch) kerak. B(H) bog'lanish yopiq egri — <b>gisterezis halqasi</b>.</li><li><b>Yumshoq</b> magnit materiallar (yumshoq temir, permalloy) — tor halqa: transformator, elektromagnit o'zaklari.</li><li><b>Qattiq</b> magnit materiallar (po'lat, NdFeB) — keng halqa: doimiy magnitlar.</li></ul>"
+   ],
+   [
+    "Masala: energiya va magnit xossalar",
+    "<ul><li><b>1.</b> L = 0,5 H g'altakdan 4 A tok o'tmoqda. W = ?</li><li>W = LI²/2 = 0,5·16/2 = 4 J.</li><li><b>2.</b> MRT solenoidida B = 1,5 T, hajmi 2 m³ (havo). Energiya?</li><li>W = B²V/(2μ₀) = 2,25·2/(2·1,26·10⁻⁶) ≈ 1,8·10⁶ J = 1,8 MJ.</li><li><b>3.</b> Temir o'zak (μ = 500) solenoidga kiritildi. B qanday o'zgaradi? — 500 marta ortadi (to'yinishgacha).</li></ul>"
+   ],
+   [
+    "Texnikada",
+    "<ul><li>🔌 Transformator va dvigatel o'zaklari — elektrotexnik po'lat (yumshoq ferromagnetik).</li><li>🧲 Doimiy magnitlar (NdFeB) — karnay, quloqchin, elektromobil dvigatellari, shamol generatorlari.</li><li>💾 Magnit yozuv: qattiq disklar, bank kartalari magnit tasmasi.</li><li>🏥 MRT — o'ta o'tkazuvchan solenoid maydonida megajoul energiya saqlanadi.</li><li>🚄 Maglev poyezdlari, magnit separatorlar (rudani boyitish).</li></ul>"
+   ],
+   [
+    "Tarixiy ma'lumot",
+    "<ul><li><b>Pyer Kyuri</b> (1895) — ferromagnetizm yo'qoladigan haroratni aniqlagan.</li><li><b>Per Veys</b> (1907) — magnit domenlar gipotezasi.</li><li><b>Maykl Faradey</b> (1845) — diamagnetizmni kashf etgan.</li><li><b>Jeyms Yuing</b> (1881) — «gisterezis» atamasi.</li><li><b>Masato Sagava</b> (1982) — NdFeB magnitlar.</li></ul>"
+   ],
+   [
+    "Asosiy formulalar",
+    "<div class=\"f\">W = LI²/2</div><div class=\"f\">w = B²/(2μμ₀)</div><div class=\"f\">B = μ·B₀</div><div class=\"f\">L = μμ₀N²S/l</div>"
+   ],
+   [
+    "Nazorat savollari",
+    "<ul><li>1. G'altak magnit maydoni energiyasi formulasini yozing.</li><li>2. Energiya zichligi nimaga bog'liq?</li><li>3. Magnit singdiruvchanlik nimani ko'rsatadi?</li><li>4. Dia-, para- va ferromagnetiklarga misollar keltiring.</li><li>5. Domen nima? Kyuri harorati-chi?</li><li>6. Gisterezis nima? Yumshoq va qattiq magnit materiallar farqi?</li></ul>"
+   ],
+   [
+    "O'qituvchi uchun metodik tavsiyalar",
+    "<ul><li><b>Tayyorgarlik:</b> katta g'altak va neon lampa, kuchli neodim magnit, mis va alyuminiy namunalar, temir mix, spirt lampa, temir qipiqlari.</li><li><b>Namoyishlar:</b> uzishda lampa chaqnashi; temir mixni qizdirib Kyuri nuqtasidan o'tganda magnitdan tushishi (ehtiyot bo'ling!); neodim magnitning mis trubada sekin tushishi (uyurmali toklar).</li><li><b>Metodik maslahat:</b> moddalarni μ bo'yicha jadval tuzdiring; gisterezis halqasidan qoldiq magnitlanish va koertsitiv kuchni o'qishni mashq qildiring.</li><li><b>Differensial yondashuv:</b> kuchli o'quvchilarga simulyatsiyadagi sozlash o'yinlari va VR nishonlari, qiynalayotganlarga — formulalar jadvali va «Rost yoki yolg'on» o'yini.</li><li><b>Xalqaro standartlar:</b> Cambridge IGCSE/AS Physics va IB DP talablariga mos: kattaliklarni SI da yozish, grafik tahlil, tajriba xatoliklarini muhokama qilish.</li></ul>"
+   ]
+  ],
+  "Q": [
+   [
+    "G'altak magnit maydoni energiyasi?",
+    [
+     "W = LI²/2",
+     "W = LI",
+     "W = L²I/2"
+    ],
+    0,
+    "Kinetik energiyaga o'xshash."
+   ],
+   [
+    "Tok 3 marta oshsa, energiya…",
+    [
+     "9 marta ortadi",
+     "3 marta ortadi",
+     "6 marta ortadi"
+    ],
+    0,
+    "W ∝ I²."
+   ],
+   [
+    "Energiya zichligi?",
+    [
+     "w = B²/(2μμ₀)",
+     "w = B/(2μ₀)",
+     "w = 2μ₀B²"
+    ],
+    0,
+    "Birlik hajmdagi energiya."
+   ],
+   [
+    "Magnit singdiruvchanlik μ ko'rsatadi…",
+    [
+     "moddada maydon necha marta o'zgarishini",
+     "moddaning zichligini",
+     "elektr o'tkazuvchanlikni"
+    ],
+    0,
+    "B = μB₀."
+   ],
+   [
+    "Diamagnetikka misol?",
+    [
+     "Mis",
+     "Temir",
+     "Alyuminiy"
+    ],
+    0,
+    "μ < 1."
+   ],
+   [
+    "Paramagnetikka misol?",
+    [
+     "Alyuminiy",
+     "Kumush",
+     "Nikel"
+    ],
+    0,
+    "μ biroz > 1."
+   ],
+   [
+    "Ferromagnetikka misol?",
+    [
+     "Temir",
+     "Mis",
+     "Suv"
+    ],
+    0,
+    "μ ≫ 1."
+   ],
+   [
+    "Domen — bu…",
+    [
+     "O'z-o'zidan magnitlangan soha",
+     "Atom yadrosi",
+     "Kristall nuqsoni"
+    ],
+    0,
+    "Veys gipotezasi."
+   ],
+   [
+    "Kyuri haroratidan yuqorida ferromagnetik…",
+    [
+     "paramagnetikka aylanadi",
+     "diamagnetikka aylanadi",
+     "o'ta o'tkazgichga aylanadi"
+    ],
+    0,
+    "Temir uchun 770 °C."
+   ],
+   [
+    "Doimiy magnitlar qanday materialdan?",
+    [
+     "Keng gisterezis halqali (qattiq)",
+     "Tor halqali (yumshoq)",
+     "Diamagnetik"
+    ],
+    0,
+    "Katta qoldiq magnitlanish."
+   ],
+   [
+    "Transformator o'zagi uchun…",
+    [
+     "yumshoq magnit material",
+     "qattiq magnit material",
+     "diamagnetik"
+    ],
+    0,
+    "Kam gisterezis isrofi."
+   ],
+   [
+    "L = 2 H, I = 3 A. W = ?",
+    [
+     "9 J",
+     "6 J",
+     "18 J"
+    ],
+    0,
+    "2·9/2."
+   ],
+   [
+    "Diamagnetizmni kim kashf etgan?",
+    [
+     "Faradey",
+     "Kyuri",
+     "Veys"
+    ],
+    0,
+    "1845-yil."
+   ]
+  ],
+  "LB": [
+   [
+    "📐",
+    "Formulalar jadvali",
+    [
+     "W = LI²/2 — magnit maydon energiyasi",
+     "w = B²/(2μμ₀) — energiya zichligi",
+     "B = μB₀ — moddadagi maydon",
+     "L = μμ₀N²S/l"
+    ]
+   ],
+   [
+    "📏",
+    "Kattaliklar va birliklar (SI)",
+    [
+     "W — energiya, J",
+     "w — energiya zichligi, J/m³",
+     "μ — magnit singdiruvchanlik (birliksiz)",
+     "μ₀ = 4π·10⁻⁷ H/m"
+    ]
+   ],
+   [
+    "📖",
+    "Qisqacha lug'at",
+    [
+     "Diamagnetik — μ < 1, maydondan itariladi",
+     "Paramagnetik — μ > 1 (biroz), sust tortiladi",
+     "Ferromagnetik — μ ≫ 1, domenli modda",
+     "Domen — o'z-o'zidan magnitlangan soha",
+     "Gisterezis — magnitlanishning tashqi maydondan orqada qolishi",
+     "Kyuri nuqtasi — ferromagnetizm yo'qoladigan harorat"
+    ]
+   ],
+   [
+    "🧑‍🔬",
+    "Olimlar",
+    [
+     "Maykl Faradey (1845) — diamagnetizm",
+     "Pyer Kyuri (1895) — Kyuri qonuni va nuqtasi",
+     "Per Veys (1907) — domenlar",
+     "Masato Sagava (1982) — NdFeB magnitlar"
+    ]
+   ]
+  ],
+  "sims": [
+   "<b>1. Magnit maydon energiyasi W(I):</b> g'altak magnit maydonidagi energiya tok kvadratiga proporsional: W = LI²/2.",
+   "<b>2. Moddalar magnit maydonda:</b> bir jinsli maydonga namuna kiritildi. Diamagnetik maydon chiziqlarini biroz «itaradi», paramagnetik — biroz «tortadi», ferromagnetik — maydonni yuzlab marta kuchaytiradi.",
+   "<b>3. Energiya zichligi w(B):</b> magnit maydon energiyasi zichligi w = B²/(2μμ₀). Havoda B = 1 T da w ≈ 0,4 MJ/m³.",
+   "<b>4. Gisterezis halqasi:</b> ferromagnetikni navbatma-navbat ikki yo'nalishda magnitlash. Maydon amplitudasini oshiring — halqa kengayadi va to'yinadi."
+  ]
  }
 }
