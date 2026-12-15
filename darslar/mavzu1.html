@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Mexanik harakat: 10-sinf fizika elektron darsi"><meta name="theme-color" content="#0b78d1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9A%97%3C/text%3E%3C/svg%3E"><meta name="color-scheme" content="light dark">
+<title>Mexanik harakat — 10-sinf elektron dars</title>
+<style>
+:root{--on:#fff;--bg:#eef5fb;--cd:#fff;--tx:#12263a;--ac:#0b78d1;--ac2:#e8f3fd;--ok:#1b9e55;--no:#d93c3c;--bd:#cfe0ef}
+[data-t=night]{--on:#06213a;--bg:#0d1722;--cd:#162536;--tx:#e6eef6;--ac:#4fb0ff;--ac2:#1d3248;--bd:#2a4058}
+*{box-sizing:border-box}body{margin:0;font:18px/1.65 system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--cd);border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5}
+h1{font-size:18px;margin:0}nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px}
+button,.b{font:inherit;cursor:pointer;border:1px solid var(--bd);background:var(--ac2);color:var(--tx);padding:7px 14px;border-radius:10px}
+button:hover{border-color:var(--ac)}.on,.p{background:var(--ac);color:var(--on);border-color:var(--ac)}
+main{width:100%;max-width:none;margin:0;padding:0 24px 90px}section{min-height:calc(100vh - 150px);font-size:19px;display:none;background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:20px}section.on{display:block;color:var(--tx);background:var(--cd)}
+.f{background:var(--ac2);border-left:5px solid var(--ac);padding:10px 14px;border-radius:8px;font:bold 20px monospace;margin:10px 0}
+canvas{width:100%;max-width:1000px;background:var(--ac2);border-radius:12px;display:block;margin:8px 0}
+li{margin:5px 0}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}input[type=range]{width:220px}
+.opt{display:block;width:100%;text-align:left;margin:6px 0}.ok{background:var(--ok)!important;color:#fff}.no{background:var(--no)!important;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.gc{padding:14px;text-align:left}
+.pr{height:6px;background:var(--bd);border-radius:5px;margin:6px 0}.pr i{display:block;height:100%;background:var(--ac);border-radius:5px}
+input[type=text]{font:inherit;padding:7px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);width:130px}
+small{opacity:.8}@keyframes pop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}}.gc{font-size:18px;min-height:90px}.fb{margin:8px 0;font-weight:600}
+
+.hd{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:14px;background:linear-gradient(120deg,#0b78d1,#19b5c9);color:#fff;margin-bottom:16px}
+.hd h2{margin:0;font-size:28px;color:#fff}.nb{background:#fff;color:#0b78d1;font-weight:800;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;flex:none}
+.sg{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:start}@media(max-width:800px){.sg{grid-template-columns:1fr}}
+.tx{animation:pop .5s}.tx li{margin:9px 0}.tx b{color:var(--ac)}.fg{background:var(--ac2);border:1px solid var(--bd);border-radius:16px;padding:12px;animation:pop .7s}
+.sv svg{width:100%;height:auto;font:13px sans-serif;color:var(--tx)}.sv text{fill:var(--tx)}.cap{font-size:14px;opacity:.85;margin:6px 4px 0}
+.fl{stroke-dasharray:8 12;animation:fl 1s linear infinite}.fs{animation-duration:.5s}.sw{animation-duration:2.2s}@keyframes fl{to{stroke-dashoffset:-40}}
+.dots{display:flex;gap:8px;justify-content:center;margin:14px 0}.dots i{width:12px;height:12px;border-radius:50%;background:var(--bd);cursor:pointer}.dots i.cur{background:var(--ac);transform:scale(1.4)}
+#slides:fullscreen{padding:30px 5vw;overflow:auto;font-size:24px}
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+button,.b,select,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+header{position:static}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--bg);overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}nav button{white-space:nowrap;flex:none;min-height:42px}
+.f{overflow-x:auto;max-width:100%}.dots{flex-wrap:wrap}
+select{font:inherit;font-size:14px;max-width:130px;padding:6px;border-radius:8px;border:1px solid var(--bd);background:var(--ac2);color:var(--tx)}
+@media(max-width:700px){
+body{font-size:16px}header{padding:8px 12px}
+header .row{width:100%;gap:6px}header .row button{min-height:40px;padding:6px 10px;font-size:15px}header #sq{flex:1 1 120px;min-width:100px;width:auto}
+nav{padding:8px 12px}main{padding:0 10px 96px}
+section{min-height:0;font-size:16px;padding:14px;border-radius:14px}
+.hd{padding:10px 12px;gap:10px}.hd h2{font-size:20px}.nb{width:36px;height:36px}
+.f{font-size:16px}input[type=range]{width:100%;flex:1 1 100%;height:32px}
+button,.b{min-height:44px;padding:9px 14px}#pv,#nx{flex:1}
+.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}.gc{font-size:15px;min-height:80px}
+.sv svg{font-size:15px}h3{font-size:19px!important}input[type=text]{width:100%;max-width:200px;font-size:18px}}
+.rr{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;background:var(--ac2);margin:6px 0}.rr b{flex:1;overflow:hidden;text-overflow:ellipsis}.rr.me{outline:2px solid var(--ac)}
+.lc{display:flex;gap:14px;align-items:center;background:var(--ac2);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:10px 0}#lv{white-space:nowrap;font-weight:700}
+#sq{width:150px;font-size:15px;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:var(--ac2);color:var(--tx)}
+#sr{position:fixed;left:8px;right:8px;max-width:640px;max-height:55vh;overflow-y:auto;z-index:40;background:var(--bg);border:1px solid var(--bd);border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:6px}#sr[hidden]{display:none}
+.sri{padding:10px 12px;border-radius:10px;cursor:pointer}.sri:hover{background:var(--ac2)}mark{background:#ffd54a;color:#000;border-radius:3px;padding:0 2px}
+html[data-f] body,html[data-f] button,html[data-f] input,html[data-f] select,html[data-f] h1,html[data-f] h2,html[data-f] h3{font-family:var(--hf)}
+html[data-f] body{font-size:21px}html[data-f] button,html[data-f] select,html[data-f] input{font-size:1.05em}
+@media(max-width:700px){html[data-f] body,html[data-f] section{font-size:19px}html[data-f] header h1{font-size:1.3em}}
+.ed{outline:2px dashed var(--ac);border-radius:8px;padding:6px;min-height:40px}#eb{position:sticky;bottom:0;z-index:5;background:var(--bg);padding:8px 0;border-top:1px solid var(--bd)}
+#cb{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;font-size:28px;padding:0;background:var(--ac);color:var(--on);border:0;box-shadow:0 6px 20px rgba(0,0,0,.3);z-index:30}
+#cp{position:fixed;left:0;right:0;bottom:0;height:80vh;height:80dvh;max-width:640px;margin:0 0 0 auto;z-index:60;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:18px 18px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.3);display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}#cp[hidden]{display:none}
+#ch{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--bd)}#ch b{flex:1}
+#cm{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.cmsg{max-width:88%;padding:10px 13px;border-radius:14px;line-height:1.45;font-size:16px;word-wrap:break-word}.cmsg.u{align-self:flex-end;background:var(--ac);color:var(--on)}.cmsg.b{align-self:flex-start;background:var(--ac2)}
+#cc{display:flex;gap:6px;overflow-x:auto;padding:6px 12px}#cc button{flex:none;font-size:14px;min-height:36px;padding:6px 12px;border-radius:18px}
+#cr{display:flex;gap:8px;padding:8px 12px}#ci{flex:1;font:inherit;font-size:16px;padding:10px;border-radius:12px;border:1px solid var(--bd);background:var(--ac2);color:var(--tx);resize:none;max-height:110px}
+#vrw{position:relative;width:100%;height:min(62vh,460px);border-radius:14px;overflow:hidden;background:#0a1a2a;touch-action:none}#vrc{width:100%;height:100%;display:block}
+#vrw.vrfs{position:fixed;inset:0;height:100%;border-radius:0;z-index:100}
+#vrx{display:none;position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:3}#vrw.vrfs #vrx{display:block}
+#nv button.fe{background:linear-gradient(120deg,#8e5bd6,#0b78d1);color:#fff;border:0;font-weight:700}
+.epc{background:var(--ac2);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:10px 0}
+.epc input[type=text],.epc input[type=number],.epc textarea,.epc select{width:100%;max-width:none;font:inherit;font-size:16px;padding:8px;margin:4px 0;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.epc textarea{min-height:110px;font-family:monospace;font-size:14px}.epc select{width:auto}
+.epo{display:flex;gap:8px;align-items:center}.epo input[type=radio]{width:22px;height:22px;flex:none}
+.etb{margin-left:auto;display:flex;gap:6px}.epc button{min-height:36px;padding:4px 10px}.epc .row b{flex:none}
+
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+#lq{font:inherit;font-size:16px;padding:8px 10px;border-radius:10px;border:1px solid var(--bd);background:var(--ac2);color:var(--tx);flex:1;min-width:180px}.lcd summary{cursor:pointer}.lcd ul{margin:8px 0 0}#lch button{border-radius:18px;min-height:36px;padding:5px 12px;font-size:15px}
+input[type=password]{font:inherit;padding:7px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);width:100%;max-width:260px}
+
+@media(min-width:701px){nav{flex-wrap:wrap;overflow:visible}}
+
+/* ===== Kitoblar javoni ===== */
+.scene{position:relative;overflow:hidden;border-radius:18px;padding:14px 12px 0;background:linear-gradient(135deg,#2e1a0b,#5e3a1b 45%,#2a170a);box-shadow:inset 0 0 70px rgba(0,0,0,.55);color:#f6e7c1}
+.scene::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 88% 6%,rgba(255,214,140,.38),transparent 55%),radial-gradient(ellipse at 8% 100%,rgba(255,170,80,.12),transparent 50%)}
+.scene>*{position:relative}
+.sc-t{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 4px 6px}.sc-t h2{margin:0;font:600 26px Georgia,serif;color:#f3d98a}.sc-t small{opacity:.85;flex:1 1 220px}
+.deco{display:flex;gap:18px;align-items:flex-end;font-size:38px;padding:4px 14px 0;min-height:56px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5))}
+.plank{height:16px;margin:0 -12px;background:linear-gradient(#9a6630,#5e3a1b 55%,#3a220e);box-shadow:0 8px 12px rgba(0,0,0,.55)}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:0;margin:0 -12px;padding:0 12px;background:repeating-linear-gradient(to bottom,transparent 0 254px,#a06a32 254px 258px,#5e3a1b 258px 270px)}
+.bkc{height:270px;padding:22px 6px 0;position:relative}
+.bk{position:relative;display:block;margin:0 auto;width:100%;max-width:122px;height:232px;padding:0;border:0;border-radius:4px 9px 9px 4px;cursor:pointer;color:#f6e7c1;font-family:Georgia,"Times New Roman",serif;background:linear-gradient(100deg,var(--c2),var(--c1) 14%,var(--c1) 86%,var(--c2));box-shadow:inset 0 0 0 2px rgba(243,217,138,.55),inset 7px 0 12px rgba(0,0,0,.4),5px 8px 16px rgba(0,0,0,.55);transition:transform .2s,box-shadow .2s}
+.bk:hover,.bk:focus-visible{transform:translateY(-14px) rotate(-1.5deg);box-shadow:inset 0 0 0 2px #f3d98a,inset 7px 0 12px rgba(0,0,0,.4),8px 18px 24px rgba(0,0,0,.6)}
+.bk-in{position:absolute;inset:10px 8px;border:1px solid rgba(243,217,138,.5);border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:10px 4px;text-align:center}
+.bk small{font-size:14px;opacity:.92}.bk b{font-size:18px;line-height:1.15;font-weight:600}
+.bk .ic{font-size:46px;font-style:normal;line-height:1;filter:drop-shadow(0 0 12px rgba(255,255,255,.55))}
+.bk em{font-size:14px;font-style:italic;min-height:18px}
+.bk-n{position:absolute;z-index:2;top:30px;right:-2px;background:#f3d98a;color:#3a220e;font:700 13px system-ui,sans-serif;padding:3px 8px;border-radius:10px 0 0 10px;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.spines{display:flex;align-items:flex-end;gap:2px;padding:14px 8px 0;overflow:hidden;min-height:96px}
+.spines i{display:block;border-radius:2px 2px 0 0;box-shadow:inset -3px 0 4px rgba(0,0,0,.4),inset 0 7px 0 rgba(243,217,138,.45),inset 0 -7px 0 rgba(243,217,138,.3)}
+.hv{margin-top:8px}.hv iframe{display:block;width:100%;height:calc(100vh - 210px);height:calc(100dvh - 210px);min-height:480px;border:1px solid var(--bd);border-radius:12px;background:#fff}
+.hv.hfs{position:fixed;inset:0;z-index:90;background:var(--bg);margin:0;padding:calc(8px + env(safe-area-inset-top,0px)) 8px calc(8px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column}
+.hv.hfs iframe{flex:1;height:auto;min-height:0;border-radius:8px}
+@media(max-width:700px){.books{background:repeating-linear-gradient(to bottom,transparent 0 228px,#a06a32 228px 232px,#5e3a1b 232px 244px)}.bkc{height:244px}.bk{height:206px;max-width:108px}.bk b{font-size:16px}.bk .ic{font-size:38px}.sc-t h2{font-size:22px}}
+#vs,#vsp,#vt,#rd,#vsx{display:none!important}
+
+@media(min-width:900px){main{padding-right:320px}}
+</style></head><body>
+<header><h1>🚗 Mexanik harakat · 10-sinf</h1>
+<div class="row"><b>⭐ <span id="st">0</span></b><small id="lv"></small><input type="search" id="sq" aria-label="Qidirish" placeholder="🔍 Qidirish" enterkeyhint="search" autocomplete="off"><select id="vs" title="Ovoz tanlash"></select><select id="vsp" title="Tezlik"><option value="0.8">Sekin</option><option value="0.92" selected>Normal</option><option value="1.05">Tez</option></select><button id="vt">🔈 Sinash</button><button id="rd">🔊 Ovozli o'qish</button><button id="fnb">✍️ Shrift</button><button id="th">🌙 Tun</button></div></header>
+<nav id="nv"></nav>
+<div id="sr" hidden></div>
+<p id="vsx" style="margin:0 16px 8px;font-size:13px;opacity:.8"></p>
+<main>
+<section id="slides"></section>
+<section id="sim">
+<h2>Simulyatsiyalar</h2><div class="row" id="sn"></div>
+<div id="s1"><p><b>1. Tekis harakat:</b> tezlik o'zgarmas bo'lsa, yo'l vaqtga to'g'ri proporsional: x = v·t.</p>
+<canvas id="c1" width="700" height="290"></canvas>
+<div class="row">Tezlik v (m/s): <input type="range" id="k1" aria-label="Tezlik v" min="1" max="20" value="5"><b id="o1"></b></div></div>
+<div id="s2" hidden><p><b>2. Uchrashish:</b> A va B avtomobillar bir-biriga qarab yuradi. Tezliklarni o'zgartirib, uchrashish vaqti va joyini toping.</p>
+<canvas id="c2" width="700" height="300"></canvas>
+<div class="row">A tezligi (m/s): <input type="range" id="h2" aria-label="A avtomobil tezligi" min="1" max="20" value="5"> B tezligi (m/s): <input type="range" id="y2" aria-label="B avtomobil tezligi" min="1" max="20" value="3"><b id="o2"></b></div></div>
+<div id="s3" hidden><p><b>3. Harakatning nisbiyligi:</b> poyezd ichida yo'lovchi yuradi. Uning tezligi poyezdga va Yerga nisbatan qanday?</p>
+<canvas id="c3" width="700" height="300"></canvas>
+<div class="row">Poyezd tezligi (m/s): <input type="range" id="r3" aria-label="Poyezd tezligi" min="5" max="30" value="20"><button id="g3">▶ Yo'lovchi yursin (qayta bossangiz — teskari)</button></div><b id="o3"></b>
+<p><small>Bir yo'nalishda tezliklar qo'shiladi, qarama-qarshi yo'nalishda ayriladi: v = v₁ ± v₂.</small></p></div>
+<div id="s4" hidden><p><b>4. Yo'l va ko'chish:</b> jism aylana yoyi bo'ylab harakatlanadi. Yo'l (yoy uzunligi) va ko'chish (A dan joriy nuqtagacha kesma) qanday farq qilishini kuzating.</p>
+<canvas id="c4" width="700" height="260"></canvas>
+<div class="row">Bosib o'tilgan qism: <input type="range" id="v4" aria-label="Bosib o'tilgan qism" min="0" max="100" value="50"><b id="ov4"></b></div>
+<div class="row">Radius R: <input type="range" id="d4" aria-label="Aylana radiusi R" min="5" max="20" value="10"><b id="od4"></b> Yo'l turi: <select id="l4" aria-label="Yo'l turi"><option value="0.5">Yarim aylana</option><option value="0.25">Chorak aylana</option><option value="1">To'liq aylana</option></select></div><p><b id="o4"></b></p>
+<p><small>To'liq aylanada jism boshlang'ich nuqtaga qaytadi: yo'l 2πR, ko'chish esa nolga teng.</small></p></div>
+</section>
+<section id="vr"><h2>🥽 VR laboratoriya: tekis harakat</h2>
+<p>Vaqt (t) va tezlik (v) ni o'zgartiring: avtomobil tekis harakatda s = v·t yo'l bosib o'tadi. <b>Vazifa:</b> avtomobilni 🎯 nishonda to'xtating — har bir urish +1 ⭐!</p>
+<div id="vrw"><canvas id="vrc"></canvas><button id="vrx">✕ VR dan chiqish</button></div>
+<label style="display:block;margin:10px 0">⏱ Vaqt t: <b id="vH"></b> s<input type="range" id="vrH" aria-label="Harakat vaqti t" min="1" max="5" step="0.5" value="3"></label>
+<label style="display:block;margin:10px 0">🚀 Tezlik v: <b id="vY"></b> m/s<input type="range" id="vrY" aria-label="Otish tezligi v" min="1" max="10" step="0.5" value="4"></label>
+<div class="row"><button class="p" id="vrv">🥽 VR rejim</button><button id="vrt">🎯 Yangi nishon</button></div>
+<details id="vrs" class="epc"><summary><b>⚙️ VR sozlamalari</b></summary>
+<label style="display:block;margin:10px 0">📱 Telefon ekrani diagonali: <b id="vs_inv"></b> dyum<input type="range" id="vs_in" aria-label="Ekran diagonali, dyum"></label>
+<label style="display:block;margin:10px 0">🔵 Chetlarning qorayishi: <b id="vs_vgv"></b> %<input type="range" id="vs_vg" aria-label="Chetlar qorayishi"></label>
+<label style="display:block;margin:10px 0">🌀 Chetlarning egilishi (linza): <b id="vs_kv"></b> %<input type="range" id="vs_k" aria-label="Chetlar egilishi"></label>
+<label style="display:block;margin:10px 0">☀️ Yorqinlik: <b id="vs_brv"></b> %<input type="range" id="vs_br" aria-label="Yorqinlik"></label>
+<label style="display:block;margin:10px 0">👀 Ko'zlar orasidagi masofa: <b id="vs_ipdv"></b> mm<input type="range" id="vs_ipd" aria-label="Ko'zlar orasi"></label>
+<label style="display:block;margin:10px 0">🔭 Ko'rish burchagi: <b id="vs_fovv"></b>°<input type="range" id="vs_fov" aria-label="Ko'rish burchagi"></label>
+<label style="display:block;margin:10px 0">⏳ Tikilib tanlash vaqti: <b id="vs_gzv"></b> s<input type="range" id="vs_gz" aria-label="Tikilish vaqti"></label>
+<label style="display:block;margin:10px 0"><input type="checkbox" id="vs_ret" style="width:22px;height:22px;vertical-align:middle"> 🎯 Markaziy nuqtani ko'rsatish</label>
+<button id="vs_rs">↺ Standart sozlamalar</button>
+<p><small>Ekran diagonali tasvirning ko'zoynak linzasiga mosligini belgilaydi (telefoningiz xarakteristikasidan qarang). Chetlar egilishi va qorayishi linza buzilishini kamaytiradi. Sozlamalar saqlanadi va faqat VR rejimda (egilish) / hamma rejimda (qorayish, yorqinlik) ishlaydi.</small></p></details>
+<p id="vri"></p>
+<p><small>Barmoq bilan sudrab atrofga qarang. <b>VR rejim:</b> telefonni VR ko'zoynakka (Cardboard) joylang, boshingizni burib qarang; chap tomondagi tugmalarga 1 soniya tikilib turing. Pastdagi ⚙ Sozlama tugmasi VR ichida ekran qorayishi, egilishi, yorqinlik, ko'zlar orasi va ko'rish burchagi panelini ochadi. Formulalar: yo'l s = v·t; koordinata x = x₀ + v·t (x₀ = 0). Yo'lda har 10 m belgilangan.</small></p></section>
+<section id="video"><h2>🎬 Video-dars: «Harakat nima?»</h2>
+<canvas id="cv" width="700" height="380"></canvas>
+<div class="pr"><i id="vp" style="width:0"></i></div>
+<button class="p" id="vb">▶ Boshlash</button> <small>Video ovozsiz, matn va animatsiya ko'rinishida ijro etiladi.</small></section>
+<section id="test"><h2>📝 Test</h2><div id="tq"></div></section>
+<section id="games"><h2>🎮 O'yinlar (10 ta, har birida 5 topshiriq)</h2><div class="grid" id="gg"></div><div id="gp" style="margin-top:14px"></div></section>
+<section id="lib"></section>
+<section id="rate"></section>
+<section id="cert"></section>
+<section id="kab"></section>
+<section id="edit"></section>
+</main>
+<script>
+if(!('speechSynthesis' in window)){window.speechSynthesis={cancel(){},getVoices(){return[]},speak(u){setTimeout(()=>u.onend&&u.onend(),0)}}}
+if(typeof SpeechSynthesisUtterance==='undefined')window.SpeechSynthesisUtterance=function(t){this.text=t};
+const $=s=>document.querySelector(s),TF=["To'g'ri","Noto'g'ri"];let stars=0;
+const shf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const addStar=()=>{stars++;$('#st').textContent=stars;LS.s('stars',stars);saveR();lvUp()};
+/* ---------- OVOZ ---------- */
+let tok=0,aud=null,vdn=false;const stopA=()=>{speechSynthesis.cancel();tok++;if(aud){aud.pause();aud=null}};
+const vsc=v=>(/^uz/i.test(v.lang)?100:/^tr/i.test(v.lang)?50:/^(ru|kk|az)/i.test(v.lang)?35:0)+(/natural|online|neural/i.test(v.name)?30:0)+(/google|microsoft/i.test(v.name)?8:0);
+function vlist(){const v=speechSynthesis.getVoices().slice().sort((a,b)=>vsc(b)-vsc(a));const sel=$('#vs');let sv='';try{sv=localStorage.getItem('vv')||''}catch(e){}
+sel.innerHTML=v.slice(0,40).map(x=>`<option value="${x.name}">${x.name} (${x.lang})</option>`).join('');if(sv&&v.some(x=>x.name==sv))sel.value=sv;sel.hidden=!v.length}
+vlist();speechSynthesis.onvoiceschanged=vlist;[400,1200,3000].forEach(t=>setTimeout(vlist,t));document.addEventListener('pointerdown',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true});$('#vs').onchange=()=>{try{localStorage.setItem('vv',$('#vs').value)}catch(e){}};
+const MP=[["km/soat"," kilometr bo'lingan soat "],["m/s²"," metr bo'lingan sekund kvadrat "],["Δr"," ko'chish "],["mPa·s"," millipaskal sekund "],["Pa·s"," paskal sekund "],["kPa"," kilopaskal "],["m³/s"," kub metr bo'lingan sekund "],["mm/s"," millimetr bo'lingan sekund "],["m/s"," metr bo'lingan sekund "],["kg/m³"," kilogramm bo'lingan kub metr "],["sm²"," kvadrat santimetr "],["m²"," kvadrat metr "],["°C"," daraja Selsiy "],["₁"," bir "],["₂"," ikki "],["²"," kvadrat "],["³"," kub "],["·"," ko'paytirish "],["="," teng "],["√"," kvadrat ildiz "],["ρ"," ro "],["η"," eta "],["Δ"," delta "],["π"," pi "],["+"," plyus "],["−"," minus "],["⇒"," demak "],["→"," demak "],["≈"," taxminan "],["₀"," nol "],["~"," taxminan "],["<"," kichik "],[">"," katta "],["/"," bo'lingan "]];
+const spk=t=>{MP.forEach(([a,b])=>t=t.split(a).join(b));return t.replace(/\s+/g,' ').trim()};
+const hd=c=>{const d=Math.min(window.devicePixelRatio||1,2),x=c.getContext('2d');if(d>1){const w=c.width,h=c.height;c.width=w*d;c.height=h*d;x.scale(d,d)}return x};const AU=new Audio();AU.preload='auto';
+const setV=t=>{const e=$('#vsx');if(e)e.textContent='🔈 '+t};
+function gsay(text,cb,my){const ch=(spk(text).match(/[^.!?;:]+[.!?;:]?/g)||[spk(text)]).flatMap(x=>x.length<=170?[x]:x.match(/.{1,160}(\s|$)/g)).map(x=>x.trim()).filter(Boolean);let k=0,ok=0,tr=0;
+const nx=()=>{if(my!=tok)return;if(k>=ch.length){aud=null;cb&&cb();return}
+AU.onplaying=()=>{ok=1;setV("Google o'zbekcha ovozi")};AU.onended=nx;AU.onerror=()=>{if(my!=tok)return;if(!ok){if(tr<1){tr++;k--;nx();return}window.gFail=1;window.lastErr='kod '+(AU.error?AU.error.code:'?')+', '+location.protocol;say(text,cb)}else nx()};
+AU.src='https://translate.google.com/translate_tts?ie=UTF-8&client='+(tr?'gtx':'tw-ob')+'&tl=uz&q='+encodeURIComponent(ch[k++]);AU.defaultPlaybackRate=AU.playbackRate=+$('#vsp').value/.92;aud=AU;
+const p=AU.play();p&&p.catch(e=>{if(my==tok&&!ok){if(!(e&&e.name=='NotAllowedError'))window.gFail=1;window.lastErr='play: '+(e&&e.name)+', '+location.protocol;say(text,cb)}})};nx()}
+const hasUz=()=>{try{return speechSynthesis.getVoices().some(v=>/^uz/i.test(v.lang))}catch(e){return false}};
+const useG=()=>!window.gFail&&!hasUz();
+function sayT(text,cb){stopA();cb&&setTimeout(cb,0)}
+function sayA(id,text,cb){stopA();cb&&setTimeout(cb,0)}
+function pickV(){const L=speechSynthesis.getVoices();let v=L.find(x=>x.name==$('#vs').value);if(!v||!/^(uz|tr|ru|kk|az)/i.test(v.lang))v=L.find(x=>/^uz/i.test(x.lang))||L.find(x=>/^tr/i.test(x.lang))||L.find(x=>/^ru/i.test(x.lang))||v;return v}
+function say(t,cb){t=spk(t);setV(pickV()?'Qurilma ovozi: '+pickV().name:'Qurilmada ovoz topilmadi'+(window.lastErr?' · internet ovozi ham ishlamadi ('+window.lastErr+')':''));try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}const my=++tok,v=pickV(),ch=t.replace(/\s+/g,' ').match(/[^.!?:;]+[.!?:;]?/g)||[t];let k=0;
+const nx=()=>{if(my!=tok)return;if(k>=ch.length){cb&&cb();return}const u=new SpeechSynthesisUtterance(ch[k++].trim());if(v){u.voice=v;u.lang=v.lang}else u.lang='tr-TR';u.rate=+$('#vsp').value;u.volume=1;u.onend=()=>setTimeout(nx,120);u.onerror=()=>setTimeout(nx,50);speechSynthesis.speak(u)};nx()}
+let reading=false;
+$('#vt').onclick=()=>sayT("Assalomu alaykum! Bu o'zbekcha ovoz sinovi. Mexanik harakat darsiga xush kelibsiz.");
+$('#rd').onclick=()=>{if(reading){stopA();reading=false;$('#rd').textContent="🔊 Ovozli o'qish";return}
+const s=document.querySelector('section.on');let t=s.id=='slides'?$('#sl h2').innerText+'. '+$('#sl .tx').innerText:s.innerText.slice(0,900);
+reading=true;$('#rd').textContent='⏹ To\'xtatish';(s.id=='slides'?(x,c)=>sayA('s'+si,x,c):sayT)(t,()=>{reading=false;$('#rd').textContent="🔊 Ovozli o'qish"})};
+/* ---------- MAVZU / TUN ---------- */
+const setT=n=>{document.documentElement.dataset.t=n?'night':'';$('#th').textContent=n?'☀️ Kun':'🌙 Tun';try{localStorage.setItem('th',n?'1':'0')}catch(e){}};
+$('#th').onclick=()=>setT(document.documentElement.dataset.t!='night');
+{let v=null;try{v=localStorage.getItem('th')}catch(e){}setT(v==null?matchMedia('(prefers-color-scheme: dark)').matches:v=='1')}
+const tabs=[['slides','📚 Taqdimot'],['sim','🔬 Simulyatsiya'],['vr','🥽 VR laboratoriya'],['video','🎬 Video'],['test','📝 Test'],['games','🎮 O\'yinlar']];
+tabs.forEach(([id,n])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{if(id=='lib')renderL();else hClose();if(id=='rate')renderR();if(id=='kab')renderK();if(id=='edit')renderE();if(id=='cert')renderC();if(id=='vr')vrOpen();else vrStop();stopA();reading=false;vid=0;$('#rd').textContent='🔊 Ovozli o\'qish';scrollTo(0,0);document.querySelectorAll('section').forEach(x=>x.classList.toggle('on',x.id==id));[...$('#nv').children].forEach(x=>x.classList.toggle('on',x==b))};$('#nv').append(b)});
+/* ---------- TAQDIMOT ---------- */
+const S=[
+["Dars rejasi (45 daqiqa)",`<ul><li><b>Maqsad:</b> mexanik harakat, moddiy nuqta, sanoq sistemasi, trayektoriya, yo'l, ko'chish va tezlik tushunchalarini o'zlashtirish; tekis harakat masalalarini yechish.</li><li><b>1. Qiziqtirish (5 daq):</b> video-dars va savol: «Poyezddagi yo'lovchi tinchmi yoki harakatdami?»</li><li><b>2. Yangi bilim (15 daq):</b> taqdimot slaydlari.</li><li><b>3. Tadqiqot (10 daq):</b> 4 ta simulyatsiya va VR laboratoriya.</li><li><b>4. Mustahkamlash (15 daq):</b> test va o'yinlar.</li></ul><p><b>Kutilgan natija:</b> o'quvchi harakatni sanoq sistemasida ta'riflaydi, yo'l va ko'chishni farqlaydi, oddiy masalalarni yecha oladi.</p>`],
+["Mexanika nimani o'rganadi",`<ul><li><b>Mexanika</b> — jismlarning harakati va o'zaro ta'sirini o'rganadigan fizika bo'limi.</li><li><b>Kinematika</b> — harakatni sabablarini ko'rmay tasvirlaydi: jism qayerda va qanchalik tez harakatlanmoqda.</li><li><b>Dinamika</b> — harakat sabablarini (kuchlarni) o'rganadi.</li><li><b>Statika</b> — jismlarning muvozanat shartlarini o'rganadi.</li><li>Biz kinematikadan boshlaymiz. <b>Asosiy masala:</b> istalgan vaqtda jismning o'rnini aniqlash.</li></ul>`],
+["Mexanik harakat",`<ul><li><b>Mexanik harakat</b> — jism vaziyatining boshqa jismlarga nisbatan vaqt o'tishi bilan o'zgarishi.</li><li>Harakat va tinchlik <b>nisbiy</b>: yo'lovchi o'rindiqqa nisbatan tinch, uyga nisbatan harakatda.</li><li>Harakat haqida gapirish uchun avval <b>sanoq jismini</b> tanlash kerak.</li><li>Harakat turlari: to'g'ri chiziqli va egri chiziqli, tekis va notekis.</li></ul>`],
+["Moddiy nuqta",`<ul><li><b>Moddiy nuqta</b> — o'lchamlarini e'tiborsiz qoldirish mumkin bo'lgan jism modeli.</li><li>Shart: jismning o'lchamlari u bosib o'tgan masofadan <b>ancha kichik</b> bo'lsin.</li><li>Shahrlararo yo'lda avtobus — moddiy nuqta; garajga kirayotganda esa uning o'lchami muhim.</li><li>Yerning Quyosh atrofidagi harakatida Yerni nuqta deb olamiz; o'z o'qi atrofida aylanishini o'rganganda esa bo'lmaydi.</li><li>Ilgarilanma harakatda jismning barcha nuqtalari bir xil harakatlanadi, shuning uchun uni nuqta deb olish mumkin.</li></ul>`],
+["Sanoq sistemasi",`<ul><li><b>Sanoq sistemasi</b> uchta qismdan iborat: <b>sanoq jismi</b>, unga bog'langan <b>koordinatalar sistemasi</b> va <b>vaqtni o'lchovchi asbob</b> (soat).</li><li>To'g'ri chiziqdagi harakatda bitta o'q (x), tekislikda ikkita (x; y), fazoda uchta (x; y; z) koordinata kerak.</li><li>Jismning o'rni vaqtga bog'liq: x = x(t).</li></ul>`],
+["Trayektoriya, yo'l va ko'chish",`<ul><li><b>Trayektoriya</b> — jism harakat davomida chizgan chiziq.</li><li><b>Yo'l s</b> — trayektoriya uzunligi. Skalyar kattalik, birligi: m.</li><li><b>Ko'chish Δr</b> — boshlang'ich nuqtadan oxirgi nuqtaga yo'nalgan kesma. Vektor kattalik, birligi: m.</li><li>Yo'l ko'chish modulidan kichik bo'lmaydi: s ≥ |Δr|. To'g'ri chiziqda va yo'nalish o'zgarmaganda ular teng.</li><li>Yopiq yo'lda (boshlang'ich nuqtaga qaytsa) ko'chish nolga teng.</li></ul>`],
+["Masala: yo'l va ko'chish",`<ul><li><b>Masala.</b> Jism R = 10 m radiusli aylananing yarmini bosib o'tdi (π ≈ 3,14). Yo'l va ko'chishni toping.</li><li>Yo'l: s = πR = 3,14·10 = <b>31,4 m</b>.</li><li>Ko'chish diametrga teng: |Δr| = 2R = <b>20 m</b>.</li><li>To'liq aylana bo'ylab yursa: s = 2πR = <b>62,8 m</b>, |Δr| = <b>0</b>.</li><li>🔬 «Simulyatsiya → 4. Yo'l va ko'chish» bo'limida o'zingiz sinab ko'ring.</li></ul>`],
+["Tezlik",`<ul><li><b>Tezlik</b> harakat qanchalik tez ekanini ko'rsatadi.</li><li>O'rtacha tezlik (yo'l bo'yicha):</li></ul><div class="f">v = s / t</div><ul><li>SI birligi: <b>m/s</b>. Amalda km/soat ham ishlatiladi: <b>1 m/s = 3,6 km/soat</b>.</li><li>Masalan: 72 km/soat = 72 : 3,6 = <b>20 m/s</b>.</li><li>Tezlik — vektor: u harakat yo'nalishi bo'yicha yo'nalgan.</li></ul>`],
+["Tekis harakat",`<ul><li><b>Tekis harakat</b> — jism teng vaqtlar ichida teng yo'llar bosib o'tadigan harakat; tezlik o'zgarmaydi.</li><li>Yo'l formulasi:</li></ul><div class="f">s = v·t</div><ul><li>Koordinata qonuni (x₀ — boshlang'ich koordinata):</li></ul><div class="f">x = x₀ + v·t</div><ul><li>x–t grafigi — to'g'ri chiziq; qiyaligi qancha katta bo'lsa, tezlik shuncha katta.</li></ul>`],
+["Tekis harakat: masala (uchrashish)",`<ul><li><b>Masala.</b> Ikki jismning harakat qonunlari: x₁ = 2t va x₂ = 100 − 3t (m, s). Ular qachon va qayerda uchrashadi?</li><li>Uchrashganda x₁ = x₂: 2t = 100 − 3t ⇒ 5t = 100 ⇒ t = <b>20 s</b>.</li><li>Joyi: x = 2·20 = <b>40 m</b>.</li><li>Jism 2 ning tezligi manfiy (−3 m/s): u x o'qiga teskari yo'nalishda harakatlanadi.</li><li>🔬 «Simulyatsiya → 2. Uchrashish» bo'limida tezliklarni o'zgartirib ko'ring.</li></ul>`],
+["O'rtacha tezlik",`<ul><li>Notekis harakatda <b>o'rtacha tezlik</b> butun yo'lning butun vaqtga nisbati:</li></ul><div class="f">v = (s₁ + s₂) / (t₁ + t₂)</div><ul><li><b>Masala.</b> Yo'lning yarmi (60 km) 30 km/soat, qolgan yarmi (60 km) 60 km/soat bilan o'tildi.</li><li>t₁ = 60/30 = 2 soat, t₂ = 60/60 = 1 soat.</li><li>v = 120 / 3 = <b>40 km/soat</b>.</li><li>Diqqat: bu tezliklarning o'rtacha arifmetigi (45) <b>emas</b>!</li></ul>`],
+["Harakatning nisbiyligi",`<ul><li>Jismning tezligi va trayektoriyasi <b>sanoq sistemasiga bog'liq</b>.</li><li>Galiley qoidasi: bir yo'nalishda tezliklar qo'shiladi, qarama-qarshi yo'nalishda ayriladi.</li></ul><div class="f">v = v₁ ± v₂</div><ul><li>Poyezd 20 m/s, yo'lovchi uning yo'nalishida 1,5 m/s yuradi: Yerga nisbatan <b>21,5 m/s</b>.</li><li>Teskari yo'nalishda: 20 − 1,5 = <b>18,5 m/s</b>.</li><li>🔬 «Simulyatsiya → 3. Nisbiylik» da kuzating.</li></ul>`],
+["Hayotdagi misollar",`<ul><li><b>Spidometr</b> tezlikni, <b>taksimetr</b> bosib o'tilgan yo'lni ko'rsatadi.</li><li><b>GPS</b> sun'iy yo'ldoshlar yordamida jismning koordinatalarini aniqlaydi.</li><li>Sportda (yugurish, suzish) natija o'rtacha tezlik bilan baholanadi.</li><li>Xalqaro kosmik stansiya ≈ 7,7 km/s tezlik bilan uchadi, Yer Quyosh atrofida ≈ 30 km/s tezlik bilan harakatlanadi.</li><li>Yo'l harakati xavfsizligi: tezlik ortsa, to'xtash yo'li ham ortadi.</li></ul>`],
+["Tarixiy ma'lumot",`<ul><li><b>Aristotel</b> (m.av. IV asr) harakat haqida dastlabki qarashlarni bayon etgan.</li><li><b>Galiley</b> tajribalar orqali harakat qonunlarini o'rgangan va nisbiylik tamoyilini ifodalagan.</li><li><b>Nyuton</b> (1687) klassik mexanikaning asoslarini yaratgan.</li><li><b>Eynshteyn</b> (1905) nisbiylik nazariyasini yaratgan.</li><li>Sharq allomalari Beruniy va Al-Xorazmiy aniq fanlar va astronomiyaning rivojiga katta hissa qo'shgan.</li></ul>`],
+["Uyda tajribalar",`<ul><li><b>1-tajriba.</b> Ruletka bilan 10 m masofani o'lchang, sekundomer bilan oddiy qadam bilan yurib o'ting. v = s/t ni hisoblang.</li><li><b>2-tajriba.</b> Tezroq yuring va natijani solishtiring: tezlik qanday o'zgardi?</li><li><b>3-tajriba.</b> Uy atrofida aylanma yo'l tanlang: yo'l va ko'chishni taqqoslang.</li><li><b>Hisobot:</b> jadval (s, t, v) va qisqa xulosa.</li></ul>`],
+["Asosiy formulalar jadvali",`<div class="f">v = s / t</div><div class="f">s = v·t</div><div class="f">x = x₀ + v·t</div><div class="f">v = (s₁ + s₂) / (t₁ + t₂)</div><div class="f">v = v₁ ± v₂</div><div class="f">1 m/s = 3,6 km/soat</div>`],
+["Xulosa va uy vazifasi",`<ul><li>Mexanik harakat — jism vaziyatining boshqa jismlarga nisbatan o'zgarishi; u nisbiy.</li><li>Moddiy nuqta va sanoq sistemasi harakatni tasvirlash uchun modellardir.</li><li>Yo'l — skalyar, ko'chish — vektor; tekis harakatda s = v·t.</li><li><b>Uy vazifasi:</b> mavzuni o'qish; 5 ta masala (yo'l, tezlik, birliklar); uyda 1-tajribani bajarib hisobot yozish.</li></ul>`],
+["O'qituvchi uchun metodik tavsiyalar",`<ul><li><b>Muammoli savol bilan boshlang:</b> «Poyezddagi yo'lovchi tinchmi?» — o'quvchilar taxmin qiladi, so'ng simulyatsiya bilan tekshiriladi.</li><li><b>Keng tarqalgan xatolar:</b> yo'l va ko'chishni aralashtirish; o'rtacha tezlikni tezliklarning o'rtacha arifmetigi deb hisoblash; km/soat ni m/s ga aylantirishni unutish.</li><li><b>Differensial yondashuv:</b> kuchsizlarga sifat savollari va o'yinlar, kuchlilarga uchrashish va o'rtacha tezlik masalalari.</li><li><b>Baholash:</b> test natijasi (foizda), o'yinlardagi yulduzchalar, uy tajribasi hisoboti.</li><li><b>Fanlararo bog'lanish:</b> matematika (grafiklar), geografiya (masofalar), sport.</li></ul>`]];
+let si=0;
+const plot=(fn,xm,ym,xl,yl,mk,cap)=>{let d='';for(let i=0;i<=40;i++){const x=xm*i/40;d+=(i?'L':'M')+(50+x/xm*340).toFixed(1)+' '+(240-fn(x)/ym*210).toFixed(1)}
+return `<svg viewBox="0 0 420 290"><path d="M50 240H405M50 240V15" stroke="currentColor" fill="none" stroke-width="2"/><path d="${d}" fill="none" stroke="var(--ac)" stroke-width="4"/>${mk.map(([x,y,l])=>{const X=50+x/xm*340,Y=240-y/ym*210;return `<circle cx="${X}" cy="${Y}" r="6" fill="#e0a030"/><text x="${X>300?X-9:X+9}" y="${Y-9}" text-anchor="${X>300?'end':'start'}">${l}</text>`}).join('')}<text x="225" y="275" text-anchor="middle">${xl}</text><text x="14" y="130" transform="rotate(-90 14 130)" text-anchor="middle">${yl}</text></svg><p class="cap">${cap}</p>`};
+const bars=(r,cap)=>`<svg viewBox="0 0 460 ${r.length*52+10}">${r.map(([n,w,l],i)=>`<text x="4" y="${i*52+30}">${n}</text><rect x="80" y="${i*52+10}" width="${w}" height="30" rx="8" fill="var(--ac)"/><text x="${86+w}" y="${i*52+30}">${l}</text>`).join('')}</svg><p class="cap">${cap}</p>`;
+const FIG={
+"Dars rejasi (45 daqiqa)":()=>`<svg viewBox="0 0 400 190"><text x="0" y="30">Qiziqtirish</text><rect x="110" y="12" width="80" height="28" rx="6" fill="#e0a030"/><text x="150" y="31" text-anchor="middle" style="fill:#fff" font-weight="bold">5'</text><text x="0" y="70">Yangi bilim</text><rect x="110" y="52" width="240" height="28" rx="6" fill="var(--ac)"/><text x="230" y="71" text-anchor="middle" style="fill:#fff" font-weight="bold">15'</text><text x="0" y="110">Tadqiqot</text><rect x="110" y="92" width="160" height="28" rx="6" fill="#1b9e55"/><text x="190" y="111" text-anchor="middle" style="fill:#fff" font-weight="bold">10'</text><text x="0" y="150">Mustahkamlash</text><rect x="110" y="132" width="240" height="28" rx="6" fill="#8e5bd6"/><text x="230" y="151" text-anchor="middle" style="fill:#fff" font-weight="bold">15'</text><text x="0" y="180">Jami: 45 daqiqa</text></svg>`,
+"Mexanika nimani o'rganadi":()=>`<svg viewBox="0 0 420 200"><rect x="130" y="10" width="160" height="40" rx="8" fill="var(--ac)"/><text x="210" y="36" text-anchor="middle" style="fill:#fff" font-weight="bold">MEXANIKA</text><path d="M210 50V80M210 80H70M210 80H350M210 80V100" stroke="currentColor" stroke-width="2" fill="none"/><rect x="10" y="100" width="120" height="50" rx="8" fill="#1b9e55"/><text x="70" y="130" text-anchor="middle" style="fill:#fff" font-weight="bold">Kinematika</text><rect x="150" y="100" width="120" height="50" rx="8" fill="#e0a030"/><text x="210" y="130" text-anchor="middle" style="fill:#fff" font-weight="bold">Dinamika</text><rect x="290" y="100" width="120" height="50" rx="8" fill="#8e5bd6"/><text x="350" y="130" text-anchor="middle" style="fill:#fff" font-weight="bold">Statika</text><text x="70" y="175" text-anchor="middle">qanday?</text><text x="210" y="175" text-anchor="middle">nega?</text><text x="350" y="175" text-anchor="middle">muvozanat</text></svg>`,
+"Mexanik harakat":()=>`<svg viewBox="0 0 420 180"><rect x="0" y="120" width="420" height="40" fill="#8b9aa8"/><path class="fl fs" d="M0 140H420" stroke="#fff" stroke-width="3" fill="none"/><text x="340" y="110" font-size="36">🏠</text><text x="150" y="135" font-size="44">🚗</text><text x="10" y="20">Uyga nisbatan avtomobil harakatda,</text><text x="10" y="40">avtomobildagi yo'lovchiga nisbatan esa tinch.</text></svg>`,
+"Moddiy nuqta":()=>`<svg viewBox="0 0 420 200"><text x="10" y="22">Uzoq yo'lda: avtobus — nuqta</text><path d="M10 60H410" stroke="currentColor" stroke-width="2"/><circle cx="260" cy="60" r="6" fill="var(--ac)"/><text x="10" y="90">200 km</text><text x="10" y="132">Garajga kirishda: o'lcham muhim</text><rect x="40" y="145" width="170" height="40" rx="8" fill="var(--ac)"/><rect x="230" y="140" width="170" height="50" fill="none" stroke="currentColor" stroke-width="3"/><text x="238" y="170">garaj</text></svg>`,
+"Sanoq sistemasi":()=>`<svg viewBox="0 0 420 240"><path d="M40 200H400M40 200V15" stroke="currentColor" stroke-width="2" fill="none"/><path d="M200 200V100M40 100H200" stroke="var(--ac)" stroke-width="2" stroke-dasharray="6 5" fill="none"/><circle cx="200" cy="100" r="8" fill="#e0a030"/><text x="212" y="94">A (x; y)</text><text x="196" y="222">x</text><text x="18" y="104">y</text><text x="20" y="218">O</text><text x="405" y="204">x</text><text x="46" y="22">y</text><text x="60" y="236">sanoq jismi + o'qlar + soat</text></svg>`,
+"Trayektoriya, yo'l va ko'chish":()=>`<svg viewBox="0 0 420 210"><path d="M60 150A150 150 0 0 1 360 150" stroke="var(--ac)" stroke-width="4" fill="none"/><path d="M60 150H360" stroke="#e0a030" stroke-width="4" stroke-dasharray="8 6" fill="none"/><circle cx="60" cy="150" r="6" fill="#d93c3c"/><circle cx="360" cy="150" r="6" fill="#d93c3c"/><text x="44" y="175">A</text><text x="356" y="175">B</text><text x="120" y="60">Trayektoriya: yo'l s = πR</text><text x="150" y="172">Ko'chish |Δr| = 2R</text></svg><p class="cap">Ko'k — yo'l (yoy uzunligi), sariq — ko'chish (A dan B ga kesma).</p>`,
+"Masala: yo'l va ko'chish":()=>plot(f=>3.14*10*f,1,62.8,'aylananing qismi','yo\'l s, m',[[.5,31.4,'yarim: 31,4 m'],[1,62.8,'to\'liq: 62,8 m']],"R = 10 m: yo'l s = 2πR·(qism). To'liq aylanada ko'chish nolga teng."),
+"Tezlik":()=>bars([["Piyoda",40,'1,4 m/s'],["Velosiped",77,'5,6 m/s'],["Avtomobil",118,'25 m/s'],["Samolyot",180,'250 m/s']],"Tezlik (logarifmik shkala): samolyot piyodadan ~180 marta tez."),
+"Tekis harakat":()=>plot(t=>5*t,10,50,'t, s','x, m',[[2,10,'2 s → 10 m'],[8,40,'8 s → 40 m']],"v = 5 m/s: x–t grafigi to'g'ri chiziq (x₀ = 0)."),
+"Tekis harakat: masala (uchrashish)":()=>`<svg viewBox="0 0 420 250"><path d="M40 210H400M40 210V15" stroke="currentColor" stroke-width="2" fill="none"/><path d="M40 210L360 40" stroke="var(--ac)" stroke-width="4"/><path d="M40 40L360 210" stroke="#d93c3c" stroke-width="4"/><circle cx="200" cy="125" r="8" fill="#e0a030"/><text x="215" y="120">uchrashish</text><text x="215" y="138">t = 20 s, x = 40 m</text><text x="60" y="60" style="fill:#d93c3c">x₂ = 100 − 3t</text><text x="260" y="85" style="fill:var(--ac)">x₁ = 2t</text><text x="396" y="232">t</text><text x="46" y="22">x</text></svg>`,
+"Harakatning nisbiyligi":()=>`<svg viewBox="0 0 420 200"><rect x="40" y="70" width="320" height="60" rx="12" fill="var(--ac)"/><text x="200" y="62" text-anchor="middle">Poyezd → 20 m/s</text><text x="120" y="112" font-size="34">🚶</text><path d="M170 100H230" stroke="#fff" stroke-width="3"/><text x="236" y="104" style="fill:#fff">1,5 m/s</text><text x="10" y="165">Poyezdga nisbatan: 1,5 m/s</text><text x="10" y="187">Yerga nisbatan: 20 + 1,5 = 21,5 m/s</text></svg>`,
+"Hayotdagi misollar":()=>bars([["Piyoda",40,'1,4 m/s'],["Gepard",122,'30 m/s'],["Tovush",188,'340 m/s'],["XKS",272,'7,7 km/s'],["Yer",308,'30 km/s']],"Tezlik (logarifmik shkala): Yer orbitada Quyosh atrofida ≈ 30 km/s tezlik bilan harakatlanadi."),
+"Tarixiy ma'lumot":()=>`<svg viewBox="0 0 420 200"><path d="M15 100H405" stroke="currentColor" stroke-width="3"/>${[["Aristotel","m.av. IV"],["Galiley","1638"],["Nyuton","1687"],["Eynshteyn","1905"],["Gagarin","1961"]].map((e,i)=>{const x=45+i*82,u=i%2;return `<circle cx="${x}" cy="100" r="8" fill="var(--ac)"/><text x="${x}" y="${u?135:75}" text-anchor="middle" font-weight="bold">${e[0]}</text><text x="${x}" y="${u?152:92-30}" text-anchor="middle">${e[1]}</text>`}).join('')}</svg>`,
+};
+
+function slide(){stopA();reading=false;$('#rd').textContent='🔊 Ovozli o\'qish';if(window._ns)scrollTo(0,0);window._ns=1;const t=S[si][0],f=FIG[S[si][2]];$('#slides').innerHTML=`<div id="sl"><div class="hd"><span class="nb">${si+1}</span><h2>${t}</h2></div><div class="${f?'sg':''}"><div class="tx">${S[si][1]}</div>${f?`<div class="fg sv">${f()}</div>`:''}</div></div><div class="dots">${S.map((_,i)=>`<i class="${i==si?'cur':''}" data-i="${i}" role="button" tabindex="0" aria-label="${i+1}-slayd"></i>`).join('')}</div><div class="row"><button id="pv">◀ Oldingi</button><button id="nx" class="p">Keyingi ▶</button><button id="fs">⛶ To'liq ekran</button><small>${si+1} / ${S.length} · ← → yoki suring</small></div>`;
+$('#pv').onclick=()=>{if(si>0){si--;slide()}};$('#nx').onclick=()=>{if(si<S.length-1){si++;slide()}};if(!$('#slides').requestFullscreen)$('#fs').remove();else $('#fs').onclick=()=>{const e=$('#slides');document.fullscreenElement?document.exitFullscreen():e.requestFullscreen&&e.requestFullscreen()};
+document.querySelectorAll('.dots i').forEach(d=>{d.onclick=()=>{si=+d.dataset.i;slide()};d.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();si=+d.dataset.i;slide()}}})}
+document.addEventListener('keydown',e=>{if(!$('#slides').classList.contains('on')||/INPUT|SELECT/.test(e.target.tagName)||e.target.isContentEditable)return;if(e.key=='ArrowRight'&&si<S.length-1){si++;slide()}if(e.key=='ArrowLeft'&&si>0){si--;slide()}});
+slide();$('#slides').classList.add('on');
+{let x0=0,y0=0;const E=$('#slides');E.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+E.addEventListener('touchend',e=>{if(e.target.closest('.f,[contenteditable=true],#eb'))return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5){if(dx<0&&si<S.length-1){si++;slide()}else if(dx>0&&si>0){si--;slide()}}},{passive:true})}$('#nv').children[0].classList.add('on');
+/* ---------- SIMULYATSIYA ---------- */
+[['s1','1. Tekis harakat'],['s2','2. Uchrashish'],['s3','3. Nisbiylik'],['s4','4. Yo\'l va ko\'chish']].forEach(([id,n])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{['s1','s2','s3','s4'].forEach(x=>$('#'+x).hidden=x!=id);[...$('#sn').children].forEach(z=>z.classList.toggle('on',z==b))};if(id=='s1')b.classList.add('on');$('#sn').append(b)});
+const c1=hd($('#c1'));let t1=0;
+function sim1(){if(!$('#c1').offsetParent||document.hidden){requestAnimationFrame(sim1);return}const v=+$('#k1').value,tx=getComputedStyle(document.body).color;t1+=.016;const tt=t1%(100/v+1),x=Math.min(v*tt,100);
+c1.clearRect(0,0,700,290);c1.strokeStyle=tx;c1.lineWidth=2;c1.beginPath();c1.moveTo(40,20);c1.lineTo(40,120);c1.lineTo(300,120);c1.stroke();
+c1.strokeStyle='#0b78d1';c1.lineWidth=4;c1.beginPath();c1.moveTo(40,120);c1.lineTo(300,20);c1.stroke();c1.fillStyle='#e0a030';c1.beginPath();c1.arc(40+x*2.6,120-x,6,0,7);c1.fill();
+c1.fillStyle=tx;c1.font='15px sans-serif';c1.fillText('x, m',8,16);c1.fillText('t',305,124);c1.fillText("x–t grafigi: to'g'ri chiziq",60,142);
+c1.fillStyle='#8b9aa8';c1.fillRect(0,190,700,50);c1.fillStyle='#fff';for(let i=0;i<14;i++)c1.fillRect(i*52+8,212,30,4);
+c1.fillStyle=tx;for(let m=0;m<=100;m+=20){c1.fillRect(20+m*6.4,240,2,10);c1.fillText(m+' m',m*6.4+6,268)}
+c1.font='44px sans-serif';c1.fillText('🚗',20+x*6.4-22,222);
+$('#o1').textContent=' t = '+tt.toFixed(1)+' s, x = '+x.toFixed(1)+' m';requestAnimationFrame(sim1)}sim1();
+const c2=hd($('#c2'));let t2=0;
+function sim2(){if(!$('#c2').offsetParent||document.hidden){requestAnimationFrame(sim2);return}const a=+$('#h2').value,b=+$('#y2').value,tm=100/(a+b),tx=getComputedStyle(document.body).color;t2=(t2+.016)%7;const ts=t2/7*tm*1.6,xa=a*ts,xb=100-b*ts,k=6.2;
+c2.clearRect(0,0,700,300);c2.fillStyle='#8b9aa8';c2.fillRect(0,130,700,60);c2.fillStyle='#fff';for(let i=0;i<14;i++)c2.fillRect(i*52+8,158,30,4);
+c2.fillStyle='#e0a030';c2.fillRect(40+a*tm*k-3,125,6,70);c2.font='40px sans-serif';c2.fillText('🚗',40+xa*k-20,182);c2.fillText('🚙',40+xb*k-20,156);
+c2.fillStyle=tx;c2.font='16px sans-serif';c2.fillText('A: x₁ = '+a+'·t',40,40);c2.fillText('B: x₂ = 100 − '+b+'·t',40,64);c2.fillText('t = '+ts.toFixed(1)+' s',420,40);c2.fillText('0 m',30,215);c2.fillText('100 m',640,215);c2.fillText('sariq chiziq — uchrashish joyi',40,260);
+$('#o2').textContent=' uchrashish: t = '+tm.toFixed(1)+' s, x = '+(a*tm).toFixed(1)+' m';requestAnimationFrame(sim2)}sim2();
+const c3=hd($('#c3'));let px=0,dr3=1,gx=0,sw3=0;
+function sim3(){if(!$('#c3').offsetParent||document.hidden){requestAnimationFrame(sim3);return}const V=+$('#r3').value,u=2*dr3,tx=getComputedStyle(document.body).color;gx=(gx+V*.016*4)%90;if(sw3){px+=u*.016*20;if(px>340)px=0;if(px<0)px=340}
+c3.clearRect(0,0,700,300);c3.fillStyle='#8b9aa8';c3.fillRect(0,230,700,18);c3.fillStyle=tx;for(let i=-1;i<9;i++)c3.fillRect(i*90-gx+40,215,4,15);
+c3.fillStyle='#e0a030';c3.fillRect(130,110,440,110);c3.fillStyle='#cfe9ff';for(let i=0;i<5;i++)c3.fillRect(150+i*82,125,60,40);c3.fillStyle='#555';c3.beginPath();c3.arc(190,225,12,0,7);c3.arc(510,225,12,0,7);c3.fill();
+c3.font='34px sans-serif';c3.fillText('🚶',150+px,205);c3.fillText('🧍',620,225);c3.fillStyle=tx;c3.font='16px sans-serif';c3.fillText('Poyezd →  v = '+V+' m/s',140,95);c3.fillText('Yerdagi kuzatuvchi',540,262);
+$('#o3').textContent='Poyezdga nisbatan: '+(sw3?u:0)+' m/s | Yerga nisbatan: '+(V+(sw3?u:0))+' m/s';requestAnimationFrame(sim3)}sim3();
+$('#g3').onclick=()=>{if(sw3)dr3=-dr3;sw3=1;px=dr3>0?0:340};
+const c4=hd($('#c4'));
+function sim4(){if(!$('#c4').offsetParent||document.hidden){requestAnimationFrame(sim4);return}const R=+$('#d4').value,fr=+$('#l4').value,p=+$('#v4').value/100,th=2*Math.PI*fr*p,r=R*6,cx=350,cy=140,tx=getComputedStyle(document.body).color,X=a=>cx-r*Math.cos(a),Y=a=>cy-r*Math.sin(a);
+c4.clearRect(0,0,700,260);c4.strokeStyle=tx;c4.lineWidth=1;c4.setLineDash([5,5]);c4.beginPath();c4.arc(cx,cy,r,0,7);c4.stroke();c4.setLineDash([]);
+c4.strokeStyle='#0b78d1';c4.lineWidth=5;c4.beginPath();for(let a=0;a<=th;a+=.03){a?c4.lineTo(X(a),Y(a)):c4.moveTo(X(a),Y(a))}c4.lineTo(X(th),Y(th));c4.stroke();
+c4.strokeStyle='#e0a030';c4.lineWidth=3;c4.setLineDash([8,6]);c4.beginPath();c4.moveTo(X(0),Y(0));c4.lineTo(X(th),Y(th));c4.stroke();c4.setLineDash([]);
+c4.fillStyle='#d93c3c';c4.beginPath();c4.arc(X(th),Y(th),8,0,7);c4.fill();c4.fillStyle=tx;c4.font='bold 18px sans-serif';c4.fillText('A',X(0)-22,Y(0)+6);c4.fillText('B',X(th)+12,Y(th)-8);c4.font='15px sans-serif';c4.fillText('ko\u2018k — yo\u2018l, sariq — ko\u2018chish',12,250);
+const sL=R*th,d=2*R*Math.sin(th/2);$('#ov4').textContent=' '+Math.round(p*100)+'%';$('#od4').textContent=' '+R+' m';
+$('#o4').textContent="Yo'l s = R·φ = "+sL.toFixed(1)+" m; ko'chish |Δr| = "+d.toFixed(1)+" m";requestAnimationFrame(sim4)}sim4();
+/* ---------- VIDEO ---------- */
+const V=[["Harakat hamma joyda","Yer Quyosh atrofida aylanadi, mashinalar yo'lda yuradi, qon tomirlarimizda oqadi. Jismlarning harakatini mexanika o'rganadi, uning eng sodda qismi kinematikadir."],
+["Qaysi jismga nisbatan?","Poyezddagi yo'lovchi o'rindiqqa nisbatan tinch, perronga nisbatan esa harakatda. Harakat haqida gapirish uchun avval sanoq jismini tanlash kerak."],
+["Yo'l va ko'chish","Yo'l trayektoriya uzunligidir, ko'chish esa boshlang'ich nuqtadan oxirgi nuqtaga yo'nalgan kesma. Aylana bo'ylab bir marta yursak, yo'l katta, ko'chish esa nolga teng."],
+["Tezlik nima?","Tezlik harakat qanchalik tez ekanini ko'rsatadi: tekis harakatda tezlik yo'lni vaqtga bo'lganga teng. Birligi metr bo'lingan sekund."],
+["Harakat nisbiy","Poyezd yigirma metr bo'lingan sekund tezlik bilan ketmoqda, yo'lovchi esa oldinga bir yarim metr bo'lingan sekund bilan yuryapti. Yerga nisbatan uning tezligi yigirma bir yarim metr bo'lingan sekund. Fizika hayotimizda!"]];
+const cv=hd($('#cv'));let vid=0,vs=0,vt0=0;const VD=9;
+function wrapT(t,x,y,mw,lh){let l='';t.split(' ').forEach(w=>{const n=l?l+' '+w:w;if(cv.measureText(n).width>mw&&l){cv.fillText(l,x,y);y+=lh;l=w}else l=n});cv.fillText(l,x,y)}
+function vdraw(now){if(!vid)return;if(vs<0||(vdn&&now-vt0>6000)){vs++;if(vs>=V.length){vid=0;stopA();$('#vb').textContent="▶ Qayta ko'rish";$('#vp').style.width='100%';return}vdn=false;vt0=now;const k=vs;sayA('v'+k,V[k][1],()=>{if(vs==k)vdn=true});setTimeout(()=>{if(vs==k)vdn=true},25000)}
+const i=vs,el=(vs+Math.min(1,(now-vt0)/9000))*VD,t=(now-vt0)/1000;cv.fillStyle='#0f3b63';cv.fillRect(0,0,700,380);cv.fillStyle='#143f69';cv.fillRect(0,0,700,212);cv.fillStyle='#2d5a3d';cv.fillRect(0,140,700,72);cv.fillStyle='#555';cv.fillRect(0,160,700,36);
+cv.strokeStyle='#fff';cv.lineWidth=3;cv.setLineDash([20,16]);cv.beginPath();cv.moveTo(-((t*[0,50,70,90,60][i])%36),178);cv.lineTo(700,178);cv.stroke();cv.setLineDash([]);
+cv.font='44px sans-serif';cv.fillText('🏠',560,150);cv.fillText('🚗',((t*[50,30,80,120,55][i])%820)-60,184);
+if(i==4){cv.fillText('🚙',((t*95)%820)-60,150)}if(i==2){cv.strokeStyle='#e0a030';cv.lineWidth=4;cv.beginPath();cv.moveTo(60,120);cv.lineTo(640,120);cv.stroke();cv.fillStyle='#e0a030';cv.font='bold 20px sans-serif';cv.fillText('ko\u2018chish Δr',280,112)}
+cv.fillStyle='#fff';cv.font='bold 34px sans-serif';cv.fillText((i+1)+'. '+V[i][0],30,50);
+cv.fillStyle='rgba(8,25,45,.62)';cv.fillRect(0,212,700,168);cv.fillStyle='#fff';cv.font='24px sans-serif';wrapT(V[i][1],26,247,648,32);
+$('#vp').style.width=(el/(VD*V.length)*100)+'%';requestAnimationFrame(vdraw)}
+function vposter(){cv.fillStyle='#143f69';cv.fillRect(0,0,700,380);cv.font='44px sans-serif';cv.fillText('🚗',80,184);cv.fillText('🚉',520,150);cv.fillStyle='#fff';cv.font='bold 34px sans-serif';cv.fillText('Harakat nima?',30,50);cv.fillStyle='rgba(8,25,45,.62)';cv.fillRect(0,212,700,168);cv.fillStyle='#fff';cv.font='24px sans-serif';cv.fillText('Boshlash tugmasini bosing: 5 ta ovozli sahna',26,247)}vposter();
+$('#vb').onclick=()=>{vid=1;vs=-1;vdn=true;vt0=performance.now();$('#vb').textContent='⏳ Ijro etilmoqda';requestAnimationFrame(vdraw)};
+/* ---------- TOPSHIRIQ MOTORI ---------- */
+function beep(f,d){return;try{const a=new(window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.frequency.value=f;g.gain.value=.08;o.connect(g);g.connect(a.destination);o.start();o.stop(a.currentTime+d)}catch(e){}}
+function runner(el,T0,done,gm,shq){let T=shq?shf(T0):T0,i=0,sc=0,st=0,pt=0,tm,left=20,wr=[];const q=s=>el.querySelector(s);
+function show(){clearInterval(tm);if(i>=T.length){const pr=sc/T.length,m=pr==1?'🥇 Zo\'r!':pr>=.8?'🥈 Juda yaxshi':pr>=.6?'🥉 Yaxshi':'Yana urinib ko\'ring';el.innerHTML=`<h3>Natija: ${sc} / ${T.length} · ${m}</h3>${gm?`<p>Ball: <b>${pt}</b></p>`:''}<div style="font-size:34px">${'⭐'.repeat(sc)||'—'}</div>${wr.length?'<h4>Xatolar ustida ishlash ('+wr.length+')</h4>'+wr.map(w=>'<div class="rr" style="display:block"><b style="white-space:normal">'+esc(w[0])+'</b><br><small>✔ '+esc(w[1])+(w[2]?' — '+esc(w[2]):'')+'</small></div>').join(''):''}<button class="p" id="rr" style="margin-top:10px">Qayta urinish</button>`;q('#rr').onclick=()=>{T=shq?shf(T0):T0;i=0;sc=0;st=0;pt=0;wr=[];show()};done&&done(sc,pt);return}
+const t=T[i],tf=t[1]&&t[1][0]==TF[0];left=20;
+el.innerHTML=`<div class="pr"><i style="width:${i/T.length*100}%"></i></div>${gm?`<div class="pr"><i id="tb" style="width:100%;background:#e0a030"></i></div><small>⏱ <span id="ts">20</span> s · 🔥 seriya: ${st} · ball: ${pt}</small>`:''}<h3 style="font-size:22px">${i+1}/${T.length}. ${t[0]}</h3><div id="ops"></div><div class="fb" id="fb" aria-live="polite"></div>`;
+let ix=[];const lock=()=>{clearInterval(tm);if(t[1])[...q('#ops').children].forEach((x,j)=>{x.disabled=true;if(ix[j]==t[2])x.classList.add('ok')});else{q('#ans').disabled=true;q('#ck').disabled=true}};
+const fin=(ok,late)=>{trk(t[0],ok);if(!ok)wr.push([t[0],t[1]?t[1][t[2]]:String(t[2]),t[3]||'']);let ex='';if(ok){sc++;st++;addStar();pt+=10+(gm?left:0);beep(660,.15);if(gm&&st%3==0){addStar();ex=' 🔥 Seriya! +1 ⭐ bonus. '}}else{st=0;beep(200,.3)}
+q('#fb').innerHTML=(ok?'✅ To\'g\'ri! ⭐':(late?'⌛ Vaqt tugadi. ':'❌ Noto\'g\'ri. ')+(ok?'':'To\'g\'ri javob: <u>'+(t[1]?t[1][t[2]]:t[2])+'</u>. '))+ex+(t[3]||'')+'<br><button class="p" id="nn">'+(i<T.length-1?'Keyingisi ▶':'Natija')+'</button>';q('#fb').style.animation='pop .4s';q('#nn').onclick=()=>{i++;show()}};
+if(gm)tm=setInterval(()=>{if(!q('#ts')){clearInterval(tm);return}if(!el.offsetParent)return;left--;q('#ts').textContent=left;q('#tb').style.width=left/20*100+'%';if(left<=0){lock();fin(false,1)}},1000);
+if(t[1]){ix=t[1].map((_,k)=>k);if(!tf)ix=ix.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]);ix.forEach(k=>{const b=document.createElement('button');b.className='opt';b.style.fontSize='18px';b.textContent=t[1][k];b.onclick=()=>{lock();if(k!=t[2])b.classList.add('no');fin(k==t[2])};q('#ops').append(b)})}
+else{q('#ops').innerHTML='<input type="text" inputmode="decimal" autocomplete="off" id="ans" placeholder="Javob"> <button class="p" id="ck">Tekshirish</button>';q('#ans').onkeydown=e=>{if(e.key=='Enter'&&!q('#ck').disabled)q('#ck').click()};q('#ck').onclick=()=>{const v=parseFloat(q('#ans').value.replace(',','.')),ok=Math.abs(v-t[2])<1e-6;lock();q('#ans').style.background=ok?'var(--ok)':'var(--no)';fin(ok)}}}
+show()}
+/* ---------- TEST ---------- */
+const Q=[
+["Mexanik harakat deb nimaga aytiladi?",["Jism vaziyatining boshqa jismlarga nisbatan vaqt o'tishi bilan o'zgarishi","Jism massasining o'zgarishi","Jism haroratining o'zgarishi"],0,"Harakat doim biror jismga nisbatan aniqlanadi."],
+["Jismni qachon moddiy nuqta deb olish mumkin?",["O'lchamlari bosib o'tilgan masofaga nisbatan e'tiborsiz kichik bo'lganda","Jism juda og'ir bo'lganda","Jism tinch turganda"],0,"Model: jism o'lchamsiz nuqta deb olinadi."],
+["Sanoq sistemasi nimalardan iborat?",["Sanoq jismi, koordinatalar sistemasi va soat","Faqat chizg'ich","Faqat sekundomer"],0,"Joyni koordinata, vaqtni soat aniqlaydi."],
+["Trayektoriya — bu...",["harakat davomida jism chizgan chiziq","boshlang'ich va oxirgi nuqtani tutashtiruvchi kesma","harakat vaqti"],0,"Trayektoriya — jism izi."],
+["Yo'l qanday kattalik?",["Skalyar (yo'nalishsiz)","Vektor","Faqat manfiy bo'lishi mumkin"],0,"Yo'l — trayektoriya uzunligi, u kamaymaydi."],
+["Ko'chish qanday kattalik?",["Vektor: boshlang'ich nuqtadan oxirgisiga yo'nalgan kesma","Skalyar kattalik","Trayektoriya uzunligi"],0,"Ko'chish yo'nalishga ega."],
+["R = 10 m radiusli aylana yarmini o'tganda yo'l s ≈ ? (π ≈ 3,14)",["31,4 m","20 m","62,8 m"],0,"s = πR = 3,14·10 = 31,4 m."],
+["Shu holda ko'chish moduli nimaga teng?",["20 m","31,4 m","10 m"],0,"Ko'chish diametrga teng: 2R = 20 m."],
+["To'liq aylana bo'ylab yurib, boshlang'ich nuqtaga qaytilsa, ko'chish?",["0","2πR","R"],0,"Boshlang'ich va oxirgi nuqta bir xil."],
+["72 km/soat necha m/s?",["20 m/s","7,2 m/s","72 m/s"],0,"72 : 3,6 = 20 m/s."],
+["Tekis harakatda yo'l formulasi qaysi?",["s = v·t","s = v/t","s = t/v"],0,"v = s/t dan s = v·t."],
+["v = 5 m/s, t = 12 s. Yo'l s = ?",["60 m","2,4 m","17 m"],0,"s = 5·12 = 60 m."],
+["s = 150 m, t = 30 s. Tezlik v = ?",["5 m/s","4500 m/s","0,2 m/s"],0,"v = s/t = 150/30 = 5 m/s."],
+["Tezlikning SI birligi?",["m/s","m/s²","kg·m"],0,"Metr bo'lingan sekund."],
+["Yo'lning yarmini 30 km/soat, qolgan yarmini 60 km/soat bilan o'tgan jismning o'rtacha tezligi?",["40 km/soat","45 km/soat","50 km/soat"],0,"v = butun yo'l / butun vaqt = 2·30·60/(30+60) = 40."],
+["x = 4 + 3t (m, s). Boshlang'ich koordinata va tezlik?",["x₀ = 4 m, v = 3 m/s","x₀ = 3 m, v = 4 m/s","x₀ = 0, v = 7 m/s"],0,"x = x₀ + v·t bilan solishtiring."],
+["Poyezd 20 m/s, yo'lovchi uning yo'nalishida 1,5 m/s yursa, Yerga nisbatan tezligi?",["21,5 m/s","18,5 m/s","30 m/s"],0,"Bir yo'nalishda tezliklar qo'shiladi."],
+["Harakatning nisbiyligi nimani bildiradi?",["Tezlik va trayektoriya sanoq sistemasiga bog'liq","Harakat mavjud emas","Jism massasi o'zgaradi"],0,"Boshqa sanoq jismida harakat boshqacha ko'rinadi."],
+["Mexanikaning harakatni sabablarsiz tasvirlovchi bo'limi?",["Kinematika","Dinamika","Statika"],0,"Kinematika «qanday», dinamika «nega» degan savolga javob beradi."],
+["x₁ = 2t va x₂ = 100 − 3t. Uchrashish vaqti?",["20 s","50 s","33 s"],0,"2t = 100 − 3t, 5t = 100, t = 20 s."]];
+/* ---------- O'YINLAR ---------- */
+const N=(q,a,e)=>[q,null,a,e],M=(q,o,e)=>[q,o,0,e],T=(q,a,e)=>[q,TF,a?0:1,e];
+const OG=[
+["🔍 Rost yoki yolg'on",[T("Mexanik harakat — jismning boshqa jismlarga nisbatan vaziyati o'zgarishi.",1),T("Yo'l — vektor kattalik.",0),T("Trayektoriya — harakat davomida jism chizgan chiziq.",1),T("Tekis harakatda tezlik vaqt o'tishi bilan o'zgaradi.",0),T("Harakat sanoq sistemasiga bog'liq (nisbiy).",1)]],
+["🧩 Formulani top",[M("Tekis harakatda yo'l?",["s = v·t","s = v/t","s = t/v"]),M("O'rtacha tezlik?",["v = s/t","v = s·t","v = t/s"]),M("Tekis harakatda koordinata?",["x = x₀ + v·t","x = v/t","x = x₀ − t"]),M("Aylana yarmida ko'chish moduli?",["2R","πR","R"]),M("Tezliklarni qo'shish (bir yo'nalishda)?",["v = v₁ + v₂","v = v₁·v₂","v = v₁/v₂"])]],
+["🧮 Yo'l va tezlik",[N("v = 5 m/s, t = 20 s. s (m) = ?",100),N("v = 12 m/s, t = 30 s. s = ?",360),N("s = 200 m, t = 40 s. v (m/s) = ?",5),N("s = 180 m, v = 6 m/s. t (s) = ?",30),N("72 km/soat = ? m/s",20)]],
+["🔄 Birliklarni aylantir",[N("36 km/soat = ? m/s",10),N("54 km/soat = ? m/s",15),N("5 m/s = ? km/soat",18),N("20 m/s = ? km/soat",72),N("108 km/soat = ? m/s",30)]],
+["🛤 Yo'l va ko'chish",[N("R = 10 m, yarim aylana. Ko'chish (m) = ?",20),N("R = 5 m, yarim aylana. Ko'chish = ?",10),N("To'g'ri chiziqda 30 m oldinga, 10 m orqaga. Ko'chish = ?",20),N("Shu holda yo'l (m) = ?",40),N("To'liq aylana. Ko'chish = ?",0)]],
+["🌍 Hayotiy misollar",[M("Poyezddagi yo'lovchi perronga nisbatan...",["harakatda","tinch","aylanmoqda"]),M("Spidometr nimani ko'rsatadi?",["Tezlikni","Yo'lni","Vaqtni"]),M("Taksimetr nimani hisoblaydi?",["Bosib o'tilgan yo'lni","Ko'chishni","Tezlanishni"]),M("Yer Quyosh atrofida harakatlanganda uni...",["moddiy nuqta deb olish mumkin","moddiy nuqta deb bo'lmaydi","tinch deb hisoblash kerak"]),M("Aylana bo'ylab bir marta yurgan mashinaning ko'chishi?",["nolga teng","2πR","R"])]],
+["📏 Birliklar",[M("Yo'lning SI birligi?",["m","m/s","s"]),M("Tezlikning SI birligi?",["m/s","m/s²","N"]),M("Vaqtning SI birligi?",["s","min","soat"]),M("1 m/s necha km/soat?",["3,6","36","0,36"]),M("Ko'chishning SI birligi?",["m","kg","Pa"])]],
+["⚡ Tekis harakat",[M("Tekis harakatda tezlik...",["o'zgarmaydi","ortib boradi","kamayadi"]),M("x–t grafigi qanday bo'ladi?",["To'g'ri chiziq","Parabola","Aylana"]),M("Tezlik 2 marta ortsa, o'sha vaqtda yo'l?",["2 marta ortadi","2 marta kamayadi","o'zgarmaydi"]),M("Teng vaqtlarda teng yo'llar bosib o'tilsa, harakat...",["tekis","notekis","aylanma"]),M("Tezlik vektori qayoqqa yo'nalgan?",["Harakat yo'nalishida","Yo'nalishga qarama-qarshi","Yerga"])]],
+["🧭 Sanoq sistemasi",[T("Sanoq sistemasi uchun soat kerak emas.",0),T("Joyni aniqlash uchun koordinatalar sistemasi kerak.",1),T("Bir jism turli sanoq sistemalarida turlicha harakatlanishi mumkin.",1),T("Tekislikdagi harakatda ikkita koordinata yetarli.",1),T("Sanoq jismini tanlash harakatga ta'sir qilmaydi, shuning uchun uning ahamiyati yo'q.",0)]],
+["📖 Atamalar",[M("Jism chizgan chiziq?",["Trayektoriya","Meridian","Izobara"]),M("Boshlang'ich nuqtadan oxirgisiga yo'nalgan kesma?",["Ko'chish","Yo'l","Tezlik"]),M("Harakatni sabablarsiz tasvirlovchi bo'lim?",["Kinematika","Dinamika","Optika"]),M("O'lchamlari e'tiborsiz jism modeli?",["Moddiy nuqta","Ideal gaz","Absolut qattiq jism"]),M("Harakat tezligi qaysi olim nomi bilan bog'liq ko'p tajribalar?",["Galiley","Pifagor","Evklid"])]]];
+const sh=a=>[...a].map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]),ce=(t,c,x)=>{const b=document.createElement(t);b.className=c;b.textContent=x;return b};
+const best=OG.map(()=>0),Qs=s=>s.querySelector.bind(s);
+const Gm=[
+["⚡ Tez fikr (vaqtga qarshi)",(el,end)=>runner(el,OG[0][1],s=>end(s,1),1)],
+["🧩 Juftlashtir",(el,end)=>{const P=[["s = v·t","Tekis harakatda yo'l"],["v = s/t","O'rtacha tezlik"],["x = x₀ + v·t","Tekis harakat koordinatasi"],["s = πR","Yarim aylanada yo'l"],["v = v₁ + v₂","Tezliklarni qo'shish"]];let sel=null,m=0,x=0;
+el.innerHTML='<h3>Chapdagi formulani o\'ngdagi nomi bilan juftlang</h3><div class="row" style="align-items:flex-start"><div class="L" style="flex:1;min-width:220px"></div><div class="R" style="flex:1;min-width:220px"></div></div>';const L=el.querySelector('.L'),R=el.querySelector('.R');
+P.forEach((p,i)=>{const b=ce('button','opt',p[0]);b.onclick=()=>{if(b.disabled)return;[...L.children].forEach(c=>c.style.outline='');sel=i;b.style.outline='3px solid var(--ac)'};L.append(b)});
+sh(P.map((_,i)=>i)).forEach(i=>{const b=ce('button','opt',P[i][1]);b.onclick=()=>{if(sel==null||b.disabled)return;if(sel==i){const l=L.children[i];[b,l].forEach(z=>{z.disabled=true;z.classList.add('ok')});l.style.outline='';sel=null;beep(660,.15);if(++m==5)end(Math.max(1,5-Math.floor(x/2)))}else{x++;beep(200,.25);b.classList.add('no');setTimeout(()=>b.classList.remove('no'),400)}};R.append(b)})}],
+["🧮 Hisobchi (vaqtga qarshi)",(el,end)=>runner(el,OG[2][1].concat([]),s=>end(s,1),1)],
+["🃏 Xotira kartalari",(el,end)=>{const P=[["s","m"],["v","m/s"],["t","s"],["x","m"],["Δr","m"]],C=sh(P.flatMap((p,i)=>[[p[0],i],[p[1],i]]));let o=null,f=0,x=0,lk=0;
+el.innerHTML='<h3>Kattalik va uning birligini toping: kartalarni oching</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(110px,1fr))"></div>';const g=el.querySelector('.grid');
+C.forEach(([t,i])=>{const b=ce('button','gc','❓');b.style.cssText='font-size:28px;text-align:center';b.onclick=()=>{if(lk||b.dataset.d||b===o)return;b.textContent=t;if(!o){o=b;b.dataset.i=i;return}if(o.dataset.i==i){[o,b].forEach(z=>{z.dataset.d=1;z.classList.add('ok')});o=null;beep(660,.15);if(++f==5)end(Math.max(1,5-Math.floor(x/3)))}else{x++;lk=1;beep(200,.2);setTimeout(()=>{b.textContent=o.textContent='❓';o=null;lk=0},800)}};b.dataset.i2=i;g.append(b)})}],
+["📜 Xronologiya",(el,end)=>{const E=["Aristotel (m.av. IV asr)","Galiley (1638)","Nyuton (1687)","Eynshteyn (1905)","Gagarin (1961)"];let n=0,x=0;
+el.innerHTML='<h3>Olimlarni kashfiyot davri bo\'yicha, eng avvalgisidan boshlab bosing</h3><div class="W"></div>';
+sh(E.map((_,i)=>i)).forEach(i=>{const b=ce('button','opt',E[i]);b.onclick=()=>{if(i==n){b.disabled=true;b.classList.add('ok');b.textContent=(n+1)+'. '+E[i];n++;beep(660,.12);if(n==5)end(Math.max(1,5-Math.min(4,x)))}else{x++;beep(200,.2);b.classList.add('no');setTimeout(()=>b.classList.remove('no'),400)}};el.querySelector('.W').append(b)})}],
+["🎚 Tezlikni sozla",(el,end)=>{const T=[[120,2,60],[90,3,30],[200,4,50],[150,3,50],[72,2,36]];let i=0,sc=0;
+function show(){if(i>=5)return end(sc);const[S,t,a]=T[i];let tr=0;
+el.innerHTML=`<h3>${i+1}/5. Avtomobil ${S} km yo'lni ${t} soatda bosib o'tdi. Tekis harakat tezligini sozlang (km/soat).</h3><div class="row" style="align-items:flex-end"><div style="width:70px;height:${S*1.2}px;background:var(--ac)"></div><div class="bv" style="width:70px;background:#e0a030"></div></div><div class="row"><input type="range" class="sl" min="5" max="120" value="60"><b class="vl"></b><button class="p ck">Tekshirish</button></div><p class="fb"></p>`;
+const sl=el.querySelector('.sl'),up=()=>{el.querySelector('.bv').style.height=Math.min(300,sl.value*t*1.2)+'px';el.querySelector('.vl').textContent=` v=${sl.value} km/soat → yo'l ${sl.value*t} km`};up();sl.oninput=up;
+el.querySelector('.ck').onclick=()=>{const ok=+sl.value==a,fb=el.querySelector('.fb');if(ok){sc++;beep(660,.15);fb.textContent="✅ To'g'ri!"}else if(++tr>=2){beep(200,.3);fb.textContent="❌ To'g'ri javob: v="+a+" km/soat (v=s/t)"}else{beep(200,.2);fb.textContent=sl.value*t<S?"Yo'l kam chiqdi — tezlikni oshiring":"Yo'l ko'p chiqdi — tezlikni kamaytiring";return}el.querySelector('.ck').disabled=true;setTimeout(()=>{i++;show()},1300)}}show()}],
+["🔤 So'z topish",(el,end)=>{const W=[["TRAEKTORIYA","Jism harakati davomida chizgan chiziq"],["KOORDINATA","Jismning joyini aniqlovchi son"],["KINEMATIKA","Harakatni sabablarsiz o'rganuvchi bo'lim"],["GALILEY","Harakat nisbiyligi tamoyilini ilgari surgan italyan olimi"],["TEZLIK","Yo'lning vaqtga nisbati"]];let i=0,sc=0;
+function show(){if(i>=5)return end(sc);const[w,h]=W[i],g=new Set;let l=6;
+el.innerHTML=`<h3>${i+1}/5. So'zni toping: ${h}</h3><h2 class="wd" style="letter-spacing:6px"></h2><p class="lv"></p><div class="kb"></div>`;const kb=el.querySelector('.kb');
+const dr=()=>{const ok=[...w].every(c=>g.has(c));el.querySelector('.wd').textContent=[...w].map(c=>g.has(c)?c:'_').join(' ');el.querySelector('.lv').textContent=l>0?'❤️'.repeat(l):'💔';if(ok||l<=0){if(ok){sc++;beep(660,.2)}else beep(200,.3);kb.innerHTML=(ok?'✅ ':'❌ So\'z: '+w+' ')+'<button class="p nx">'+(i<4?'Keyingisi ▶':'Natija')+'</button>';kb.querySelector('.nx').onclick=()=>{i++;show()}}};
+[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].forEach(c=>{const b=ce('button','',c);b.style.cssText='margin:3px;width:42px;font-size:18px';b.onclick=()=>{b.disabled=true;g.add(c);if(!w.includes(c))l--;dr()};kb.append(b)});dr()}show()}],
+["🎯 Nishonga ur",(el,end)=>{const Tg=[2,4,5,6,3];let i=0,sc=0;
+function show(){if(i>=5)return end(sc);const L=Tg[i];let tr=0;
+el.innerHTML=`<h3>${i+1}/5. To'p 5 m balandlikdan gorizontal otiladi (tushish vaqti 1 s). ${L} m masofaga tushishi uchun tezlik v ni sozlang.</h3><canvas class="cc" width="420" height="270" style="max-width:420px"></canvas><div class="row"><input type="range" class="sl" min="0.5" max="10" step="0.25" value="3"><b class="vl"></b><button class="p ck">⚽ Otish</button></div><p class="fb"></p>`;
+const x=el.querySelector('.cc').getContext('2d'),sl=el.querySelector('.sl'),tx=getComputedStyle(document.body).color;
+const dr=sh=>{const v=+sl.value,G=255,k=22;x.clearRect(0,0,420,270);x.fillStyle='#8b9aa8';x.fillRect(0,G,420,15);x.fillStyle='#b9a27a';x.fillRect(20,G-5*k,50,5*k);x.fillStyle='#e0a030';x.fillRect(70+L*k-14,G-6,28,6);x.font='17px sans-serif';x.fillStyle=tx;x.fillText('🎯 '+L+' m',70+L*k-18,G-12);
+if(sh){x.strokeStyle='#0b78d1';x.lineWidth=3;x.beginPath();for(let t=0;t<=1;t+=.03){const X=70+v*t*k,Y=G-(5-5*t*t)*k;t?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke();x.lineWidth=1}el.querySelector('.vl').textContent=` v=${v} m/s`};dr();sl.oninput=()=>dr();
+el.querySelector('.ck').onclick=()=>{dr(1);const R=+sl.value,ok=Math.abs(R-L)<.15,fb=el.querySelector('.fb');if(ok){sc++;beep(660,.15);fb.textContent='🎯 Nishonga tegdi!'}else if(++tr>=2){beep(200,.3);fb.textContent='❌ Kerakli v = '+L+' m/s (L = v·t, t = 1 s)'}else{beep(200,.2);fb.textContent=R<L?'Juda yaqin tushdi — tezlikni oshiring':"Nishondan o'tib ketdi — tezlikni kamaytiring";return}el.querySelector('.ck').disabled=true;setTimeout(()=>{i++;show()},1600)}}show()}],
+["🏁 Tezlik poygasi",(el,end)=>{const C=[["Piyoda",5],["Velosiped",20],["Avtomobil",90],["Samolyot",900]],Q=[["Qaysi vosita eng tez harakatlanadi?",3],["Qaysi vosita eng sekin harakatlanadi?",0],["Soatiga taxminan 20 km yuradigan vosita?",1],["Tezligi avtomobilnikidan katta, lekin eng katta emas?",2],["Qaysi vosita velosipeddan tez?",2]];let i=0,sc=0;
+function show(){if(i>=5)return end(sc);el.innerHTML=`<h3>${i+1}/5. ${Q[i][0]}</h3><div class="row cd"></div><div class="rc"></div><p class="fb"></p>`;
+C.forEach(([n,e],k)=>{const b=ce('button','',n+' (≈'+e+' km/soat)');b.onclick=()=>{[...el.querySelector('.cd').children].forEach(z=>z.disabled=true);const ok=k==Q[i][1];
+el.querySelector('.rc').innerHTML=C.map(([n,e])=>`<div style="margin:6px 0">${n}<div style="background:var(--ac2);border-radius:8px"><div class="rb" style="width:0;height:20px;border-radius:8px;background:#555;transition:width ${(7/Math.log10(e+9)).toFixed(1)}s linear"></div></div></div>`).join('');
+setTimeout(()=>el.querySelectorAll('.rb').forEach(r=>r.style.width='100%'),60);if(ok){sc++;beep(660,.15)}else beep(200,.3);
+el.querySelector('.fb').innerHTML=(ok?"✅ To'g'ri! ":"❌ To'g'ri javob: "+C[Q[i][1]][0]+". ")+"Tezlik qancha katta bo'lsa, bir xil yo'lni shuncha tez bosib o'tadi.<br><button class=\"p nx\">"+(i<4?'Keyingisi ▶':'Natija')+'</button>';el.querySelector('.nx').onclick=()=>{i++;show()}};el.querySelector('.cd').append(b)})}show()}],
+["💰 Millioner (yulduz zinapoyasi)",(el,end)=>{const Q=[["v = s/t formulasi nimani bildiradi?",["O'rtacha tezlik","Yo'l","Vaqt"]],["Tekis harakatda v = 4 m/s, t = 5 s. Yo'l?",["20 m","9 m","0,8 m"]],["Aylana yarmida (R = 5 m) ko'chish moduli?",["10 m","15,7 m","5 m"]],["36 km/soat necha m/s?",["10 m/s","36 m/s","3,6 m/s"]],["Poyezd 15 m/s, yo'lovchi unga qarama-qarshi 1 m/s yursa, Yerga nisbatan tezligi?",["14 m/s","16 m/s","15 m/s"]]];let i=0,hint=1;
+function show(){if(i>=5)return end(5);const q=Q[i];el.innerHTML=`<div class="row">${[1,2,3,4,5].map(n=>`<span style="padding:4px 12px;border-radius:8px;background:${n==i+1?'var(--ac)':n<=i?'var(--ok)':'var(--ac2)'};color:${n==i+1?'var(--on)':n<=i?'#fff':'inherit'}">${n}⭐</span>`).join('')}</div><h3>${q[0]}</h3><div class="ops"></div><button class="ff" ${hint?'':'disabled'}>💡 Maslahat (1 marta)</button><p class="fb"></p>`;
+const ops=el.querySelector('.ops'),bs=[];sh([0,1,2]).forEach(k=>{const b=ce('button','opt',q[1][k]);b.onclick=()=>{bs.forEach(z=>z.disabled=true);if(k==0){b.classList.add('ok');beep(660,.2);setTimeout(()=>{i++;show()},900)}else{b.classList.add('no');bs[bs.findIndex(z=>z.textContent==q[1][0])].classList.add('ok');beep(200,.4);el.querySelector('.fb').innerHTML='O\'yin tugadi. <button class="p nx">Natija</button>';el.querySelector('.nx').onclick=()=>end(i)}};b.k=k;bs.push(b);ops.append(b)});
+el.querySelector('.ff').onclick=function(){hint=0;this.disabled=true;const w=bs.find(z=>z.k!=0);w.disabled=true;w.style.opacity=.3}}show()}]];
+function playG(i){$('#gp').innerHTML='<h2>'+Gm[i][0]+'</h2><div id="gr"></div>';const el=$('#gr');
+const end=(s,q)=>{best[i]=Math.max(best[i],s);grid();saveGB();if(q)return;for(let k=0;k<s;k++)addStar();el.innerHTML=`<h3>Natija: ${s} / 5 ${s==5?'🥇':s>=4?'🥈':s>=3?'🥉':''}</h3><div style="font-size:34px">${'⭐'.repeat(s)||'—'}</div><button class="p ag">Qayta o'ynash</button>`;el.querySelector('.ag').onclick=()=>playG(i)};Gm[i][1](el,end)}
+function grid(){$('#gg').innerHTML='';Gm.forEach((g,i)=>{const b=ce('button','gc','');b.innerHTML=`<b>${i+1}. ${g[0]}</b><br>${'⭐'.repeat(best[i])||'<small>5 topshiriq</small>'}`;b.onclick=()=>{playG(i);$('#gp').scrollIntoView({behavior:'smooth'})};$('#gg').append(b)})}grid();
+
+
+
+const LV=[[1,'🌱','Qiziquvchi'],[15,'📘',"O'rganuvchi"],[30,'🎓','Biluvchi'],[50,'🏅','Bilim beruvchi']];
+const lvl=n=>{let r=-1;LV.forEach((x,i)=>{if(n>=x[0])r=i});return r},lb=n=>{const i=lvl(n);return i<0?'—':LV[i][1]+' '+LV[i][2]};
+function toast(t){const d=document.createElement('div');d.textContent=t;d.style.cssText='position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ac);color:var(--on);padding:12px 18px;border-radius:14px;font-weight:700;z-index:50;max-width:90%;text-align:center;animation:pop .4s';document.body.append(d);setTimeout(()=>d.remove(),3500)}
+function lvUp(){const i=lvl(stars);$('#lv').textContent=i>=0?LV[i][1]+' '+LV[i][2]:'';if(i>=0&&i>lvl(stars-1)){cfMark();toast('🎉 Yangi daraja: '+LV[i][1]+' '+LV[i][2]+"!")}}
+function card(){const i=lvl(stars),nx=LV[i+1],cur=i>=0?LV[i]:null,base=cur?cur[0]:0,pct=nx?Math.min(100,(stars-base)/(nx[0]-base)*100):100;
+return `<div class="lc"><div style="font-size:42px">${cur?cur[1]:'⭐'}</div><div style="flex:1"><b>${cur?cur[2]:'Darajangiz hali yo\'q'}</b><div class="pr"><i style="width:${pct}%"></i></div><small>${nx?nx[1]+' '+nx[2]+' darajasigacha yana '+(nx[0]-stars)+' ⭐':'Eng yuqori daraja! 🎉'}</small></div></div><h3>Darajalar</h3>${LV.map((x,k)=>`<div class="rr${k==i?' me':''}"><span>${x[1]}</span><b>${x[2]}</b><span>${x[0]}${k<3?'–'+(LV[k+1][0]-1):'+'} ⭐</span></div>`).join('')}`}
+/* ---------- REYTING ---------- */
+const LS={g(k,d){try{const v=JSON.parse(localStorage.getItem('mh1_'+k));return v==null?d:v}catch(e){return d}},s(k,v){try{localStorage.setItem('mh1_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const authOK=n=>{const o=LS.g('pfs',{})[n];if(!o||!o.ph)return true;try{if(sessionStorage.getItem('auth')==n)return true}catch(e){}return LS.g('authr','')==n};
+let pname=LS.g('pn','');const _lk=pname&&!authOK(pname);if(_lk)pname='';stars=_lk?0:(LS.g('stars',0)|0);$('#st').textContent=stars;{const i=lvl(stars);$('#lv').textContent=i>=0?LV[i][1]+' '+LV[i][2]:''}
+function saveR(){if(!pname)return;const r=LS.g('rt',{}),o=r[pname]||{s:0,t:0};o.s=Math.max(o.s,stars);o.t=Math.max(o.t,window._tst||0);r[pname]=o;LS.s('rt',r)}
+function renderR(){saveR();const r=LS.g('rt',{}),L=Object.entries(r).sort((a,b)=>b[1].s-a[1].s||b[1].t-a[1].t),M=['🥇','🥈','🥉'];
+$('#rate').innerHTML=`<h2>🏆 Reyting</h2><p><small>Hozirgi o'yin: ⭐ ${stars}${pname?' · 👤 '+esc(pname):''}. Reyting shu qurilmada saqlanadi.</small></p>${pname?'':'<p>Natijalar reytingga yozilishi uchun profilga kiring.</p><button class="p" id="pgo">👤 Kirish / Profil yaratish</button>'}${card()}<h3>Reyting jadvali</h3>${L.length?`<div>${L.map(([n,v],i)=>`<div class="rr${n==pname?' me':''}"><span>${M[i]||(i+1)+'.'}</span><span style="font-size:26px">${esc((PF.g()[n]||{}).av||'👤')}</span><b>${esc(n)}<br><small>${lb(v.s)}</small></b><span>📝 ${v.t}/${Q.length}</span><span>⭐ ${v.s}</span></div>`).join('')}</div>`:'<p>Hali natijalar yo\'q.</p>'}<div class="row" style="margin-top:12px"><button id="pcp">📋 Nusxalash</button><button id="pcl">🗑 Tozalash</button></div><p class="fb" id="pfb"></p>`;
+if($('#pgo'))$('#pgo').onclick=()=>tabBtn('Kabinet').click();
+$('#pcp').onclick=()=>{const t='🏆 Reyting — Mexanik harakat\n'+L.map(([n,v],i)=>(i+1)+'. '+n+' — ⭐'+v.s+', test '+v.t+'/'+Q.length).join('\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{$('#pfb').textContent='Nusxalandi ✅'},()=>{$('#pfb').textContent=t})};
+$('#pcl').onclick=()=>{if(confirm('Reyting o\'chirilsinmi?')){LS.s('rt',{});LS.s('stars',0);LS.s('cd',{});stars=0;$('#st').textContent=0;$('#lv').textContent='';renderR()}}}
+
+/* ---------- QIDIRUV ---------- */
+let SI=null;
+const nz=t=>String(t).toLowerCase().replace(/[‘’ʻʼ`´′]/g,"'"),tx2=h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/\s+/g,' ').trim()};
+function buildSI(){const a=[];S.forEach((x,i)=>a.push({tab:0,si:i,ic:'📚',t:x[0],x:tx2(x[1])}));
+a.push({tab:1,ic:'🔬',t:'Simulyatsiya',x:tx2($('#sim').innerHTML)});
+a.push({tab:2,ic:'🥽',t:'VR laboratoriya',x:'tekis harakat VR laboratoriya avtomobil nishon vaqt tezlik yol s = v·t'});
+V.forEach(x=>a.push({tab:3,ic:'🎬',t:x[0],x:x[1]}));
+Q.forEach((x,i)=>a.push({tab:4,ic:'📝',t:(i+1)+'-savol: '+x[0],x:(Array.isArray(x[1])?x[1].join(' · '):'')+' '+(x[3]||'')}));
+OG.forEach(x=>a.push({tab:5,ic:'🎮',t:x[0],x:"O'yin"}));
+
+a.forEach(o=>{o.rt=o.t;o.rx=o.x;o.t=nz(o.t);o.x=nz(o.x);o.n=o.t+' '+o.x});return a}
+function doSearch(){const q=nz($('#sq').value.trim()),P=$('#sr');if(q.length<2){P.hidden=true;return}
+SI=SI||buildSI();const ws=q.split(/\s+/).filter(Boolean);
+const L=SI.filter(o=>ws.every(w=>o.n.includes(w))).sort((a,b)=>ws.every(w=>b.t.includes(w))-ws.every(w=>a.t.includes(w))).slice(0,20);
+const re=new RegExp('('+ws.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),hl=t=>t.split(re).map((p,i)=>i%2?'<mark>'+esc(p)+'</mark>':esc(p)).join('');
+P.style.top=($('#sq').getBoundingClientRect().bottom+6)+'px';P.hidden=false;
+P.innerHTML=L.length?L.map((o,i)=>{const j=o.x.indexOf(ws[0]),st=Math.max(0,j-40),sn=o.x?(st?'…':'')+o.x.slice(st,st+110):'';return `<div class="sri" data-k="${i}"><b>${o.ic} ${hl(o.t)}</b>${sn?'<br><small>'+hl(sn)+'</small>':''}</div>`}).join(''):'<div class="sri">Hech narsa topilmadi 😕</div>';P._r=L}
+$('#sq').oninput=doSearch;$('#sq').onfocus=()=>{scrollTo(0,0);doSearch()};
+$('#sq').onkeydown=e=>{if(e.key=='Escape')$('#sr').hidden=true};
+$('#sr').onclick=e=>{const d=e.target.closest('.sri');if(!d||d.dataset.k==null)return;const o=$('#sr')._r[+d.dataset.k];$('#sr').hidden=true;$('#sq').blur();$('#nv').children[o.tab].click();if(o.si!=null){si=o.si;slide()}};
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#sr,#sq'))$('#sr').hidden=true});
+
+/* ---------- SHRIFT ---------- */
+const FN=[["✍️ Oddiy",""],["✍️ Qo'lyozma","Caveat"],["✍️ Kursiv","Marck Script"]];let fi=0;
+function setF(i){const h=document.documentElement;if(i>0&&!document.getElementById('gf')){const l=document.createElement('link');l.id='gf';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Marck+Script&display=swap';document.head.append(l)}
+if(i){h.dataset.f=i;h.style.setProperty('--hf',`'${FN[i][1]}','Segoe Print','Bradley Hand','Marker Felt','Comic Sans MS',cursive`)}else{delete h.dataset.f;h.style.removeProperty('--hf')}
+$('#fnb').textContent=FN[i][0];fi=i;try{localStorage.setItem('fn',i)}catch(e){}}
+$('#fnb').onclick=()=>setF((fi+1)%FN.length);
+{let v=0;try{v=+localStorage.getItem('fn')||0}catch(e){}setF(v)}
+
+/* ---------- TAXRIRLASH ---------- */
+S.forEach(x=>x[2]=x[0]);window.S0=S.map(x=>[x[0],x[1]]);const DEF=JSON.parse(JSON.stringify({sl:S,V:V,Q:Q,g0:OG[0][1],g2:OG[2][1],sp:[1,2,3,4].map(n=>document.querySelector('#s'+n+'>p').innerHTML)}));
+function saveEd(){saveAll()}
+LS.g('ed',[]).forEach(([i,t,h])=>{if(S[i]){S[i][0]=t;S[i][1]=h}});
+function editSlide(){const tx=$('#sl .tx'),h=$('#sl h2');tx.contentEditable=h.contentEditable='true';tx.classList.add('ed');h.classList.add('ed');
+const bar=document.createElement('div');bar.className='row';bar.id='eb';
+bar.innerHTML='<button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="insertUnorderedList">• Ro\'yxat</button><button data-c="hiliteColor">🖍</button><button class="p" id="es">💾 Saqlash</button><button id="ec">✖ Bekor</button><button id="er">↺ Asl holat</button>';
+$('#sl').after(bar);
+bar.addEventListener('mousedown',e=>e.preventDefault());
+bar.onclick=e=>{const b=e.target.closest('button[data-c]');if(b)document.execCommand(b.dataset.c,false,b.dataset.c=='hiliteColor'?'#ffe066':null)};
+$('#es').onclick=()=>{S[si][0]=h.textContent.trim()||S[si][0];S[si][1]=tx.innerHTML;saveEd();SI=null;slide();toast('Saqlandi ✅')};
+$('#ec').onclick=()=>slide();
+$('#er').onclick=()=>{if(confirm('Bu slayd asl holatiga qaytarilsinmi?')){{const o=S0.find(z=>z[0]==S[si][2]);if(o){S[si][0]=o[0];S[si][1]=o[1]}}saveEd();SI=null;slide()}};
+tx.focus()}
+/* ---------- 🎓 SERTIFIKATLAR ---------- */
+let cfI=-1,cfT;
+const cfPts=()=>{const r=LS.g('rt',{}),o=pname&&r[pname];return Math.max(stars,o?o.s:0)};
+function cfMark(){const p=cfPts(),cd=LS.g('cd',{}),d=new Date().toISOString().slice(0,10);LV.forEach((x,i)=>{if(p>=x[0]&&!cd[i])cd[i]=d});LS.s('cd',cd);return cd}
+async function cfDraw(cv,i,name,au,date){
+try{if(!document.getElementById('gf')){const l=document.createElement('link');l.id='gf';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Marck+Script&display=swap';document.head.append(l)}await Promise.race([document.fonts.load('80px "Marck Script"'),new Promise(r=>setTimeout(r,2500))])}catch(e){}
+const W=1491,H=1055,c=cv.getContext('2d'),N='#0d2350',G='#c9a24a',SC='"Marck Script","Segoe Script","Brush Script MT",cursive',SR='Georgia,"Times New Roman",serif',x=LV[i];cv.width=W;cv.height=H;
+const tx=(t,X,Y,f,col,al,ls)=>{c.font=f;c.fillStyle=col;c.textAlign=al||'center';c.letterSpacing=ls||'0px';c.fillText(t,X,Y);c.letterSpacing='0px'};
+const poly=(P,f,s)=>{c.beginPath();P.forEach((p,k)=>k?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath();if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=5;c.stroke()}};
+const ln=(x1,y,x2,col,w)=>{c.strokeStyle=col;c.lineWidth=w||2;c.beginPath();c.moveTo(x1,y);c.lineTo(x2,y);c.stroke()};
+const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#fffefb');g.addColorStop(1,'#f1eee6');c.fillStyle=g;c.fillRect(0,0,W,H);
+c.strokeStyle=G;c.lineWidth=3;c.strokeRect(34,34,W-68,H-68);
+poly([[0,0],[430,0],[0,250]],N);poly([[0,0],[470,0],[0,285]],null,G);poly([[W,H],[W-430,H],[W,H-270]],N);poly([[W,H],[W-465,H],[W,H-300]],null,G);
+/* header */
+c.fillStyle='#1e90e0';c.beginPath();c.arc(595,85,38,0,7);c.fill();tx('🚗',595,100,'40px sans-serif','#fff');
+tx('Mexanik harakat',650,82,'bold 46px '+SR,N,'left');tx('Bilim – kelajak kalitidir',652,115,'26px '+SR,G,'left');ln(460,105,535,G,3);ln(960,105,1035,G,3);
+tx('SERTIFIKAT',745,262,'bold 175px '+SR,N);tx("BOSQICHNI MUVOFIQATLI TAMOMLAGANLIGI UCHUN",745,308,'bold 30px '+SR,G,'center','5px');
+tx('Ushbu sertifikat',745,385,'40px '+SR,N);
+let fs=130;c.font=fs+'px '+SC;while(c.measureText(name).width>760&&fs>40){fs-=6;c.font=fs+'px '+SC}tx(name,745,490,fs+'px '+SC,N);
+ln(330,535,725,G,3);ln(765,535,1160,G,3);poly([[745,520],[757,535],[745,550],[733,535]],G);
+tx('«Mexanik harakat» (10-sinf) elektron darsida',745,598,'38px '+SR,N);tx('“'+x[2]+'” bosqichini muvaffaqiyatli yakunlab,',745,645,'bold 38px '+SR,N);tx(x[0]+" ta ⭐ to'plaganligini tasdiqlaydi.",745,692,'38px '+SR,N);
+tx('Yangi bilimlar – yangi imkoniyatlar!',745,748,'italic 40px '+SC,G);
+/* darajalar */
+LV.forEach((l,k)=>{const y=315+k*105;c.globalAlpha=k<=i?1:.4;c.fillStyle=N;c.beginPath();c.arc(125,y,52,0,7);c.fill();c.strokeStyle=k==i?'#f3d98a':G;c.lineWidth=k==i?8:5;c.stroke();tx(l[1],125,y+17,'46px sans-serif','#fff');tx(l[2].toUpperCase(),190,y-8,'bold 22px '+SR,N,'left');tx(LV[k+1]?l[0]+'–'+(LV[k+1][0]-1):l[0]+'+',190,y+22,'22px '+SR,N,'left');c.globalAlpha=1});
+/* muhr */
+poly([[1235,320],[1305,350],[1275,475],[1240,430],[1190,450]],N);poly([[1365,320],[1295,350],[1325,475],[1360,430],[1410,450]],N);
+const rg=c.createRadialGradient(1300,230,40,1300,230,155);rg.addColorStop(0,'#f6dc8f');rg.addColorStop(1,'#b8892f');c.fillStyle=rg;c.beginPath();c.arc(1300,230,155,0,7);c.fill();
+c.fillStyle='#14161c';c.beginPath();c.arc(1300,230,128,0,7);c.fill();c.strokeStyle='#f3d98a';c.lineWidth=4;c.stroke();
+tx('★',1300,165,'46px sans-serif','#f3d98a');tx(x[1],1300,255,'82px sans-serif','#fff');tx('BOSQICHNI',1300,298,'bold 28px '+SR,'#f3d98a');tx('TAMOMLADIM',1300,332,'bold 28px '+SR,'#f3d98a');
+/* kitoblar */
+tx('🌱',120,805,'80px sans-serif','#2a7a3a');
+[['ILM',260,860],['TARAQQIYOT',300,920],['KELAJAK',275,980]].forEach(([t,w,y])=>{c.fillStyle=N;c.strokeStyle=G;c.lineWidth=3;c.beginPath();c.roundRect(0,y,w,56,8);c.fill();c.stroke();tx(t,w/2,y+37,'bold 24px '+SR,G,'center','3px')});
+/* pastki qism */
+const hs=[...name].reduce((a,ch)=>(a*31+ch.charCodeAt(0))%9000,7)+1000;
+ln(327,830,507,'#555',1.5);tx('Sertifikat raqami:',417,860,'24px '+SR,N);tx('SF-2026-'+(i+1)+'-'+hs,417,892,'26px '+SR,N);
+c.fillStyle='#1e90e0';c.beginPath();c.arc(640,930,36,0,7);c.fill();tx('🚗',640,944,'38px sans-serif','#fff');tx('Mexanik harakat',690,928,'bold 30px '+SR,N,'left');tx("Fizika · 10-sinf elektron dars",692,956,'20px '+SR,N,'left');
+tx(au,1002,838,'52px '+SC,N);ln(917,848,1087,N,1.5);tx('Kurs muallifi',1002,878,'24px '+SR,N);tx(au,1002,906,'24px '+SR,N);
+tx('Berilgan sana:',1000,958,'24px '+SR,N);tx(date,1000,992,'28px '+SR,N)}
+function cfShow(){const v=$('#cfv'),nm=($('#cfn').value||'').trim(),au=($('#cfa').value||'').trim()||'Dars muallifi';if(cfI<0)return;
+if(!nm){v.innerHTML="<p>✍️ Sertifikat uchun ismingizni kiriting.</p>";return}
+const cd=cfMark();v.innerHTML='<h3>'+LV[cfI][1]+' «'+LV[cfI][2]+'» sertifikati</h3><canvas id="cfc"></canvas><div class="row" style="margin-top:8px"><button class="p" id="cfd">⬇️ Rasm (PNG) sifatida yuklab olish</button></div>';
+const cv=$('#cfc'),i=cfI;cfDraw(cv,i,nm,au,cd[i]).then(()=>{$('#cfd').onclick=()=>{const a=document.createElement('a');a.href=cv.toDataURL('image/png');a.download='Sertifikat_'+LV[i][2]+'.png';a.click()}})}
+function renderC(){const p=cfPts(),cd=cfMark();
+$('#cert').innerHTML='<div class="hd"><span class="nb">🎓</span><h2>Sertifikatlar</h2></div><p>Har bir bosqichni muvaffaqiyatli tugatsangiz (kerakli ⭐ to\'plasangiz), shu bosqich uchun sertifikat beriladi. Hozir: ⭐ <b>'+p+'</b></p><div class="row"><input type="text" id="cfn" placeholder="Ism-familiyangiz" maxlength="30" value="'+esc(pname)+'"><input type="text" id="cfa" placeholder="Kurs muallifi" maxlength="30" value="'+esc(LS.g('cfa',''))+'"></div><div class="grid" style="margin-top:12px">'+LV.map((x,i)=>{const ok=!!cd[i];return '<button class="gc'+(i==cfI?' on':'')+'" data-i="'+i+'"'+(ok?'':' disabled style="opacity:.55"')+'><span style="font-size:34px">'+(ok?x[1]:'🔒')+'</span><br><b>'+x[2]+'</b><br><small>'+(ok?'Tayyor · '+cd[i]:(x[0]-p)+" ⭐ yetishmaydi")+'</small></button>'}).join('')+'</div><div id="cfv"></div>';
+$('#cert').querySelectorAll('.gc').forEach(b=>b.onclick=()=>{cfI=+b.dataset.i;renderC();cfShow()});
+const up=()=>{clearTimeout(cfT);cfT=setTimeout(()=>{LS.s('cfa',$('#cfa').value.trim());cfShow()},500)};$('#cfn').oninput=$('#cfa').oninput=up}
+/* ---------- 🪶 TAHRIRLASH MARKAZI ---------- */
+const E=Object.assign({cs:[],cv:[],cg:[]},LS.g('ed2',{})),BG=Gm.length;let eT='sl',ct;
+const cl=x=>JSON.parse(JSON.stringify(x)),ap=(a,v)=>{if(v)a.splice(0,a.length,...cl(v))},dd=(k,v)=>{JSON.stringify(v)!=JSON.stringify(DEF[k])?E[k]=cl(v):delete E[k]};
+function saveAll(){dd('sl',S);dd('V',V);dd('Q',Q);dd('g0',OG[0][1]);dd('g2',OG[2][1]);dd('sp',[1,2,3,4].map(n=>$('#s'+n+'>p').innerHTML));LS.s('ed2',E);SI=null}
+function trk(q,ok){const s=LS.g('qs',{}),o=s[q]||[0,0];o[0]++;if(ok)o[1]++;s[q]=o;LS.s('qs',s)}
+const rt=()=>{$('#test h2').textContent='📝 Test ('+Q.length+' ta)';runner($('#tq'),Q,sc=>{window._tst=Math.max(window._tst||0,sc);saveR()},0,1)};
+const rs=()=>{if(si>=S.length)si=S.length-1;window._ns=0;slide()};
+const yt=u=>{const m=String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);return m?'https://www.youtube.com/embed/'+m[1]:''};
+function applyC(){
+document.querySelectorAll('#sim>div[id^=sc]').forEach(d=>d.remove());
+E.cs.forEach((c,i)=>{const d=document.createElement('div');d.id='sc'+i;d.hidden=true;d.innerHTML='<p><b>'+esc(c.n)+':</b> '+esc(c.d||'')+'</p>';const f=document.createElement('iframe');f.style.cssText='width:100%;height:min(70vh,520px);border:1px solid var(--bd);border-radius:12px;background:#fff';f.allowFullscreen=true;f.setAttribute('sandbox',c.u?'allow-scripts allow-same-origin allow-popups allow-forms':'allow-scripts allow-popups');if(c.u)f.src=c.u;else f.srcdoc=c.h||'';d.append(f);$('#sim').append(d)});
+$('#sn').innerHTML='';[['s1','1. Tekis harakat'],['s2','2. Uchrashish'],['s3','3. Nisbiylik'],['s4','4. Yo\'l va ko\'chish']].concat(E.cs.map((c,i)=>['sc'+i,(i+5)+'. '+c.n])).forEach(([id,n])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{document.querySelectorAll('#sim>div[id^=s]:not(#sn)').forEach(d=>d.hidden=d.id!=id);[...$('#sn').children].forEach(z=>z.classList.toggle('on',z==b))};if(!$('#'+id).hidden)b.classList.add('on');$('#sn').append(b)});
+let bx=$('#vyt');if(!bx){bx=document.createElement('div');bx.id='vyt';$('#video').append(bx)}
+bx.innerHTML=E.cv.filter(c=>c.u).map(c=>'<h3>'+esc(c.t)+'</h3>'+(yt(c.u)?'<iframe src="'+yt(c.u)+'" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="width:100%;max-width:800px;aspect-ratio:16/9;border:0;border-radius:12px"></iframe>':'<video controls src="'+esc(c.u)+'" style="width:100%;max-width:800px;border-radius:12px"></video>')).join('');
+Gm.length=BG;best.length=BG;E.cg.forEach(g=>{Gm.push([g.n,(el,end)=>g.q.length?runner(el,g.q,s=>end(s,1),0):el.textContent="Bu o'yinda hali savollar yo'q."]);best.push(0)});grid()}
+ap(S,E.sl);ap(V,E.V);ap(Q,E.Q);ap(OG[0][1],E.g0);ap(OG[2][1],E.g2);if(E.sp)E.sp.forEach((h,i)=>{const p=$('#s'+(i+1)+'>p');if(p)p.innerHTML=h});
+applyC();rt();$('#nv').lastElementChild.classList.add('fe');
+let ctm;const commit=k=>{clearTimeout(ctm);ctm=setTimeout(()=>{saveAll();if(k=='sl')rs();if(k=='Q')rt();if(k=='cs'||k=='cv'||k=='cg')applyC()},350)};
+const LST=k=>k=='Q'?Q:k=='g0'?OG[0][1]:k=='g2'?OG[2][1]:E.cg[+k.slice(1)].q,
+ARR=l=>({sl:S,V:V,cs:E.cs,cv:E.cv,cg:E.cg})[l]||LST(l),
+KD=l=>l=='sl'||l=='Q'||l=='cs'||l=='cv'?l:/^(cg|cn|c\d+)$/.test(l)?'cg':'',
+NQ=()=>["Yangi savol?",["To'g'ri javob","Noto'g'ri 1","Noto'g'ri 2"],0,""],
+NEW={sl:()=>["Yangi slayd","<ul><li>Matnni shu yerga yozing…</li></ul>",""],V:()=>["Yangi sahna","Sahna matni…"],cs:()=>({n:"Yangi simulyatsiya",d:"",u:"",h:""}),cv:()=>({t:"Video",u:""}),cg:()=>({n:"Yangi o'yin",q:[NQ()]})};
+const at=(l,i,f,j)=>'data-l="'+l+'" data-i="'+i+'" data-f="'+f+'"'+(j!=null?' data-j="'+j+'"':''),
+I=(l,i,f,v,ph,j)=>'<input type="text" '+at(l,i,f,j)+' value="'+esc(v)+'" placeholder="'+ph+'">',
+TA=(l,i,f,v,ph)=>'<textarea '+at(l,i,f)+' placeholder="'+ph+'">'+esc(v)+'</textarea>',
+tb=(l,i)=>'<span class="etb"><button data-a="mv" data-l="'+l+'" data-i="'+i+'" data-d="-1" title="Yuqoriga">▲</button><button data-a="mv" data-l="'+l+'" data-i="'+i+'" data-d="1" title="Pastga">▼</button><button data-a="del" data-l="'+l+'" data-i="'+i+'" title="O\'chirish">🗑</button></span>';
+function QE(k){return LST(k).map((q,i)=>{const ty=q[1]?(q[1][0]==TF[0]?'tf':'mc'):'num',a='data-l="'+k+'" data-i="'+i+'"';let b;
+if(ty=='mc')b=q[1].map((o,j)=>'<div class="epo"><input type="radio" name="r'+k+i+'" '+at(k,i,'c',j)+(q[2]==j?' checked':'')+' title="To\'g\'ri javob">'+I(k,i,'o',o,'Variant '+(j+1),j)+(q[1].length>2?'<button data-a="od" '+a+' data-j="'+j+'">✕</button>':'')+'</div>').join('')+(q[1].length<5?'<button data-a="oa" '+a+'>➕ Variant</button> ':'')+'<small>◉ — to\'g\'ri javob</small>';
+else if(ty=='tf')b='<select '+a+' data-f="t"><option value="0"'+(q[2]==0?' selected':'')+'>To\'g\'ri (rost)</option><option value="1"'+(q[2]==1?' selected':'')+'>Noto\'g\'ri (yolg\'on)</option></select>';
+else b='<input type="number" step="any" '+at(k,i,'n')+' value="'+q[2]+'" placeholder="Raqamli javob">';
+const so=(v,n)=>'<option value="'+v+'"'+(ty==v?' selected':'')+'>'+n+'</option>';
+return '<div class="epc"><div class="row"><b>'+(i+1)+'.</b><select '+at(k,i,'ty')+'>'+so('mc','Variantli')+so('tf',"Rost/yolg'on")+so('num','Hisob (raqam)')+'</select>'+tb(k,i)+'</div>'+I(k,i,'q',q[0],'Savol matni')+b+I(k,i,'e',q[3]||'',"Izoh (javobdan keyin ko'rsatiladi)")+'</div>'}).join('')+'<button class="p" data-a="qa" data-l="'+k+'">➕ Savol qo\'shish</button>'}
+const EP={
+sl:()=>S.map((s,i)=>'<div class="epc"><div class="row"><b>'+(i+1)+'-slayd</b>'+tb('sl',i)+'<button data-a="go" data-i="'+i+'">👁 Ko\'rish</button><button data-a="ve" data-i="'+i+'">✏️ Vizual tahrir</button></div>'+I('sl',i,0,s[0],'Sarlavha')+TA('sl',i,1,s[1],'Slayd matni (HTML: &lt;ul&gt;&lt;li&gt;…)')+'</div>').join('')+'<button class="p" data-a="add" data-l="sl">➕ Yangi slayd</button>',
+sm:()=>'<h3>Mavjud simulyatsiyalar (izoh matni)</h3>'+[1,2,3,4].map(n=>'<div class="epc"><b>'+n+'-simulyatsiya</b>'+TA('sp',n-1,0,$('#s'+n+'>p').innerHTML,'Izoh')+'</div>').join('')+'<h3>Qo\'shimcha simulyatsiyalar</h3><p><small>Havola (PhET, GeoGebra va h.k. — sayt joylashtirishga ruxsat bersa) yoki o\'zingizning HTML kodingizni qo\'ying.</small></p>'+E.cs.map((c,i)=>'<div class="epc"><div class="row"><b>'+(i+5)+'-simulyatsiya</b>'+tb('cs',i)+'</div>'+I('cs',i,'n',c.n,'Nomi')+I('cs',i,'d',c.d,'Qisqa izoh')+I('cs',i,'u',c.u,'Havola (https://…)')+TA('cs',i,'h',c.h,"yoki HTML/JS kod (havola bo'sh bo'lsa ishlatiladi)")+'</div>').join('')+'<button class="p" data-a="add" data-l="cs">➕ Simulyatsiya qo\'shish</button>',
+vd:()=>'<h3>Animatsion video sahnalari (ovozli)</h3>'+V.map((v,i)=>'<div class="epc"><div class="row"><b>'+(i+1)+'-sahna</b>'+tb('V',i)+'</div>'+I('V',i,0,v[0],'Sarlavha')+TA('V',i,1,v[1],'Ovozli matn')+'</div>').join('')+'<button class="p" data-a="add" data-l="V">➕ Sahna qo\'shish</button><h3>Tashqi videolar (YouTube yoki .mp4)</h3>'+E.cv.map((c,i)=>'<div class="epc"><div class="row"><b>'+(i+1)+'-video</b>'+tb('cv',i)+'</div>'+I('cv',i,'t',c.t,'Sarlavha')+I('cv',i,'u',c.u,'YouTube yoki .mp4 havolasi')+'</div>').join('')+'<button class="p" data-a="add" data-l="cv">➕ Video qo\'shish</button>',
+ts:()=>'<h3>Test savollari ('+Q.length+')</h3>'+QE('Q'),
+og:()=>'<p><small>1-o\'yin («Tez fikr») va 3-o\'yin («Hisobchi») savollari shu yerda tahrirlanadi. Qolgan o\'yinlar (juftlash, xotira, xronologiya…) o\'z mexanikasiga ega. O\'zingizning yangi o\'yinlaringizni pastda qo\'shing.</small></p><h3>⚡ Tez fikr savollari</h3>'+QE('g0')+'<h3>🧮 Hisobchi savollari</h3>'+QE('g2')+'<h3>🆕 Sizning o\'yinlaringiz</h3>'+E.cg.map((g,i)=>'<div class="epc"><div class="row"><b>'+(BG+i+1)+'-o\'yin</b>'+tb('cg',i)+'</div>'+I('cn',i,'n',g.n,"O'yin nomi")+QE('c'+i)+'</div>').join('')+'<button class="p" data-a="add" data-l="cg">➕ Yangi o\'yin</button>',
+an:()=>{const qs=LS.g('qs',{}),rg=LS.g('rt',{}),nb=(a,b)=>'<div class="epc" style="text-align:center"><div style="font-size:30px;font-weight:800;color:var(--ac)">'+b+'</div>'+a+'</div>',
+all=[['Q',Q],['g0',OG[0][1]],['g2',OG[2][1]]].concat(E.cg.map((g,i)=>['c'+i,g.q])),nq=all.reduce((a,x)=>a+x[1].length,0)-Q.length,
+st=Object.entries(qs).filter(x=>x[1][0]).map(([q,v])=>[q,v[0],v[1],v[1]/v[0]]).sort((a,b)=>a[3]-b[3]),tot=st.reduce((a,x)=>a+x[1],0),ok=st.reduce((a,x)=>a+x[2],0),W=[];
+S.forEach((s,i)=>{if(!s[0].trim()||tx2(s[1]).split(' ').length<12)W.push((i+1)+"-slayd: matni juda qisqa yoki sarlavha bo'sh")});
+V.forEach((v,i)=>{if(!v[1].trim())W.push((i+1)+"-video sahna: matn bo'sh")});
+E.cs.forEach((c,i)=>{if(!c.u&&!c.h)W.push((i+5)+"-simulyatsiya: havola ham, kod ham yo'q")});
+E.cv.forEach((c,i)=>{if(!c.u)W.push((i+1)+"-tashqi video: havola yo'q")});
+all.forEach(([k,L])=>L.forEach((q,i)=>{const p=(k=='Q'?'Test':k=='g0'?'Tez fikr':k=='g2'?'Hisobchi':E.cg[+k.slice(1)].n)+' '+(i+1)+'-savol: ';if(!q[0].trim())W.push(p+"savol matni bo'sh");if(q[1]&&q[1][0]!=TF[0]){if(q[1].some(o=>!o.trim()))W.push(p+"bo'sh variant bor");if(new Set(q[1].map(o=>o.trim())).size<q[1].length)W.push(p+'bir xil variantlar bor')}if(k=='Q'&&!(q[3]||'').trim())W.push(p+"izoh yo'q")}));
+return '<div class="grid">'+nb('Slayd',S.length)+nb('Simulyatsiya',4+E.cs.length)+nb('Video sahna / havola',V.length+' / '+E.cv.length)+nb('Test savoli',Q.length)+nb("O'yin",Gm.length)+nb("O'yin savoli",nq)+'</div>'+
+"<h3>👥 O'quvchilar faolligi (shu qurilmada)</h3><p>⭐ "+stars+' · Test eng yaxshi: <b>'+(window._tst||0)+'/'+Q.length+'</b> · Reytingdagilar: <b>'+Object.keys(rg).length+'</b> · Javoblar: <b>'+tot+'</b>'+(tot?', aniqlik <b>'+Math.round(ok/tot*100)+'%</b>':'')+'</p>'+
+'<h3>📉 Eng qiyin savollar</h3>'+(st.length?st.slice(0,8).map(x=>'<div class="rr"><span style="flex:2">'+esc(x[0].slice(0,70))+'</span><div class="pr" style="flex:1;margin:0"><i style="width:'+Math.round(x[3]*100)+'%;background:'+(x[3]<.5?'var(--no)':'var(--ok)')+'"></i></div><b style="flex:none">'+x[2]+'/'+x[1]+'</b></div>').join(''):"<p><small>Hali javoblar yo'q — o'quvchilar test va o'yinlarni ishlagach bu yerda ko'rinadi.</small></p>")+
+"<h3>🎮 O'yinlar bo'yicha eng yaxshi natija</h3>"+Gm.map((g,i)=>'<div class="rr"><b>'+esc(g[0])+'</b><span>'+('⭐'.repeat(best[i])||'—')+'</span></div>').join('')+
+'<h3>🔎 Sifat tekshiruvi</h3>'+(W.length?'<ul>'+W.slice(0,15).map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>'+(W.length>15?'<small>…yana '+(W.length-15)+' ta</small>':''):'<p>✅ Muammo topilmadi.</p>')+'<button data-a="cst">🗑 Statistikani tozalash</button>'},
+bk:()=>'<div class="epc"><b>💾 Zaxira nusxa</b><p><small>O\'zgarishlar shu brauzerda saqlanadi. Boshqa qurilmaga o\'tkazish uchun faylga yuklab oling va u yerda «Tiklash» ni bosing.</small></p><div class="row"><button class="p" data-a="exp">⬇️ Yuklab olish (JSON)</button><label class="b">⬆️ Tiklash<input type="file" accept=".json,application/json" id="epf" hidden></label></div></div><div class="epc"><b>↺ Hammasini asl holatga qaytarish</b><p><small>Slaydlar, video, test, o\'yinlar va qo\'shilgan barcha narsa o\'chadi.</small></p><button data-a="rall" style="border-color:var(--no)">Asl holatga qaytarish</button></div>'};
+function renderE(){const T=[['sl','📚 Slaydlar'],['sm','🔬 Simulyatsiya'],['vd','🎬 Video'],['ts','📝 Test'],['og',"🎮 O'yinlar"],['an','📊 Tahlil'],['bk','💾 Zaxira']];
+$('#edit').innerHTML='<div class="hd"><span class="nb">🪶</span><h2>Tahrirlash markazi</h2></div><p><small>O\'zgarishlar avtomatik saqlanadi. Qo\'shish, o\'chirish va tartibini o\'zgartirish mumkin.</small></p><div class="row" id="eps" style="margin-bottom:8px">'+T.map(([k,n])=>'<button data-a="tab" data-k="'+k+'" class="'+(k==eT?'on':'')+'">'+n+'</button>').join('')+'</div><div id="epb">'+EP[eT]()+'</div>'}
+$('#edit').addEventListener('input',e=>{const t=e.target,d=t.dataset,l=d.l;if(!l)return;const i=+d.i,f=d.f,v=t.value;
+if(l=='sl')S[i][+f]=v;else if(l=='V')V[i][+f]=v;else if(l=='sp')$('#s'+(i+1)+'>p').innerHTML=v;
+else if(l=='cs'||l=='cv')E[l][i][f]=v;else if(l=='cn')E.cg[i].n=v;
+else{const A=LST(l),q=A[i];
+if(f=='q')q[0]=v;else if(f=='e')q[3]=v;else if(f=='o')q[1][+d.j]=v;else if(f=='c')q[2]=+d.j;else if(f=='t')q[2]=+v;else if(f=='n')q[2]=parseFloat(v)||0;
+else if(f=='ty'){A[i]=v=='mc'?[q[0],["To'g'ri javob","Noto'g'ri 1","Noto'g'ri 2"],0,q[3]]:v=='tf'?[q[0],TF,0,q[3]]:[q[0],null,0,q[3]];commit(KD(l));return renderE()}}
+commit(KD(l))});
+$('#edit').addEventListener('change',e=>{if(e.target.id!='epf')return;const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o||typeof o!='object')throw 0;LS.s('ed2',Object.assign({cs:[],cv:[],cg:[]},o));location.reload()}catch(x){toast("Fayl noto'g'ri formatda")}};r.readAsText(f)});
+$('#edit').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const d=b.dataset,a=d.a,l=d.l,i=+d.i;
+if(a=='tab'){eT=d.k;return renderE()}
+if(a=='go'||a=='ve'){$('#nv').children[0].click();si=i;slide();if(a=='ve')editSlide();return}
+if(a=='exp'){saveAll();const x=document.createElement('a');x.href=URL.createObjectURL(new Blob([JSON.stringify(E)],{type:'application/json'}));x.download='mexanik_harakat_zaxira.json';x.click();setTimeout(()=>URL.revokeObjectURL(x.href),2000);return}
+if(a=='cst'){if(confirm("Statistika tozalansinmi?")){LS.s('qs',{});renderE()}return}
+if(a=='rall'){if(confirm("Barcha o'zgarishlar o'chiriladi. Davom etasizmi?")){LS.s('ed2',{});LS.s('ed',[]);LS.s('qs',{});location.reload()}return}
+const A=ARR(l);
+if(a=='add')A.push(NEW[l]());else if(a=='qa')A.push(NQ());
+else if(a=='mv'){const j=i+ +d.d;if(j<0||j>=A.length)return;[A[i],A[j]]=[A[j],A[i]]}
+else if(a=='del'){if(A.length<=1&&(l=='sl'||l=='Q'))return toast("Kamida bittasi qolishi kerak");if(!confirm("O'chirilsinmi?"))return;A.splice(i,1)}
+else if(a=='oa')A[i][1].push('Yangi variant');
+else if(a=='od'){const o=A[i][1],j=+d.j;o.splice(j,1);if(A[i][2]==j)A[i][2]=0;else if(A[i][2]>j)A[i][2]--}
+commit(KD(l));renderE()});
+slide();
+
+/* ---------- VR LABORATORIYA ---------- */
+const VRD={inch:6,vg:35,k:20,br:100,ipd:64,fov:70,gz:1.1,ret:1},VRS=Object.assign({},VRD,LS.g('vrs',{}));
+const VRF=[['inch','vs_in','vs_inv',4,8,.1],['vg','vs_vg','vs_vgv',0,100,5],['k','vs_k','vs_kv',0,100,5],['br','vs_br','vs_brv',50,150,5],['ipd','vs_ipd','vs_ipdv',54,74,1],['fov','vs_fov','vs_fovv',50,100,5],['gz','vs_gz','vs_gzv',.5,2.5,.1]];
+function vrUi(){VRF.forEach(([k,i,v])=>{$('#'+i).value=VRS[k];$('#'+v).textContent=(+VRS[k]).toFixed(k=='inch'||k=='gz'?1:0)});$('#vs_ret').checked=!!VRS.ret;if(window.vrDraw)window.vrDraw()}
+VRF.forEach(([k,i,v,mn,mx,st])=>{const e=$('#'+i);e.min=mn;e.max=mx;e.step=st;e.oninput=()=>{VRS[k]=+e.value;LS.s('vrs',VRS);vrUi()}});
+$('#vs_ret').onchange=e=>{VRS.ret=e.target.checked?1:0;LS.s('vrs',VRS);vrUi()};$('#vs_rs').onclick=()=>{Object.assign(VRS,VRD);LS.s('vrs',VRS);vrUi()};vrUi();
+let vrI=null,vrRun=false,vrSt=false,vrLt=0;
+function vrStop(){vrRun=false}
+function vrOpen(){if(vrI){vrRun=true;vrLt++;vrI.loop(vrLt);return}
+$('#vri').textContent='Yuklanmoqda…';
+const go=()=>{try{vrBuild();vrRun=true;vrLt++;vrI.loop(vrLt)}catch(e){$('#vri').textContent='VR laboratoriyani ishga tushirib bo\'lmadi: '+e.message}};
+if(window.THREE)return go();
+const sc=document.createElement('script');sc.src='../vendor/three/three.min.js';sc.onload=go;sc.onerror=()=>{$('#vri').textContent='⚠️ VR laboratoriya uchun internet kerak (3D kutubxona yuklanmadi).'};document.head.append(sc)}
+function vrBuild(){
+const T=THREE,wrap=$('#vrw'),cv=$('#vrc'),ren=new T.WebGLRenderer({canvas:cv,antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio||1,2));
+const scene=new T.Scene();scene.background=new T.Color(0x0b1b2e);
+const cam=new T.PerspectiveCamera(70,1,.05,60);cam.position.set(1.8,1.5,3.6);cam.rotation.order='YXZ';cam.lookAt(1.8,.3,0);scene.add(cam);
+let yaw=cam.rotation.y,pitch=cam.rotation.x,gyro=false,go=null,a0=null,W=0,Hh=0;
+const clamp=(a,b,c)=>Math.max(b,Math.min(c,a)),rc=new T.Raycaster();
+const M=(g,c,o)=>new T.Mesh(g,new T.MeshBasicMaterial({color:c,transparent:o!=null,opacity:o==null?1:o,side:T.DoubleSide}));
+const tex=(w,h,fn)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');fn(x,w,h);return{x,t:new T.CanvasTexture(c)}};
+const sprite=(text,sw,sh)=>{const o=tex(256,96,(x,w)=>{x.fillStyle='#fff';x.font='bold 54px sans-serif';x.textAlign='center';x.fillText(text,w/2,64)});const sp=new T.Sprite(new T.SpriteMaterial({map:o.t,transparent:true}));sp.scale.set(sw,sh,1);return sp};
+scene.add(new T.GridHelper(12,24,0x3a6a99,0x1d3550));
+const tank=M(new T.BoxGeometry(1.2,2.1,1.2),0x9fd3ff,.07);tank.position.y=1.05;scene.add(tank);
+const ed=new T.LineSegments(new T.EdgesGeometry(tank.geometry),new T.LineBasicMaterial({color:0xcfe9ff}));ed.position.y=1.05;scene.add(ed);
+const water=M(new T.BoxGeometry(1.16,1,1.16),0x2a9df4,.5);scene.add(water);
+const hole=M(new T.CircleGeometry(.05,16),0x001122);hole.rotation.y=Math.PI/2;hole.position.x=.603;scene.add(hole);
+const rl=M(new T.BoxGeometry(2.5,.01,.02),0xffffff);rl.position.set(1.85,.005,.5);scene.add(rl);
+for(let k=0;k<=5;k++){const x=.6+k*.5,tk=M(new T.BoxGeometry(.03,.01,.3),0xffffff);tk.position.set(x,.005,.5);scene.add(tk);if(k){const sp=sprite((k*10)+' m',.5,.19);sp.position.set(x,.2,.5);scene.add(sp)}}
+const N=160,pg=new T.BufferGeometry(),pa=new Float32Array(N*3);pg.setAttribute('position',new T.BufferAttribute(pa,3));
+const jet=new T.Points(pg,new T.PointsMaterial({color:0x8fdcff,size:.07}));jet.frustumCulled=false;scene.add(jet);
+const road=M(new T.BoxGeometry(3.4,.01,.5),0x3a3f47);road.position.set(2,.004,0);scene.add(road);const st0=sprite('start',.5,.19);st0.position.set(.6,.2,.5);scene.add(st0);const car=sprite('🚗',.7,.26);car.position.set(.6,.2,0);scene.add(car);
+const land=M(new T.RingGeometry(.07,.13,24),0xffd54a);land.rotation.x=-Math.PI/2;scene.add(land);
+const tg=M(new T.RingGeometry(.16,.26,32),0xff4d4d);tg.rotation.x=-Math.PI/2;scene.add(tg);
+const tgd=M(new T.CircleGeometry(.1,24),0xff4d4d,.6);tgd.rotation.x=-Math.PI/2;scene.add(tgd);
+const info=tex(512,200,()=>{}),isp=new T.Mesh(new T.PlaneGeometry(1.6,.625),new T.MeshBasicMaterial({map:info.t,transparent:true}));isp.position.set(1.8,2.3,0);scene.add(isp);
+const ret=M(new T.RingGeometry(.012,.02,24),0xffffff);ret.position.z=-1.5;ret.material.depthTest=false;ret.renderOrder=999;ret.visible=false;cam.add(ret);
+const B=[['⏱ t +','H',.5],['⏱ t −','H',-.5],['🚀 v +','y',.5],['🐢 v −','y',-.5]],bm=[];
+B.forEach((b,i)=>{const o=tex(256,96,(x,w,h)=>{x.fillStyle='#0b78d1';x.fillRect(4,4,w-8,h-8);x.fillStyle='#fff';x.font='bold 44px sans-serif';x.textAlign='center';x.fillText(b[0],w/2,64)});const m=new T.Mesh(new T.PlaneGeometry(.75,.28),new T.MeshBasicMaterial({map:o.t,transparent:true}));m.position.set(.2,1.9-i*.36,1.1);m.userData=b;scene.add(m);bm.push(m)});
+let H=3,y=4,Lt=1.3,hit=false,L=0,v=0,Tf=0;
+const SB=[['vg',"🔵 Chetlar qorayishi",5,0,100],['k',"🌀 Chetlar egilishi",5,0,100],['br',"☀️ Yorqinlik",10,50,150],['ipd',"👀 Ko'zlar orasi",1,54,74],['fov',"🔭 Ko'rish burchagi",5,50,100]];
+const sp=tex(512,384,()=>{}),spm=new T.Mesh(new T.PlaneGeometry(1.8,1.35),new T.MeshBasicMaterial({map:sp.t,transparent:true}));spm.position.set(1.8,1.3,1.6);spm.visible=false;scene.add(spm);
+const sbt=[];let sOpen=false;
+window.vrDraw=()=>{const x=sp.x;x.clearRect(0,0,512,384);x.fillStyle='rgba(8,25,45,.9)';x.fillRect(0,0,512,384);x.fillStyle='#ffd54a';x.font='bold 30px sans-serif';x.textAlign='left';x.fillText('⚙ VR sozlamalari',18,40);x.fillStyle='#fff';x.font='bold 25px sans-serif';SB.forEach((b,i)=>{x.textAlign='left';x.fillText(b[1],18,92+i*58);x.textAlign='right';x.fillText(String(VRS[b[0]]),350,92+i*58)});x.textAlign='left';sp.t.needsUpdate=true};
+SB.forEach((b,i)=>{[['−',-1,400],['+',1,470]].forEach(([l,d,px])=>{const o=tex(128,96,(x,w,h)=>{x.fillStyle='#0b78d1';x.fillRect(4,4,w-8,h-8);x.fillStyle='#fff';x.font='bold 64px sans-serif';x.textAlign='center';x.fillText(l,w/2,68)});const m=new T.Mesh(new T.PlaneGeometry(.2,.15),new T.MeshBasicMaterial({map:o.t,transparent:true}));m.position.set(1.8+(px-256)*.003516,1.683-i*.2039,1.62);m.visible=false;m.userData=['S:'+b[0],d*b[2],b];scene.add(m);sbt.push(m)})});
+const go2=tex(256,96,(x,w,h)=>{x.fillStyle='#8e5bd6';x.fillRect(4,4,w-8,h-8);x.fillStyle='#fff';x.font='bold 42px sans-serif';x.textAlign='center';x.fillText('⚙ Sozlama',w/2,64)});
+const gear=new T.Mesh(new T.PlaneGeometry(.75,.28),new T.MeshBasicMaterial({map:go2.t,transparent:true}));gear.position.set(.2,.46,1.1);gear.userData=['S:gear',0];scene.add(gear);
+const acts=()=>bm.concat([gear],sOpen?sbt:[]);
+const rt=new T.WebGLRenderTarget(512,512,{minFilter:T.LinearFilter,magFilter:T.LinearFilter}),pu={t:{value:rt.texture},k:{value:0},vg:{value:0},br:{value:1}};
+const pq=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:pu,depthTest:false,depthWrite:false,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.0,1.0);}',fragmentShader:'varying vec2 u;uniform sampler2D t;uniform float k,vg,br;void main(){vec2 c=u*2.0-1.0;float r2=dot(c,c);vec2 q=(c*(1.0+k*r2))*0.5+0.5;vec3 col=texture2D(t,q).rgb;if(q.x<0.0||q.x>1.0||q.y<0.0||q.y>1.0)col=vec3(0.0);float v=1.0-vg*smoothstep(0.35,1.3,length(c));gl_FragColor=vec4(col*br*v,1.0);}'}));pq.frustumCulled=false;
+const pscene=new T.Scene();pscene.add(pq);const pcam=new T.OrthographicCamera(-1,1,1,-1,0,1);let noPost=false;
+function newTarget(){do{Lt=Math.round(14+Math.random()*22)/20}while(Math.abs(Lt-L)<.5);hit=false;sync()}
+function sync(){H=clamp(Math.round(H*2)/2,1,5);y=clamp(Math.round(y*2)/2,1,10);v=y;Tf=H;const S=v*Tf;L=S/20;
+tank.visible=ed.visible=water.visible=hole.visible=false;land.position.set(.6+L,.012,0);tg.position.set(.6+Lt,.01,0);tgd.position.set(.6+Lt,.011,0);
+$('#vrH').value=H;$('#vrY').value=y;$('#vH').textContent=H.toFixed(1);$('#vY').textContent=y.toFixed(1);
+$('#vri').innerHTML='s = v·t = '+v.toFixed(1)+' · '+H.toFixed(1)+' = <b>'+S.toFixed(1)+' m</b> · 🎯 nishon: <b>'+(Lt*20).toFixed(0)+' m</b>';
+const x=info.x;x.clearRect(0,0,512,200);x.fillStyle='rgba(8,25,45,.78)';x.fillRect(0,0,512,200);x.fillStyle='#fff';x.font='bold 36px sans-serif';x.textAlign='left';x.fillText('t='+H.toFixed(1)+' s   v='+v.toFixed(1)+' m/s',20,55);x.fillText('s = v·t = '+S.toFixed(1)+' m',20,110);x.fillStyle='#ff9a9a';x.fillText('🎯 nishon: '+(Lt*20).toFixed(0)+' m',20,168);info.t.needsUpdate=true;
+if(!hit&&Math.abs(L-Lt)<.03){hit=true;addStar();toast('🎯 Nishonga tegdi! +1 ⭐');setTimeout(newTarget,1600)}}
+const act=b=>{const k=b[0];if(typeof k=='string'&&k.slice(0,2)=='S:'){const n=k.slice(2);if(n=='gear'){sOpen=!sOpen;spm.visible=sOpen;sbt.forEach(m=>m.visible=sOpen);return}const sb=b[2];VRS[n]=clamp(Math.round((VRS[n]+b[1])*10)/10,sb[3],sb[4]);LS.s('vrs',VRS);vrUi();return}if(b[1]=='H')H+=b[2];else y+=b[2];sync()};window.vrAct=act;
+$('#vrH').oninput=e=>{H=+e.target.value;sync()};$('#vrY').oninput=e=>{y=+e.target.value;sync()};$('#vrt').onclick=newTarget;
+let dn=null;cv.addEventListener('pointerdown',e=>{dn={x:e.clientX,y:e.clientY,m:0};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener('pointermove',e=>{if(!dn)return;const dx=e.clientX-dn.x,dy=e.clientY-dn.y;dn.m+=Math.abs(dx)+Math.abs(dy);dn.x=e.clientX;dn.y=e.clientY;if(!gyro){yaw-=dx*.005;pitch=clamp(pitch-dy*.005,-1.2,1.2)}});
+cv.addEventListener('pointerup',e=>{if(dn&&dn.m<8&&!vrSt){const r=cv.getBoundingClientRect();rc.setFromCamera(new T.Vector2((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1),cam);const h=rc.intersectObjects(acts())[0];if(h)act(h.object.userData)}dn=null});
+const zee=new T.Vector3(0,0,1),q0=new T.Quaternion(),q1=new T.Quaternion(-Math.sqrt(.5),0,0,Math.sqrt(.5)),eu=new T.Euler(),dg=T.MathUtils.degToRad,gz={b:null,t:0};
+const onO=e=>{if(e.alpha==null)return;gyro=true;if(a0==null)a0=e.alpha;go=e};
+window.vrEnter=async()=>{try{if(window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission){if(await DeviceOrientationEvent.requestPermission()!='granted')throw 0}}catch(e){toast('Giroskopga ruxsat berilmadi — barmoq bilan buring')}
+addEventListener('deviceorientation',onO);a0=null;vrSt=true;wrap.classList.add('vrfs');try{await wrap.requestFullscreen()}catch(e){}try{await screen.orientation.lock('landscape')}catch(e){}W=0;toast('🥽 Telefonni VR ko\'zoynakka joylang. Tugmalarga 1 soniya tikiling.')};
+window.vrExit=()=>{vrSt=false;removeEventListener('deviceorientation',onO);gyro=false;go=null;wrap.classList.remove('vrfs');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});try{screen.orientation.unlock()}catch(e){}W=0};
+document.addEventListener('fullscreenchange',()=>{if(vrSt&&!document.fullscreenElement)vrExit()});
+$('#vrv').onclick=()=>vrEnter();$('#vrx').onclick=()=>vrExit();
+let last=performance.now();
+function loop(tk){if(tk!=vrLt||!vrRun)return;requestAnimationFrame(()=>loop(tk));const now=performance.now(),dt=Math.min(.1,(now-last)/1000);last=now;if(!wrap.offsetParent&&!vrSt)return;
+const w=wrap.clientWidth,h=wrap.clientHeight;if(w!=W||h!=Hh){W=w;Hh=h;ren.setSize(w,h,false);cam.aspect=(vrSt?w/2:w)/h;cam.updateProjectionMatrix()}
+if(gyro&&go){const o=screen.orientation?screen.orientation.angle:(window.orientation||0);eu.set(dg(go.beta),dg(go.alpha-a0),-dg(go.gamma),'YXZ');cam.quaternion.setFromEuler(eu);cam.quaternion.multiply(q1);cam.quaternion.multiply(q0.setFromAxisAngle(zee,-dg(o)))}else cam.rotation.set(pitch,yaw,0,'YXZ');
+const cyc=(now/1000)%(H+1.2),pos=y*Math.min(cyc,H)/20;car.position.set(.6+pos,.2,0);for(let i=0;i<N;i++){pa[i*3]=.6+pos*i/N;pa[i*3+1]=.03;pa[i*3+2]=0}pg.attributes.position.needsUpdate=true;
+ret.visible=vrSt&&!!VRS.ret;
+if(vrSt){cam.updateMatrixWorld(true);rc.setFromCamera(new T.Vector2(0,0),cam);const hh=rc.intersectObjects(acts())[0],b=hh?hh.object:null;if(b!==gz.b){if(gz.b)gz.b.scale.setScalar(1);gz.b=b;gz.t=0}if(b){gz.t+=dt;b.scale.setScalar(1+.3*gz.t/VRS.gz);if(gz.t>VRS.gz){gz.t=0;act(b.userData)}}}
+const direct=()=>{if(vrSt){ren.setScissorTest(true);for(const sd of[-1,1]){const x0=sd<0?0:W/2;ren.setViewport(x0,0,W/2,Hh);ren.setScissor(x0,0,W/2,Hh);cam.translateX(sd*VRS.ipd/2000);ren.render(scene,cam);cam.translateX(-sd*VRS.ipd/2000)}ren.setScissorTest(false)}else{ren.setViewport(0,0,W,Hh);ren.render(scene,cam)}};
+cam.fov=VRS.fov;
+if(noPost){cam.aspect=(vrSt?W/2:W)/Hh;cam.updateProjectionMatrix();direct()}else try{
+const pr=ren.getPixelRatio();let ew=W,eh=Hh;if(vrSt){const lim=2.4*Math.hypot(W,Hh)/VRS.inch;ew=Math.min(W/2,lim);eh=Math.min(Hh,lim)}
+cam.aspect=ew/eh;cam.updateProjectionMatrix();const rw=Math.max(2,Math.round(ew*pr)),rh=Math.max(2,Math.round(eh*pr));if(rt.width!=rw||rt.height!=rh)rt.setSize(rw,rh);
+pu.k.value=vrSt?VRS.k/200:0;pu.vg.value=VRS.vg/100;pu.br.value=VRS.br/100;
+ren.setRenderTarget(null);ren.setScissorTest(false);ren.setClearColor(0x000000,1);ren.clear();
+for(const sd of(vrSt?[-1,1]:[0])){ren.setRenderTarget(rt);cam.translateX(sd*VRS.ipd/2000);ren.render(scene,cam);cam.translateX(-sd*VRS.ipd/2000);ren.setRenderTarget(null);
+const x0=vrSt?(sd<0?W/4:W*3/4)-ew/2:0,y0=(Hh-eh)/2;ren.setViewport(x0,y0,ew,eh);ren.setScissor(x0,y0,ew,eh);ren.setScissorTest(true);ren.render(pscene,pcam);ren.setScissorTest(false)}
+}catch(e){noPost=true;ren.setRenderTarget(null);ren.setScissorTest(false)}}
+vrI={loop};sync();window.vrDraw()}
+
+/* ---------- 👤 SHAXSIY KABINET ---------- */
+const AV=['🧑‍🎓','👩‍🎓','👨‍🎓','🧑‍🔬','👩‍🔬','👨‍🔬','🧑‍🚀','👩‍🚀','🦸','🧙','🥷','🤖','👽','😀','😎','🤓','🥳','😺','🦊','🐼','🐯','🦁','🐨','🐸','🐵','🦉','🦅','🐬','🐳','🦋','🐢','🦄','🚀','⚡','🌊','🔬','🌟','🔥','🌈','⚽','🎯','🎨','🎸','🏆','💎','🍀','🌻','🌍'],PF={g:()=>LS.g('pfs',{}),s:v=>LS.s('pfs',v)};let kNew=0,kav=AV[0];
+const tdy=()=>new Date().toISOString().slice(0,10);
+const tabBtn=t=>[...$('#nv').children].find(b=>b.textContent.includes(t));
+function hdrP(){} function touchP(){if(!pname)return;const P=PF.g(),o=P[pname]||(P[pname]={av:'🧑‍🎓',cls:'',sch:'',cr:tdy(),days:[]});if(!o.days.includes(tdy()))o.days.push(tdy());PF.s(P);hdrP()}
+function streak(d){const S=new Set(d),t=new Date();if(!S.has(tdy()))t.setDate(t.getDate()-1);let n=0;while(S.has(t.toISOString().slice(0,10))){n++;t.setDate(t.getDate()-1)}return n}
+function saveGB(){if(!pname)return;const g=LS.g('gb',{});g[pname]=best.slice();LS.s('gb',g)}
+function loadGB(){const a=(LS.g('gb',{})[pname])||[];for(let i=0;i<best.length;i++)best[i]=a[i]||0;grid()}
+function useP(n){pname=n;LS.s('pn',n);const r=LS.g('rt',{})[n]||{s:0,t:0};stars=r.s;window._tst=r.t;LS.s('stars',stars);$('#st').textContent=stars;const i=lvl(stars);$('#lv').textContent=i>=0?LV[i][1]+' '+LV[i][2]:'';loadGB();touchP();saveR()}
+const VIL=["Qoraqalpog'iston Respublikasi","Andijon viloyati","Buxoro viloyati","Farg'ona viloyati","Jizzax viloyati","Xorazm viloyati","Namangan viloyati","Navoiy viloyati","Qashqadaryo viloyati","Samarqand viloyati","Sirdaryo viloyati","Surxondaryo viloyati","Toshkent viloyati","Toshkent shahri"];
+const vsel=v=>'<select id="kv" style="max-width:240px"><option value="">Viloyat…</option>'+VIL.map(x=>'<option'+(x==v?' selected':'')+'>'+x+'</option>').join('')+'</select>';
+const xin=(id,ph,v,ml)=>'<input type="text" id="'+id+'" placeholder="'+ph+'" maxlength="'+ml+'" value="'+esc(v||'')+'">';
+let kOpen='';
+const kparse=v=>{const m=String(v||'').replace(/[,;]/g,' ').match(/(-?\d+(?:\.\d+)?)\s+(-?\d+(?:\.\d+)?)/);return m&&Math.abs(+m[1])<=90&&Math.abs(+m[2])<=180?{lat:+m[1],lng:+m[2]}:null};
+function kget(){const v=($('#kcd').value||'').trim();if(!v)return null;const p=kparse(v);if(!p)toast("Koordinata noto'g'ri. Misol: 41.2995, 69.2401");return p}
+const locb=o=>'<p>'+xin('ka',"Maktab manzili (ko'cha, uy)",o&&o.adr,60)+'</p><p><input type="text" id="kcd" placeholder="Koordinata: 41.2995, 69.2401" maxlength="30" style="max-width:260px;width:100%" value="'+(o&&o.loc?o.loc.lat+', '+o.loc.lng:'')+'"></p><small>Koordinatani qo\'lda kiriting: avval kenglik, keyin uzunlik (masalan, 41.2995, 69.2401).</small>';
+function renderK0(){touchP();const P=PF.g(),names=Object.keys(P),o=pname&&P[pname],r=LS.g('rt',{})[pname]||{s:0,t:0},cd=LS.g('cd',{});
+const av=(cur)=>'<div class="row" id="kav">'+AV.map(a=>'<button type="button" data-a="'+a+'" style="font-size:26px;padding:4px 10px'+(a==cur?';outline:3px solid var(--ac)':'')+'">'+a+'</button>').join('')+'</div>';
+const hd='<div class="hd"><span class="nb">'+(o?o.av:'👤')+'</span><h2>Shaxsiy kabinet</h2></div>';
+if(!o||kNew){kav=kNew?kav:AV[0];$('#kab').innerHTML=hd+'<h3>'+(kNew?'➕ Yangi profil':'Profil yarating')+'</h3><p><small>Natijalaringiz, yulduzlaringiz va sertifikatlaringiz shu profilga yoziladi (shu qurilmada saqlanadi).</small></p>'+av(kav)+'<p><input type="text" id="kn" placeholder="Ism-familiya" maxlength="20" style="max-width:260px;width:100%"></p><p><input type="text" id="kc" placeholder="Sinf (masalan, 10-A)" maxlength="10"> <input type="text" id="ks" placeholder="Maktab" maxlength="30"></p><p>'+vsel('')+' '+xin('kt','Tuman yoki shahar','',30)+'</p><p>'+xin('ku','Ustozingiz ism-familiyasi','',40)+'</p>'+locb(null)+'<div class="row" style="margin-top:10px"><button class="p" id="kok">✅ Yaratish</button>'+(kNew&&o?'<button id="kcn">Bekor</button>':'')+'</div><p class="fb" id="kfb"></p>';
+$('#kav').onclick=e=>{const b=e.target.closest('button');if(b){kav=b.dataset.a;[...$('#kav').children].forEach(x=>x.style.outline=x==b?'3px solid var(--ac)':'')}};
+$('#kok').onclick=()=>{const n=$('#kn').value.trim().slice(0,20);if(!n){$('#kfb').textContent='Ismni kiriting';return}const P2=PF.g();if(P2[n]){$('#kfb').textContent='Bunday profil bor — ro\'yxatdan tanlang';return}P2[n]={av:kav,cls:$('#kc').value.trim(),sch:$('#ks').value.trim(),vil:$('#kv').value,tum:$('#kt').value.trim(),ust:$('#ku').value.trim(),adr:$('#ka').value.trim(),loc:kget(),cr:tdy(),days:[]};PF.s(P2);kNew=0;useP(n);renderK()};if($('#kcn'))$('#kcn').onclick=()=>{kNew=0;renderK()};return}
+const gb=best.filter(x=>x>0).length,st=streak(o.days),nc=Object.keys(cd).length;
+const nb=(a,b)=>'<div class="lc" style="flex-direction:column;text-align:center;margin:0;gap:2px"><b style="font-size:26px">'+b+'</b><small>'+a+'</small></div>';
+const BD=[['🌱','Birinchi qadam',stars>=1],['📘','15 ⭐',stars>=15],['🎓','30 ⭐',stars>=30],['🏅','50 ⭐',stars>=50],['📝','Test 80%+',r.t>=Math.ceil(Q.length*.8)],['💯','Test 100%',r.t>=Q.length],['🎮',"O'yin 5/5",best.some(x=>x==5)],['🧭',"Barcha o'yinlar",gb>=Gm.length],['🔥','3 kun ketma-ket',st>=3]];
+$('#kab').innerHTML=hd+'<div class="lc"><button type="button" id="kbig" title="Avatarni o\'zgartirish" style="font-size:54px;position:relative;padding:4px 12px;border-radius:50%;line-height:1.2">'+o.av+'<span style="position:absolute;right:-4px;bottom:-4px;font-size:15px;background:var(--ac);color:#fff;border-radius:50%;width:26px;height:26px;display:grid;place-items:center">✏️</span></button><div style="flex:1"><b style="font-size:22px">'+esc(pname)+'</b><br><small>'+esc([o.cls,o.sch].filter(Boolean).join(' · ')||'Sinf va maktab ko\'rsatilmagan')+'</small><br><small>📍 '+esc([o.vil,o.tum].filter(Boolean).join(', ')||'Hudud ko\'rsatilmagan')+'</small><br><small>👩‍🏫 Ustoz: '+esc(o.ust||'ko\'rsatilmagan')+'</small><br><small>🏫 '+esc(o.adr||'Maktab manzili ko\'rsatilmagan')+(o.loc?' · 📍 '+o.loc.lat+', '+o.loc.lng:'')+'</small><br><small>Ro\'yxatdan o\'tgan: '+o.cr+'</small><br><small>👆 Avatarni bosib o\'zgartiring</small></div></div><div id="kpick" hidden class="lc" style="flex-direction:column;align-items:stretch"><b>Avatarni tanlang:</b>'+av(o.av)+'</div>'+
+'<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(130px,1fr))">'+nb('Yulduzlar','⭐ '+stars)+nb('Test (eng yaxshi)','📝 '+r.t+'/'+Q.length)+nb("O'yinlar",'🎮 '+gb+'/'+Gm.length)+nb('Ketma-ket kun','🔥 '+st)+nb('Faol kunlar','📅 '+o.days.length)+'</div>'+
+'<div class="grid" id="ktl" style="grid-template-columns:repeat(auto-fill,minmax(105px,1fr));margin:12px 0">'+[['lv','🎖','Daraja'],['yt','🏆','Yutuqlar'],['oy','🎮',"O'yinlar"],['rt','📊','Reyting'],['st','⚙️','Sozlamalar']].map(t=>'<button type="button" class="gc'+(kOpen==t[0]?' on':'')+'" data-k="'+t[0]+'" style="text-align:center;min-height:0;padding:10px"><span style="font-size:28px">'+t[1]+'</span><br><b>'+t[2]+'</b></button>').join('')+'</div><div class="kp" data-p="lv"'+(kOpen=='lv'?'':' hidden')+'>'+card()+'</div><div class="kp" data-p="yt"'+(kOpen=='yt'?'':' hidden')+'><h3>🏆 Yutuqlar ('+BD.filter(b=>b[2]).length+'/'+BD.length+')</h3><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(120px,1fr))">'+BD.map(b=>'<div class="lc" style="flex-direction:column;text-align:center;margin:0;'+(b[2]?'':'opacity:.4;filter:grayscale(1)')+'"><span style="font-size:32px">'+b[0]+'</span><small>'+b[1]+'</small></div>').join('')+'</div>'+
+'</div><div class="kp" data-p="oy"'+(kOpen=='oy'?'':' hidden')+'><h3>🎮 O\'yinlar bo\'yicha</h3>'+Gm.map((g,i)=>'<div class="rr"><b>'+esc(g[0])+'</b><span>'+('⭐'.repeat(best[i])||'—')+'</span></div>').join('')+
+'</div><div class="kp" data-p="st"'+(kOpen=='st'?'':' hidden')+'><h3>⚙️ Profil sozlamalari</h3><p><input type="text" id="kc" placeholder="Sinf" maxlength="10" value="'+esc(o.cls)+'"> <input type="text" id="ks" placeholder="Maktab" maxlength="30" value="'+esc(o.sch)+'"></p><p>'+vsel(o.vil)+' '+xin('kt','Tuman yoki shahar',o.tum,30)+'</p><p>'+xin('ku','Ustozingiz ism-familiyasi',o.ust,40)+'</p>'+locb(o)+
+'<div class="row"><button class="p" id="ksv">💾 Saqlash</button><button id="knw">➕ Yangi profil</button>'+''+'<button id="kdl" style="border-color:var(--no)">🗑 O\'chirish</button></div></div>';
+$('#ktl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;if(k=='cf')return tabBtn('Sertifikat').click();if(k=='rt')return tabBtn('Reyting').click();kOpen=kOpen==k?'':k;document.querySelectorAll('#kab .kp').forEach(p=>p.hidden=p.dataset.p!=kOpen);[...$('#ktl').children].forEach(x=>x.classList.toggle('on',x.dataset.k==kOpen))};$('#kbig').onclick=()=>{$('#kpick').hidden=!$('#kpick').hidden};$('#kav').onclick=e=>{const b=e.target.closest('button');if(!b)return;const P2=PF.g();P2[pname].av=b.dataset.a;PF.s(P2);hdrP();toast('Avatar o\'zgartirildi ✅');renderK()};
+$('#ksv').onclick=()=>{const P2=PF.g();P2[pname]=Object.assign(P2[pname],{av:o.av,cls:$('#kc').value.trim(),sch:$('#ks').value.trim(),vil:$('#kv').value,tum:$('#kt').value.trim(),ust:$('#ku').value.trim(),adr:$('#ka').value.trim(),loc:kget()});PF.s(P2);hdrP();toast('Saqlandi ✅');renderK()};
+$('#knw').onclick=()=>{kNew=1;renderK()};
+if($('#ksw'))$('#ksw').onchange=e=>{useP(e.target.value);renderK()};
+$('#kdl').onclick=()=>{if(!confirm('«'+pname+'» profili va uning natijalari o\'chirilsinmi?'))return;const P2=PF.g(),rt2=LS.g('rt',{}),g2=LS.g('gb',{});delete P2[pname];delete rt2[pname];delete g2[pname];PF.s(P2);LS.s('rt',rt2);LS.s('gb',g2);const rest=Object.keys(P2)[0];if(rest)useP(rest);else{pname='';LS.s('pn','');stars=0;LS.s('stars',0);window._tst=0;$('#st').textContent=0;$('#lv').textContent='';loadGB();hdrP()}renderK()}}
+
+
+/* ---------- 🗂 KUTUBXONA ---------- */
+const LCAT=['Darslik','Taqdimot','Video','Test / mashq','Laboratoriya','Boshqa'],LMAX=30*1024*1024,LOK=/^(image\/(png|jpeg|gif|webp|svg\+xml)|application\/pdf|video\/(mp4|webm)|audio\/(mpeg|mp4|ogg|wav|webm)|text\/plain)$/;
+const LB=[
+['📐','Formulalar jadvali',['v = s/t — o\'rtacha tezlik','s = v·t — tekis harakatda yo\'l','x = x₀ + v·t — tekis harakat koordinatasi','s = πR — yarim aylanada yo\'l','|Δr| = 2R — yarim aylanada ko\'chish','v = (s₁+s₂)/(t₁+t₂) — o\'rtacha tezlik','v = v₁ ± v₂ — tezliklarni qo\'shish (Galiley)','1 m/s = 3,6 km/soat']],
+['📏','Kattaliklar va birliklar (SI)',['s — yo\'l, m','Δr — ko\'chish, m','x — koordinata, m','t — vaqt, s','v — tezlik, m/s','1 km = 1000 m, 1 soat = 3600 s','1 km/soat ≈ 0,278 m/s']],
+['📖','Qisqacha lug\'at',['Mexanika — jismlar harakati va o\'zaro ta\'sirini o\'rganuvchi bo\'lim','Kinematika — harakatni sabablarsiz tasvirlovchi bo\'lim','Mexanik harakat — jism vaziyatining vaqt o\'tishi bilan o\'zgarishi','Moddiy nuqta — o\'lchamlari e\'tiborsiz bo\'lgan jism modeli','Sanoq jismi — harakat unga nisbatan qaraladigan jism','Sanoq sistemasi — sanoq jismi, koordinatalar va soat','Trayektoriya — jism harakat davomida chizgan chiziq','Yo\'l — trayektoriya uzunligi (skalyar)','Ko\'chish — boshlang\'ich nuqtadan oxirgisiga yo\'nalgan kesma (vektor)','Tekis harakat — tezlik o\'zgarmas bo\'lgan harakat','Harakat nisbiyligi — tezlik va trayektoriyaning sanoq sistemasiga bog\'liqligi']],
+['🧑‍🔬','Olimlar',['Aristotel (m.av. IV asr) — harakat haqidagi dastlabki qarashlar','Galiley (1632–1638) — harakat nisbiyligi, tajribaviy mexanika','Nyuton (1687) — «Tabiiy falsafaning matematik asoslari»','Eynshteyn (1905) — nisbiylik nazariyasi','Gagarin (1961) — insonning birinchi kosmik parvozi','Al-Xorazmiy va Beruniy — Sharqda aniq fanlar va astronomiya rivoji']]];
+let ldb=null,lCat='',lQ='',lItems=[],lUrl=null;
+const ldbOpen=()=>ldb||(ldb=new Promise((ok,no)=>{try{const r=indexedDB.open('mexanik_harakat_kutubxona',2);r.onupgradeneeded=()=>{const d=r.result;if(!d.objectStoreNames.contains('it'))d.createObjectStore('it',{keyPath:'id',autoIncrement:true});if(!d.objectStoreNames.contains('hm'))d.createObjectStore('hm',{keyPath:'id',autoIncrement:true});if(!d.objectStoreNames.contains('hc'))d.createObjectStore('hc',{keyPath:'id'})};r.onsuccess=()=>ok(r.result);r.onerror=()=>{ldb=null;no(r.error)}}catch(e){ldb=null;no(e)}}));
+const lTx=async(m,fn)=>{const d=await ldbOpen();return new Promise((ok,no)=>{const t=d.transaction('it',m),r=fn(t.objectStore('it'));t.oncomplete=()=>ok(r&&r.result);t.onerror=t.onabort=()=>no(t.error)})};
+const lfmt=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(0)+' KB':(b/1048576).toFixed(1)+' MB';
+const lcan=it=>!it.by||it.by==pname;
+const lic=it=>{if(it.k=='link')return '🔗';if(it.k=='note')return '📝';const m=it.m||'',n=(it.n||'').toLowerCase();return /^image/.test(m)?'🖼':/pdf/.test(m)?'📕':/^video/.test(m)?'🎬':/^audio/.test(m)?'🎧':/\.(pptx?|odp)$/.test(n)?'📊':/\.(docx?|odt|rtf)$/.test(n)?'📄':/\.(xlsx?|csv|ods)$/.test(n)?'📈':/\.(zip|rar|7z)$/.test(n)?'🗜':'📎'};
+function lcard(it){const meta=[it.c,it.k=='file'?lfmt(it.z||0):'',it.by?'👤 '+it.by:'',new Date(it.ts).toISOString().slice(0,10)].filter(Boolean).map(esc).join(' · ');
+const body=it.k=='note'?'<div style="white-space:pre-wrap;margin:8px 0">'+esc(it.d)+'</div>':(it.d?'<p style="margin:8px 0;white-space:pre-wrap">'+esc(it.d)+'</p>':''),
+b=(a,t)=>'<button data-a="'+a+'" data-id="'+it.id+'">'+t+'</button>';
+let act='';if(it.k=='file')act=(LOK.test(it.m||'')?b('lv','👁 Ko\'rish'):'')+b('ld','⬇ Yuklab olish');else if(it.k=='link')act='<a class="b" href="'+esc(it.u)+'" target="_blank" rel="noopener noreferrer">🔗 Ochish</a>';
+if(lcan(it))act+=b('le','✏️')+b('lx','🗑');
+return '<div class="epc"><div class="row"><span style="font-size:30px">'+lic(it)+'</span><div style="flex:1;min-width:0"><b>'+esc(it.t)+'</b><br><small>'+meta+'</small></div></div>'+body+'<div class="row">'+act+'</div></div>'}
+function lList(){const q=lQ.trim().toLowerCase(),L=lItems.filter(it=>(!lCat||it.c==lCat)&&(!q||(it.t+' '+(it.d||'')+' '+(it.n||'')+' '+it.c).toLowerCase().includes(q))).sort((a,b)=>b.ts-a.ts);
+$('#lls').innerHTML=L.length?L.map(lcard).join(''):'<p>'+(lItems.length?'Hech narsa topilmadi 😕':'Kutubxona hozircha bo\'sh. «➕ Material qo\'shish» tugmasi bilan fayl, havola yoki matn qo\'shing.')+'</p>';
+$('#lch').innerHTML=['Hammasi'].concat(LCAT).map(c=>'<button type="button" data-c="'+(c=='Hammasi'?'':esc(c))+'" class="'+((c=='Hammasi'?'':c)==lCat?'on':'')+'">'+esc(c)+(c=='Hammasi'?' ('+lItems.length+')':'')+'</button>').join('')}
+async function lRefresh(){try{lItems=await lAll()}catch(e){lItems=[]}lList();lStor()}
+const lAll=()=>lTx('readonly',s=>s.getAll()),lPut=it=>lTx('readwrite',s=>s.put(it)),lGet=id=>lTx('readonly',s=>s.get(id)),lDel=id=>lTx('readwrite',s=>s.delete(id));
+async function lStor(){const e=$('#lst');if(!e)return;try{const o=await navigator.storage.estimate();e.textContent='💾 Brauzer xotirasi: '+lfmt(o.usage||0)+(o.quota?' / '+lfmt(o.quota):'')}catch(x){e.textContent=''}}
+function lClose(){if(lUrl){URL.revokeObjectURL(lUrl);lUrl=null}if($('#lpv'))$('#lpv').innerHTML=''}
+async function lView(id){const it=await lGet(id);if(!it||!it.f)return;lClose();lUrl=URL.createObjectURL(it.f);const m=it.m||'';let v='';
+if(/^image/.test(m))v='<img src="'+lUrl+'" alt="'+esc(it.t)+'" style="max-width:100%;border-radius:10px">';else if(m=='application/pdf')v='<iframe src="'+lUrl+'" title="'+esc(it.t)+'" style="width:100%;height:70vh;border:1px solid var(--bd);border-radius:10px"></iframe><p><small>PDF ko\'rinmasa, «Yuklab olish» tugmasidan foydalaning.</small></p>';else if(/^video/.test(m))v='<video controls src="'+lUrl+'" style="width:100%;max-width:800px;border-radius:10px"></video>';else if(/^audio/.test(m))v='<audio controls src="'+lUrl+'" style="width:100%"></audio>';
+else{const t=await it.f.text();v='<pre style="white-space:pre-wrap;max-height:60vh;overflow:auto">'+esc(t.slice(0,30000))+'</pre>'}
+$('#lpv').innerHTML='<div class="epc"><div class="row"><b style="flex:1">'+esc(it.t)+'</b><button data-a="ld" data-id="'+id+'">⬇ Yuklab olish</button><button id="lpc">✕ Yopish</button></div>'+v+'</div>';$('#lpc').onclick=lClose;$('#lpv').scrollIntoView({behavior:'smooth'})}
+async function lDown(id){const it=await lGet(id);if(!it||!it.f)return;const u=URL.createObjectURL(it.f),a=document.createElement('a');a.href=u;a.download=it.n||it.t;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+function lForm(it){const n=!it,k=it?it.k:'file';
+$('#lfm').innerHTML='<div class="epc"><b>'+(n?'➕ Yangi material':'✏️ Tahrirlash')+'</b>'+(n?'<p><select id="lk"><option value="file">📎 Fayl</option><option value="link">🔗 Havola</option><option value="note">📝 Matn / ma\'lumot</option></select></p>':'')+'<input type="text" id="lt" maxlength="80" placeholder="Sarlavha" value="'+esc(it?it.t:'')+'"><p><select id="lc">'+LCAT.map(c=>'<option'+((it?it.c:'')==c?' selected':'')+'>'+c+'</option>').join('')+'</select></p><div id="lx"></div><div class="row"><button class="p" id="lsv">💾 Saqlash</button><button id="lcn">Bekor</button></div><p class="fb" id="lfb"></p></div>';
+const fx=()=>{const kk=n?$('#lk').value:k,ta=(ph,h)=>'<textarea id="ld" style="min-height:'+h+'px" placeholder="'+ph+'">'+esc(it?it.d||'':'')+'</textarea>';
+$('#lx').innerHTML=kk=='file'?(n?'<p><input type="file" id="lf"><br><small>Eng ko\'pi bilan 30 MB. Fayl shu qurilma brauzerida saqlanadi.</small></p>':'<p><small>Fayl: '+esc(it.n)+'</small></p>')+ta('Qisqa izoh (ixtiyoriy)',80):kk=='link'?'<input type="text" id="lu" placeholder="https://…" value="'+esc(it?it.u||'':'')+'">'+ta('Qisqa izoh (ixtiyoriy)',80):ta('Matn yoki ma\'lumot',160)};
+fx();if(n)$('#lk').onchange=fx;$('#lcn').onclick=()=>{$('#lfm').innerHTML=''};
+$('#lsv').onclick=async()=>{const f=$('#lfb'),kk=n?$('#lk').value:k,t=$('#lt').value.trim();if(!t){f.textContent='Sarlavhani yozing';return}
+const o=it?Object.assign({},it):{k:kk,by:pname||'',n:'',z:0,ts:Date.now()};o.t=t;o.c=$('#lc').value;o.d=$('#ld').value.trim();
+if(kk=='link'){const u=$('#lu').value.trim();if(!/^https?:\/\/\S+$/i.test(u)){f.textContent='Havola http:// yoki https:// bilan boshlansin';return}o.u=u}
+if(kk=='note'&&!o.d){f.textContent='Matnni yozing';return}
+if(kk=='file'&&n){const fl=$('#lf').files[0];if(!fl){f.textContent='Fayl tanlang';return}if(fl.size>LMAX){f.textContent='Fayl 30 MB dan katta';return}const mt=LOK.test(fl.type)?fl.type:'application/octet-stream';o.f=new Blob([fl],{type:mt});o.n=fl.name.slice(0,120);o.z=fl.size;o.m=mt}
+try{try{navigator.storage.persist&&navigator.storage.persist()}catch(e){}await lPut(o);$('#lfm').innerHTML='';toast('Saqlandi ✅');lRefresh()}catch(e){f.textContent='Saqlab bo\'lmadi: '+(e&&e.name=='QuotaExceededError'?'brauzer xotirasi to\'lgan':'xotira ishlamadi')}}}
+
+/* ---------- 📚 KITOBLAR JAVONI ---------- */
+const BK=[
+{n:'6-sinf',t:'Tabiiy fanlar',ic:'🌍',fm:'',c1:'#1f7a52',c2:'#0d3f2a'},
+{n:'7-sinf',t:'Fizika',ic:'⚛️',fm:'F = ma',c1:'#2a3bb0',c2:'#0e1860'},
+{n:'8-sinf',t:'Fizika',ic:'⚡',fm:'v = s/t',c1:'#7a2468',c2:'#3d0f35'},
+{n:'9-sinf',t:'Fizika',ic:'🌈',fm:'n = c/v',c1:'#14808a',c2:'#073e45'},
+{n:'10-sinf',t:'Fizika',ic:'🧲',fm:'E = mc²',c1:'#7a3d1c',c2:'#3a1a0a'},
+{n:'11-sinf',t:'Fizika',ic:'🔬',fm:'Eₙ = −13,6/n²',c1:'#22369a',c2:'#0b1555'},
+{n:'11-sinf',t:'Astronomiya',ic:'🪐',fm:'🔭',c1:'#4a2386',c2:'#1d0c42'}];
+let hBk=-1,hUrl=null;
+let hMem=false,hWhy='';const hM={m:[],c:{},n:1};
+const hDb=()=>Promise.race([ldbOpen(),new Promise((_,no)=>setTimeout(()=>no(new Error('vaqt tugadi (brauzer xotirasi javob bermadi)')),4000))]);
+const hTry=(idb,mem)=>hMem?Promise.resolve().then(mem):idb().catch(e=>{hMem=true;hWhy=(e&&(e.message||e.name))||'noma\'lum xato';return mem()});
+const hOS=(st,m,fn)=>hDb().then(d=>new Promise((ok,no)=>{const t=d.transaction(st,m),r=fn(t);t.oncomplete=()=>ok(r&&r.result);t.onerror=t.onabort=()=>no(t.error)}));
+const hList=()=>hTry(()=>hOS('hm','readonly',t=>t.objectStore('hm').getAll()),()=>hM.m.slice());
+const hMeta=id=>hTry(()=>hOS('hm','readonly',t=>t.objectStore('hm').get(id)),()=>hM.m.find(x=>x.id==id));
+const hText=id=>hTry(()=>hOS('hc','readonly',t=>t.objectStore('hc').get(id)).then(r=>r?r.tx:''),()=>hM.c[id]||'');
+const hAdd=(m,tx)=>hTry(()=>hDb().then(d=>new Promise((ok,no)=>{const t=d.transaction(['hm','hc'],'readwrite'),r=t.objectStore('hm').add(m);r.onsuccess=()=>t.objectStore('hc').put({id:r.result,tx});t.oncomplete=()=>ok(r.result);t.onerror=t.onabort=()=>no(t.error)})),()=>{m.id=hM.n++;hM.m.push(m);hM.c[m.id]=tx;return m.id});
+const hPut=m=>hTry(()=>hOS('hm','readwrite',t=>t.objectStore('hm').put(m)),()=>{const i=hM.m.findIndex(x=>x.id==m.id);if(i>=0)hM.m[i]=m});
+const hDel=id=>hTry(()=>hDb().then(d=>new Promise((ok,no)=>{const t=d.transaction(['hm','hc'],'readwrite');t.objectStore('hm').delete(id);t.objectStore('hc').delete(id);t.oncomplete=()=>ok();t.onerror=t.onabort=()=>no(t.error)})),()=>{hM.m=hM.m.filter(x=>x.id!=id);delete hM.c[id]});
+function hFs(on){const v=$('#hv');if(!v)return;v.classList.toggle('hfs',on);const b=$('#hvf');if(b)b.textContent=on?'✕ Kichraytirish':'⛶ To\'liq ekran'}
+function hClose(){const f=$('#hif');if(f){f.src='about:blank';f.remove()}if(hUrl){URL.revokeObjectURL(hUrl);hUrl=null}const v=$('#hv');if(v)v.classList.remove('hfs')}
+document.addEventListener('keydown',e=>{if(e.key=='Escape'&&$('#hv')&&$('#hv').classList.contains('hfs'))hFs(false)});
+async function renderL(){hClose();hBk=-1;const el=$('#lib');let it=[];try{it=await hList()}catch(e){}
+const cnt=BK.map((_,i)=>it.filter(x=>x.bk==i).length),cols=['#6b1f1f','#1f4a3a','#2a3a6b','#6b4a1f','#4a1f5e','#1f5a6b','#7a2a2a','#3a5a2a'];
+let sp='';for(let k=0;k<22;k++){sp+='<i style="width:'+(14+(k*7%13))+'px;height:'+(62+(k*13%38))+'px;background:linear-gradient(90deg,rgba(0,0,0,.3),'+cols[k%cols.length]+' 30%,'+cols[(k+3)%cols.length]+')"></i>'}
+el.innerHTML='<div class="scene"><div class="sc-t"><h2>📚 Elektron kutubxona</h2><small>Kitobni bosing — ichida shu sinfning HTML darslari. Fayllarni o\'zingiz joylaysiz, ular animatsiya va simulyatsiyalari bilan to\'liq ishlaydi.</small></div>'
++'<div class="deco"><span>🧭</span><span>⚗️</span><span>🪴</span><span>📜</span><span>🔭</span></div><div class="plank" style="margin-top:0"></div>'
++'<div class="books">'+BK.map((b,i)=>'<div class="bkc"><button type="button" class="bk" data-i="'+i+'" style="--c1:'+b.c1+';--c2:'+b.c2+'" aria-label="'+b.n+' '+b.t+', '+cnt[i]+' ta fayl">'+(cnt[i]?'<span class="bk-n">'+cnt[i]+' ta</span>':'')+'<span class="bk-in"><small>'+b.n+'</small><b>'+b.t+'</b><i class="ic">'+b.ic+'</i><em>'+b.fm+'</em></span></button></div>').join('')+'</div>'
++'<div class="spines">'+sp+'<span style="font-size:44px;margin-left:10px">🪴</span></div><div class="plank"></div></div>'
++'<p style="margin-top:14px"><button id="lold">📎 Ma\'lumotnoma va boshqa materiallar</button></p>';
+el.onclick=e=>{const b=e.target.closest('.bk');if(b)return openBook(+b.dataset.i);if(e.target.closest('#lold'))renderL0().then(()=>{const x=document.createElement('button');x.textContent='◀ Kitoblar javoniga';x.onclick=renderL;$('#lib').prepend(x)})}}
+async function renderBook(i){hClose();hBk=i;const b=BK[i],el=$('#lib');let it=[];try{it=(await hList()).filter(x=>x.bk==i).sort((a,c)=>c.ts-a.ts)}catch(e){}
+const bt=(a,id,t,c)=>'<button'+(c?' class="'+c+'"':'')+' data-a="'+a+'" data-id="'+id+'">'+t+'</button>';
+el.innerHTML='<div class="hd" style="background:linear-gradient(120deg,'+b.c1+','+b.c2+')"><span class="nb">'+b.ic+'</span><h2>'+b.n+' · '+b.t+'</h2></div>'
++'<div class="row"><button id="hbk">◀ Kitoblar javoni</button><label class="b p" id="hadd" style="position:relative;overflow:hidden;display:inline-flex;align-items:center;min-height:44px">➕ HTML fayl qo\'shish<input type="file" id="hfi" multiple style="position:absolute;top:0;left:0;width:100%;height:100%;opacity:0;font-size:100px;cursor:pointer"></label><button id="hpick">📁 Fayl tanlash (2-usul)</button><button id="hpaste">📋 Kodni qo\'yish</button></div><div id="hdrop" class="epc" style="text-align:center;margin:8px 0"><small>⬇ Yoki HTML faylni shu yerga tashlang</small></div>'
++'<label class="row" style="margin:8px 0;flex-wrap:nowrap;align-items:flex-start"><input type="checkbox" id="htr"><small>Ishonchli fayl: brauzer xotirasi (localStorage) ham ishlasin. Faqat o\'zingiz yozgan fayllar uchun belgilang.</small></label><p id="hmsg" class="fb" aria-live="polite"></p>'
++'<div id="hls">'+(it.length?it.map(x=>'<div class="epc"><div class="row"><span style="font-size:30px">📄</span><div style="flex:1;min-width:0"><b>'+esc(x.t)+'</b><br><small>'+esc(lfmt(x.z||0)+' · '+(x.by?'👤 '+x.by+' · ':'')+new Date(x.ts).toISOString().slice(0,10)+(x.tr?' · ishonchli':''))+'</small></div></div><div class="row">'+bt('ho',x.id,'▶ Ochish','p')+(lcan(x)?bt('hr',x.id,'✏️ Nomi')+bt('hd',x.id,'⬇ Yuklab olish')+bt('hx',x.id,'🗑'):bt('hd',x.id,'⬇ Yuklab olish'))+'</div></div>').join(''):'<div class="epc"><b>Bu kitob hali bo\'sh 📖</b><p>«➕ HTML fayl qo\'shish» tugmasi bilan shu sinf uchun tayyorlagan HTML darslaringizni joylang. Keyin kitoblar javoniga qaytib, kitobni bossangiz — fayl emas, uning ichidagi animatsiya va simulyatsiyalar darhol ochiladi.</p></div>')+'</div><div id="hvw"></div>';
+const msg=t=>{$('#hmsg').textContent=t};if(hMem)msg('⚠️ Brauzer xotirasiga yozib bo\'lmadi ('+hWhy+'). Fayllar faqat shu sahifa ochiq turguncha saqlanadi. Fayl papkadan emas, oddiy brauzerda (Chrome/Safari) ochilganda doimiy saqlanadi.');
+$('#hbk').onclick=renderL;
+$('#hpaste').onclick=()=>{const w=$('#hpw');if(w){w.remove();return}const d=document.createElement('div');d.id='hpw';d.className='epc';d.innerHTML='<b>HTML kodni qo\'yish</b><p><small>Faylni tanlab bo\'lmasa: HTML kodni nusxalab shu yerga joylang.</small></p><input type="text" id="hpt" placeholder="Nomi (masalan: Tezlik simulyatsiyasi)" maxlength="80"><textarea id="hpx" placeholder="<!DOCTYPE html> ..." style="width:100%;min-height:160px;font:13px monospace;margin:6px 0;box-sizing:border-box"></textarea><button class="p" id="hps">💾 Saqlash</button>';$('#hmsg').after(d);$('#hps').onclick=async()=>{const tx=$('#hpx').value,t=($('#hpt').value||'').trim()||'Yangi dars';if(!/<\s*(!doctype|html|head|body|script|div|svg|canvas|style)/i.test(tx)){msg('⚠️ HTML kod topilmadi');return}try{await hAdd({bk:i,t:t.slice(0,80),n:t+'.html',z:new Blob([tx]).size,ts:Date.now(),by:pname||'',tr:$('#htr').checked},tx);toast('✅ Qo\'shildi');renderBook(i)}catch(x){msg('⚠️ Saqlab bo\'lmadi: '+((x&&(x.message||x.name))||'xato'))}}};
+const readT=f=>new Promise((ok,no)=>{try{const r=new FileReader();r.onload=()=>ok(String(r.result||''));r.onerror=()=>no(r.error||new Error('fayl o\'qilmadi'));r.readAsText(f,'utf-8')}catch(e){no(e)}});
+const addFiles=async list=>{const fs=[...(list||[])];if(!fs.length){msg('⚠️ Fayl tanlanmadi');return}let n=0,bad=[];msg('⏳ Qo\'shilmoqda…');
+for(const f of fs){const nm=f.name||'dars.html';if(/\.(jpe?g|png|gif|webp|pdf|mp4|mp3|zip|docx?|pptx?|xlsx?)$/i.test(nm)){bad.push(nm+' (HTML emas)');continue}if(f.size>LMAX){bad.push(nm+' (30 MB dan katta)');continue}
+try{const tx=await readT(f);if(!/<\s*(!doctype|html|head|body|script|div|svg|canvas|style|p|h1|h2)/i.test(tx)){bad.push(nm+' (HTML mazmuni topilmadi)');continue}try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(_){}
+await hAdd({bk:i,t:nm.replace(/\.[a-z0-9]{1,5}$/i,''),n:nm,z:f.size,ts:Date.now(),by:pname||'',tr:$('#htr')?$('#htr').checked:false},tx);n++}catch(x){bad.push(nm+(x&&x.name=='QuotaExceededError'?' (xotira to\'ldi)':' (saqlab bo\'lmadi: '+((x&&(x.message||x.name))||'xato')+')'))}}
+if(n)toast('✅ '+n+' ta fayl qo\'shildi');if(bad.length){msg('⚠️ Qo\'shilmadi: '+bad.join('; '))}else if(n){if(hMem)toast('⚠️ Fayllar faqat shu sahifa ochiq turguncha saqlanadi');return renderBook(i)}};
+$('#hfi').onchange=async e=>{const fs=[...e.target.files];await addFiles(fs);try{e.target.value=''}catch(_){}};
+$('#hpick').onclick=()=>{const x=document.createElement('input');x.type='file';x.multiple=true;x.style.cssText='position:fixed;left:0;top:0;opacity:0;width:1px;height:1px';document.body.append(x);x.onchange=async()=>{const fs=[...x.files];await addFiles(fs);x.remove()};x.click()};
+const dz=$('#hdrop');['dragenter','dragover'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.style.outline='3px dashed var(--ac)'}));['dragleave','drop'].forEach(t=>dz.addEventListener(t,e=>{e.preventDefault();dz.style.outline=''}));dz.addEventListener('drop',e=>addFiles(e.dataTransfer&&e.dataTransfer.files));
+el.onclick=async e=>{const x=e.target.closest('button[data-a]');if(!x)return;const a=x.dataset.a,id=+x.dataset.id,m=await hMeta(id);if(!m)return;
+if(a=='ho')return hOpen(m);
+if(a=='hd'){const u=URL.createObjectURL(new Blob([await hText(id)],{type:'text/html'})),l=document.createElement('a');l.href=u;l.download=m.n||m.t+'.html';document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),3000)}
+if(a=='hr'&&lcan(m)){const t=prompt('Yangi nom:',m.t);if(t&&t.trim()){m.t=t.trim().slice(0,80);await hPut(m);renderBook(i)}}
+if(a=='hx'&&lcan(m)&&confirm('«'+m.t+'» o\'chirilsinmi?')){await hDel(id);toast('O\'chirildi');renderBook(i)}};
+if(!window.indexedDB){$('#hadd').disabled=true;msg('⚠️ Bu brauzerda fayl saqlash (IndexedDB) mavjud emas.')}}
+
+/* kitobni bossak — fayl emas, fayl ichidagi animatsiya/simulyatsiya darhol ochiladi */
+async function openBook(i){let it=[];try{it=(await hList()).filter(x=>x.bk==i).sort((a,c)=>c.ts-a.ts)}catch(e){}
+if(!it.length)return renderBook(i);return playBook(i,it)}
+async function playBook(i,it){hClose();hBk=i;const el=$('#lib'),b=BK[i],last=LS.g('hl'+i,null),m=it.find(x=>x.id==last)||it[0];
+el.innerHTML='<div class="row" style="margin-bottom:6px"><b style="flex:1;min-width:110px">'+b.ic+' '+esc(b.n)+' · '+esc(b.t)+'</b>'
++(it.length>1?'<select id="psel" aria-label="Dars tanlash" style="max-width:100%">'+it.map(x=>'<option value="'+x.id+'"'+(x.id==m.id?' selected':'')+'>'+esc(x.t)+'</option>').join('')+'</select>':'')
++'<button id="pmg">📂 Fayllar / ➕ Qo\'shish</button></div><div id="hvw"></div>';
+$('#pmg').onclick=()=>renderBook(i);
+if($('#psel'))$('#psel').onchange=async e=>{const mm=await hMeta(+e.target.value);if(mm)hOpen(mm,true)};
+el.onclick=null;
+await hOpen(m,true);window.scrollTo(0,0)}
+async function hOpen(m,auto){const tx=await hText(m.id);hClose();LS.s('hl'+hBk,m.id);hUrl=URL.createObjectURL(new Blob([tx],{type:'text/html'}));const b=BK[hBk];
+$('#hvw').innerHTML='<div class="hv" id="hv"><div class="row" style="margin-bottom:8px"><button id="hvx">'+(auto?'◀ Kitoblar javoni':'◀ Kitobga qaytish')+'</button><b style="flex:1;min-width:120px">'+esc(m.t)+'</b><button id="hvr">🔄</button><button class="p" id="hvf">⛶ To\'liq ekran</button></div></div>';
+const f=document.createElement('iframe');f.id='hif';f.title=m.t;f.setAttribute('allow','fullscreen; autoplay; gyroscope; accelerometer; clipboard-write');f.setAttribute('allowfullscreen','');f.setAttribute('sandbox','allow-scripts allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-downloads allow-pointer-lock allow-presentation'+(m.tr?' allow-same-origin':''));f.src=hUrl;$('#hv').append(f);
+$('#hvx').onclick=()=>auto?renderL():renderBook(hBk);$('#hvr').onclick=()=>{f.src='about:blank';setTimeout(()=>f.src=hUrl,50)};$('#hvf').onclick=()=>hFs(!$('#hv').classList.contains('hfs'));
+$('#hv').scrollIntoView({behavior:'smooth',block:'start'})}
+async function renderL0(){const el=$('#lib');
+el.innerHTML='<div class="hd"><span class="nb">🗂</span><h2>Kutubxona</h2></div><p><small>Dars uchun kerakli fayllar, havolalar va ma\'lumotlar shu yerda saqlanadi. Materialni faqat uni qo\'shgan profil egasi o\'zgartira yoki o\'chira oladi (profilsiz qo\'shilganini — istalgan kishi). Fayllar shu qurilma brauzerida saqlanadi.</small></p><div class="row"><input type="search" id="lq" placeholder="🔍 Kutubxonadan qidirish" value="'+esc(lQ)+'"><button class="p" id="lad">➕ Material qo\'shish</button></div><div class="row" id="lch" style="margin:8px 0"></div><div id="lfm"></div><div id="lpv"></div><div id="lls"></div><p><small id="lst"></small></p><h3>📌 Tayyor materiallar</h3><div id="lbi">'+LB.map(b=>'<details class="epc lcd"><summary><b>'+b[0]+' '+esc(b[1])+'</b></summary><ul>'+b[2].map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></details>').join('')+'</div>';
+$('#lq').oninput=e=>{lQ=e.target.value;lList()};$('#lad').onclick=()=>lForm(null);
+$('#lch').onclick=e=>{const b=e.target.closest('button');if(!b)return;lCat=b.dataset.c;lList()};
+$('#lib').onclick=async e=>{const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,id=+b.dataset.id;
+if(a=='lv')lView(id);else if(a=='ld')lDown(id);
+else if(a=='le'){const it=await lGet(id);if(it&&lcan(it)){lForm(it);$('#lfm').scrollIntoView({behavior:'smooth'})}}
+else if(a=='lx'){const it=await lGet(id);if(!it||!lcan(it))return;if(!confirm('«'+it.t+'» o\'chirilsinmi?'))return;await lDel(id);lClose();toast('O\'chirildi');lRefresh()}};
+if(!window.indexedDB){$('#lls').innerHTML='<p>⚠️ Bu brauzerda fayl saqlash (IndexedDB) mavjud emas. Tayyor materiallardan foydalaning.</p>';$('#lad').disabled=true;return}
+lRefresh()}
+
+/* ---------- 🔐 LOGIN VA PAROL ---------- */
+const b2h=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+function c53(str,seed){let h1=0xdeadbeef^seed,h2=0x41c6ce57^seed;for(let i=0;i<str.length;i++){const ch=str.charCodeAt(i);h1=Math.imul(h1^ch,2654435761);h2=Math.imul(h2^ch,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(h2>>>0).toString(16).padStart(8,'0')+(h1>>>0).toString(16).padStart(8,'0')}
+const canP=()=>!!(window.crypto&&crypto.subtle&&window.TextEncoder);
+async function hpw(pw,salt,alg){if(alg=='p'){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);const b=await crypto.subtle.deriveBits({name:'PBKDF2',salt:new TextEncoder().encode(salt),iterations:100000,hash:'SHA-256'},k,256);return 'p:'+b2h(b)}let h=pw+'|'+salt,o='';for(let i=0;i<4;i++){h=c53(h,i+1);o+=h}return 'c:'+o}
+const newSalt=()=>{const a=new Uint8Array(12);crypto.getRandomValues(a);return b2h(a)};
+async function mkPw(o,pw){o.sl=newSalt();o.ph=await hpw(pw,o.sl,canP()?'p':'c')}
+async function vfy(o,pw){if(!o||!o.ph)return false;const al=o.ph[0];if(al=='p'&&!canP())return false;return(await hpw(pw,o.sl,al))==o.ph}
+const chkLogin=(v,P,self)=>{v=String(v||'').trim().toLowerCase();if(!/^[a-z0-9_.]{3,20}$/.test(v))return{err:'Login 3–20 belgi bo\'lsin: lotin harflari, raqam, _ yoki .'};if(Object.keys(P).some(n=>P[n].lg==v&&n!=self))return{err:'❌ Bu login band — boshqasini tanlang'};return{v}};
+const chkPw=(a,b)=>a.length<6?'Parol kamida 6 belgidan iborat bo\'lsin':a!=b?'Parollar mos kelmadi':'';
+let kFail=0,kLock=0;
+function setAuth(n,r){try{sessionStorage.setItem('auth',n)}catch(e){}LS.s('authr',r?n:'')}
+function doLogout(){try{sessionStorage.removeItem('auth')}catch(e){}LS.s('authr','');pname='';LS.s('pn','');stars=0;LS.s('stars',0);window._tst=0;$('#st').textContent=0;$('#lv').textContent='';kNew=0;kOpen='';loadGB();hdrP();renderK()}
+const pin=(id,ph,ac)=>'<p><input type="password" id="'+id+'" placeholder="'+ph+'" autocomplete="'+ac+'" maxlength="64"></p>';
+const khd=ic=>'<div class="hd"><span class="nb">'+ic+'</span><h2>Shaxsiy kabinet</h2></div>';
+function kLogin(){const P=PF.g();if(!Object.keys(P).length){kNew=1;return kCreate()}const old=Object.keys(P).filter(n=>!P[n].ph);
+$('#kab').innerHTML=khd('🔐')+'<h3>Kirish</h3><p><small>Har bir profilning o\'z logini va paroli bor. Natijalaringiz shu profilga yoziladi.</small></p><p><input type="text" id="kli" placeholder="Login" autocomplete="username" autocapitalize="none" maxlength="20" style="max-width:260px;width:100%"></p>'+pin('klp','Parol','current-password')+'<p><label><input type="checkbox" id="klr"> Shu qurilmada eslab qolish</label></p><div class="row"><button class="p" id="klk">🔓 Kirish</button><button id="kln">➕ Yangi profil yaratish</button></div><p class="fb" id="klf"></p>'+(old.length?'<h3>Eski profillar (parolsiz)</h3><p><small>Profilni oching va «Sozlamalar»da login hamda parol o\'rnating.</small></p><div class="row">'+old.map(n=>'<button type="button" class="ko" data-n="'+esc(n)+'">'+esc((P[n].av||'👤')+' '+n)+'</button>').join('')+'</div>':'');
+const go=async()=>{const f=$('#klf'),lg=$('#kli').value.trim().toLowerCase(),pw=$('#klp').value;
+if(Date.now()<kLock){f.textContent='⏳ Juda ko\'p urinish. '+Math.ceil((kLock-Date.now())/1000)+' soniyadan keyin urining';return}
+const P2=PF.g(),n=Object.keys(P2).find(x=>P2[x].lg&&P2[x].lg==lg),ok=n&&await vfy(P2[n],pw);
+if(!ok){if(++kFail>=5){kLock=Date.now()+30000;kFail=0}f.textContent='❌ Login yoki parol noto\'g\'ri';return}
+kFail=0;setAuth(n,$('#klr').checked);useP(n);toast('Xush kelibsiz, '+n+'! 👋');renderK()};
+$('#klk').onclick=go;[$('#kli'),$('#klp')].forEach(i=>i.onkeydown=e=>{if(e.key=='Enter')go()});
+$('#kln').onclick=()=>{kNew=1;renderK()};
+document.querySelectorAll('#kab .ko').forEach(b=>b.onclick=()=>{useP(b.dataset.n);renderK()})}
+function kCreate(){const P=PF.g(),has=Object.keys(P).length>0;kav=AV[0];
+const av=c=>'<div class="row" id="kav">'+AV.map(a=>'<button type="button" data-a="'+a+'" style="font-size:26px;padding:4px 10px'+(a==c?';outline:3px solid var(--ac)':'')+'">'+a+'</button>').join('')+'</div>';
+$('#kab').innerHTML=khd('👤')+'<h3>➕ Yangi profil</h3><p><small>Login — takrorlanmas (boshqa profilda bo\'lmasligi kerak). Parolni keyin o\'zgartirish mumkin. Ma\'lumotlar shu qurilmada saqlanadi.</small></p>'+av(kav)+'<p><input type="text" id="kn" placeholder="Ism-familiya" maxlength="20" style="max-width:260px;width:100%"></p><p><input type="text" id="kl" placeholder="Login (masalan: ali.2026)" autocomplete="username" autocapitalize="none" maxlength="20" style="max-width:260px;width:100%"></p>'+pin('kp1','Parol (kamida 6 belgi)','new-password')+pin('kp2','Parolni takrorlang','new-password')+'<p><input type="text" id="kc" placeholder="Sinf (masalan, 10-A)" maxlength="10"> <input type="text" id="ks" placeholder="Maktab" maxlength="30"></p><p>'+vsel('')+' '+xin('kt','Tuman yoki shahar','',30)+'</p><p>'+xin('ku','Ustozingiz ism-familiyasi','',40)+'</p>'+locb(null)+'<div class="row" style="margin-top:10px"><button class="p" id="kok">✅ Yaratish</button>'+(has?'<button id="kcn">Bekor</button>':'')+'</div><p class="fb" id="kfb"></p>';
+$('#kav').onclick=e=>{const b=e.target.closest('button');if(b){kav=b.dataset.a;[...$('#kav').children].forEach(x=>x.style.outline=x==b?'3px solid var(--ac)':'')}};
+if($('#kcn'))$('#kcn').onclick=()=>{kNew=0;renderK()};
+$('#kok').onclick=async()=>{const f=$('#kfb'),n=$('#kn').value.trim().slice(0,20),P2=PF.g();
+if(!n){f.textContent='Ismni kiriting';return}if(P2[n]){f.textContent='Bunday ismli profil bor — boshqa ism yozing';return}
+const lg=chkLogin($('#kl').value,P2);if(lg.err){f.textContent=lg.err;return}
+const e=chkPw($('#kp1').value,$('#kp2').value);if(e){f.textContent=e;return}
+const o={av:kav,cls:$('#kc').value.trim(),sch:$('#ks').value.trim(),vil:$('#kv').value,tum:$('#kt').value.trim(),ust:$('#ku').value.trim(),adr:$('#ka').value.trim(),loc:kget(),lg:lg.v,cr:tdy(),days:[]};
+await mkPw(o,$('#kp1').value);P2[n]=o;PF.s(P2);kNew=0;setAuth(n,false);useP(n);toast('Profil yaratildi ✅');renderK()}}
+function kSec(){const P=PF.g(),o=P[pname];if(!o)return;const pn=document.querySelector('#kab .kp[data-p=st]');if(!pn)return;
+const lo=document.createElement('button');lo.id='klo';lo.textContent='🚪 Chiqish';lo.style.margin='0 0 10px';lo.onclick=doLogout;$('#ktl').before(lo);
+$('#kdl').onclick=async()=>{const P2=PF.g();if(P2[pname]&&P2[pname].ph){const p=prompt('Profilni o\'chirish uchun parolni kiriting:');if(p==null)return;if(!(await vfy(P2[pname],p))){toast('Parol noto\'g\'ri');return}}
+if(!confirm('«'+pname+'» profili va uning natijalari o\'chirilsinmi?'))return;const rt2=LS.g('rt',{}),g2=LS.g('gb',{});delete P2[pname];delete rt2[pname];delete g2[pname];PF.s(P2);LS.s('rt',rt2);LS.s('gb',g2);doLogout()};
+const d=document.createElement('div');d.className='epc';
+d.innerHTML=o.ph?'<b>🔐 Xavfsizlik</b><p><small>Login: <b>'+esc(o.lg)+'</b></small></p><b>Parolni o\'zgartirish</b>'+pin('kp0','Hozirgi parol','current-password')+pin('kp1','Yangi parol (kamida 6 belgi)','new-password')+pin('kp2','Yangi parolni takrorlang','new-password')+'<button class="p" id="kpc">🔑 Parolni o\'zgartirish</button><p class="fb" id="kpf"></p>':'<b>🔐 Login va parol o\'rnatish</b><p><small>Bu profil hali himoyalanmagan. Login (takrorlanmas) va parol o\'rnating.</small></p><p><input type="text" id="kl" placeholder="Login" autocomplete="username" autocapitalize="none" maxlength="20" style="max-width:260px;width:100%"></p>'+pin('kp1','Parol (kamida 6 belgi)','new-password')+pin('kp2','Parolni takrorlang','new-password')+'<button class="p" id="kpc">🔐 O\'rnatish</button><p class="fb" id="kpf"></p>';
+pn.prepend(d);
+$('#kpc').onclick=async()=>{const f=$('#kpf'),P2=PF.g(),q=P2[pname],p1=$('#kp1').value,p2=$('#kp2').value;
+if(q.ph){if(!(await vfy(q,$('#kp0').value))){f.textContent='❌ Hozirgi parol noto\'g\'ri';return}}
+else{const lg=chkLogin($('#kl').value,P2,pname);if(lg.err){f.textContent=lg.err;return}q.lg=lg.v}
+const e=chkPw(p1,p2);if(e){f.textContent=e;return}
+await mkPw(q,p1);PF.s(P2);setAuth(pname,LS.g('authr','')==pname);toast(q.ph?'Parol saqlandi ✅':'Login va parol o\'rnatildi ✅');renderK()}}
+function renderK(){if(kNew)return kCreate();if(!pname)return kLogin();renderK0();kSec()}
+
+
+
+loadGB();touchP();hdrP();
+document.querySelectorAll('[title]').forEach(e=>e.setAttribute('aria-label',e.title));
+</script>
+</body></html>
