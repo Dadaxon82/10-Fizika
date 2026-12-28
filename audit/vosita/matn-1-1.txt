@@ -1,0 +1,509 @@
+# 1.1-mavzu bayoni: nutq matni (uz, ru, en)
+# Har bir yozuv: @bo'lim tartib | sahifadagi blok(lar). Blok manzili: bo'lim/bola-element[/css[/tartib]]; "bosh" — sahifa sarlavhasi.
+# Bo'lim nomi sahifadagi sarlavhadan olinadi (= qatori).
+
+=kirish | kirish/0
+@kirish 0 | bosh/h1
+uz: Birinchi bob, birinchi mavzu. Vektorlar: kuchlarni qo‘shish va proyeksiyalar.
+ru: Глава первая, тема первая. Векторы: сложение сил и проекции.
+en: Chapter one, topic one. Vectors: adding forces and components.
+@kirish 1 | bosh/p.lead
+uz: Ikkita tortuvchi kema bitta yukli kemani qaysi tomonga olib boradi va qanday kuch bilan?
+ru: Куда и с какой силой два буксира ведут одно грузовое судно?
+en: Where do two tugs take one cargo ship, and with what force?
+@kirish 2 | kirish/0; kirish/1
+uz: Bugun nimani bilib olaman? Siz qo‘lingizda tuxumni sindirmasdan ushlaysiz. Robot esa buni qanday uddalaydi? U kuchning qanchaligini ham, qayerga yo‘nalganini ham sezishi kerak.
+ru: Что я узнаю сегодня? Вы держите яйцо в руке и не разбиваете его. А как с этим справляется робот? Ему нужно чувствовать и величину силы, и то, куда она направлена.
+en: What will I learn today? You can hold an egg without breaking it. How does a robot manage that? It has to sense both how large a force is, and which way it points.
+@kirish 3 | kirish/2/figcaption
+uz: Fotosuratda besh barmoqli robot qo‘li ko‘rsatilgan. Barmoq uchidagi kuchni uchta o‘zaro tik qismga ajratish mumkin: sirtga tik en kuchi va sirt bo‘ylab yo‘nalgan ef iks hamda ef igrek. Strelkalar shartli. Bu qo‘l quyida aytiladigan Panotak datchigi emas.
+ru: На фотографии пятипалая рука робота. Силу на кончике пальца можно разложить на три взаимно перпендикулярные части: сила эн перпендикулярна поверхности, а силы эф икс и эф игрек направлены вдоль неё. Стрелки условные. Это не датчик Панотак из статьи.
+en: The photograph shows a five-finger robot hand. The force on a fingertip can be split into three perpendicular parts: N, at right angles to the surface, and F sub x and F sub y, along it. The arrows are schematic. This is not the PanoTac sensor from the paper.
+@kirish 4 | kirish/3
+uz: Yangi natija: robot barmog‘i kuchni uch qismga ajratadi. Ikki ming yigirma oltinchi yil uchinchi noyabrda e’lon qilingan Panotak datchigida har bir barmoqda o‘n ikki karra o‘ttiz ikkita sezgir nuqta bor. Ularning har biri uchta sonni beradi: sirtga tik bosim va sirt bo‘ylab ikkita siljitish kuchi. O‘lchash soniyasiga oltmish marta takrorlanadi. Robot shu ma’lumot bilan probirkani shtativdan olib, tiqinini burab ochgan. Bu laboratoriya prototipi, ilmiy maqolaning dastlabki, taqrizdan o‘tmagan nashri.
+ru: Новый результат: палец робота раскладывает силу на три части. В датчике Панотак, о котором сообщили третьего ноября две тысячи двадцать шестого года, на каждом пальце двенадцать на тридцать две чувствительные точки. Каждая выдаёт три числа: давление перпендикулярно поверхности и две сдвигающие силы вдоль неё. Измерение повторяется шестьдесят раз в секунду. С этими данными робот достал пробирку из штатива и открутил пробку. Это лабораторный прототип, предварительная публикация без рецензии.
+en: New result: a robot finger splits a force into three parts. The PanoTac sensor, announced on the third of November, twenty twenty-six, has twelve by thirty-two sensing points on each finger. Each point gives three numbers: the pressure at right angles to the surface, and two sideways forces along it. The measurement is repeated sixty times a second. Using this data, a robot took a test tube out of a rack and unscrewed its cap. This is a laboratory prototype, described in a preprint that has not been peer reviewed.
+@kirish 5 | kirish/4
+uz: Asosiy savol. Nega bitta kuchni uchta son bilan yozish mumkin va bir nechta kuchni qanday qilib bitta kuchga almashtiramiz?
+ru: Главный вопрос. Почему одну силу можно записать тремя числами и как заменить несколько сил одной?
+en: Key question. Why can one force be written as three numbers, and how do we replace several forces with one?
+@kirish 6 | kirish/5; kirish/6
+uz: Dars oxirida men bir nuqtaga qo‘yilgan ikki kuchni parallelogramm va uchburchak qoidasi bilan qo‘shaman; kuchning koordinata o‘qlaridagi proyeksiyalarini hisoblayman va ulardan kuchni qayta tiklayman; muvozanatlovchi kuchni hisoblab, uni kuchlar stolida o‘lchash bilan tekshiraman.
+ru: К концу урока я смогу: складывать две силы, приложенные в одной точке, по правилу параллелограмма и треугольника; вычислять проекции силы на оси координат и восстанавливать по ним силу; рассчитывать уравновешивающую силу и проверять её измерением на столе сил.
+en: By the end of the lesson I will be able to: add two forces acting at one point, using the parallelogram and triangle rules; find the components of a force along the axes, and rebuild the force from them; calculate the equilibrant, and check it by measuring on a force table.
+@kirish 7 | kirish/7; kirish/8/.q:nth-of-type(1) > p
+uz: Avval eslaymiz. Birinchi savol. Massasi ikki yuz gramm bo‘lgan yukka ta’sir qiladigan og‘irlik kuchi qancha? Ge teng to‘qqiz butun o‘ndan sakkiz nyuton taqsim kilogramm.
+ru: Сначала вспомним. Вопрос первый. Какая сила тяжести действует на груз массой двести граммов? Величина жэ равна девяти целым восьми десятым ньютона на килограмм.
+en: Let us recall first. Question one. What is the weight of a two hundred gram load? Take g as nine point eight newtons per kilogram.
+@kirish 8 | kirish/8/.q:nth-of-type(2) > p
+uz: Ikkinchi savol. Tomonlari uch santimetr va to‘rt santimetr bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi qancha?
+ru: Вопрос второй. Чему равна гипотенуза прямоугольного треугольника с катетами три сантиметра и четыре сантиметра?
+en: Question two. What is the hypotenuse of a right triangle with sides three centimetres and four centimetres?
+@kirish 9 | kirish/9; kirish/10
+uz: Farazim. Uch nyuton va to‘rt nyuton kuchlar bitta halqani tortmoqda. Ularning birgalikdagi ta’siri doim yetti nyuton bo‘ladimi? Taxminingizni agar bunday bo‘lsa, bunday bo‘ladi, chunki, degan shaklda yozing. Dars oxirida unga qaytamiz.
+ru: Моя гипотеза. Силы три ньютона и четыре ньютона тянут одно кольцо. Всегда ли их общее действие равно семи ньютонам? Запишите предположение по схеме: если, то, потому что. В конце урока мы к нему вернёмся.
+en: My hypothesis. Forces of three newtons and four newtons pull one ring. Is their combined effect always seven newtons? Write your prediction in the form: if, then, because. We will come back to it at the end.
+
+=vektor | nazariya/1
+@vektor 0 | nazariya/0; nazariya/1
+uz: Nazariya. Kuch — vektor.
+ru: Теория. Сила — вектор.
+en: Theory. Force is a vector.
+@vektor 1 | nazariya/2
+uz: Eshikni yigirma nyuton kuch bilan itarish mumkin, xuddi shu yigirma nyuton bilan tortish ham mumkin. Son bir xil, natija esa teskari. Demak, kuchni bilish uchun uch narsa kerak: moduli, ya’ni son qiymati, yo‘nalishi va qo‘yilish nuqtasi. Son qiymati va yo‘nalishi bor, parallelogramm qoidasi bilan qo‘shiladigan kattaliklar vektor deyiladi. Chizmada u strelka bilan tasvirlanadi: uzunligi modulni, uchi yo‘nalishni bildiradi.
+ru: Дверь можно толкнуть с силой двадцать ньютонов, а можно с той же силой двадцать ньютонов потянуть. Число одно и то же, а результат противоположный. Значит, чтобы знать силу, нужны три вещи: модуль, то есть числовое значение, направление и точка приложения. Величины, у которых есть числовое значение и направление и которые складываются по правилу параллелограмма, называются векторами. На чертеже вектор изображают стрелкой: её длина показывает модуль, а остриё — направление.
+en: You can push a door with a force of twenty newtons, or pull it with the same twenty newtons. The number is the same, but the result is the opposite. So three things are needed to know a force: its magnitude, that is, its size; its direction; and its point of application. Quantities that have a size and a direction, and add by the parallelogram rule, are called vectors. In a diagram a vector is drawn as an arrow: its length shows the magnitude, and its tip shows the direction.
+@vektor 2 | nazariya/3/figcaption
+uz: Fotosuratda kuchni o‘lchash ko‘rsatilgan. Doiraviy dinamometrning qizil ko‘rsatkichi nol va birning o‘rtasida, demak, kuch taxminan nol butun o‘ndan besh nyuton. Yuk tinch: ipning tortish kuchi te og‘irlik kuchi em ge ga teng va qarama-qarshi.
+ru: На фотографии показано измерение силы. Красная стрелка круглого динамометра стоит посередине между нулём и единицей, значит, сила примерно ноль целых пять десятых ньютона. Груз покоится: сила натяжения нити тэ равна силе тяжести эм жэ и противоположна ей.
+en: The photograph shows how a force is measured. The red pointer of the round force meter is halfway between zero and one, so the force is about zero point five newtons. The load is at rest: the pull of the string, T, is equal and opposite to the weight, m g.
+@vektor 3 | nazariya/4
+uz: Matnda vektor ustiga strelka qo‘yiladi: vektor ef. Strelkasiz ef faqat modul, u manfiy bo‘lmaydi.
+ru: В тексте над вектором ставят стрелку: вектор эф. Эф без стрелки — это только модуль, он не бывает отрицательным.
+en: In text a vector is written with an arrow above it: vector F. F without the arrow is only the magnitude, and it is never negative.
+
+=teng | nazariya/5
+@teng 0 | nazariya/5
+uz: Ikki kuch bitta kuchga teng bo‘la oladi.
+ru: Две силы могут быть равны одной.
+en: Two forces can equal one.
+@teng 1 | nazariya/6
+uz: Yuk kemasini portga ikki tortuvchi kema olib kiradi. Biri chapga, biri o‘ngga qiya tortadi, yuk kemasi esa ikkalasining orasidan yuradi. Jismga birgalikda ta’sir qilayotgan bir nechta kuch bilan bir xil natija beradigan bitta kuch teng ta’sir etuvchi, ya’ni natijaviy kuch deyiladi. U shu kuchlarning vektor yig‘indisi.
+ru: Грузовое судно заводят в порт два буксира. Один тянет влево вперёд, другой вправо вперёд, а судно идёт между ними. Одну силу, которая даёт такой же результат, как несколько сил вместе, называют равнодействующей. Она равна векторной сумме этих сил.
+en: Two tugs bring a cargo ship into port. One pulls ahead and to the left, the other ahead and to the right, and the ship moves between them. A single force that has the same effect as several forces together is called the resultant. It is the vector sum of these forces.
+@teng 2 | nazariya/9
+uz: Vektor ef teng vektor ef bir, qo‘shuv vektor ef ikki va hokazo, qo‘shuv vektor ef en.
+ru: Вектор эф равен: вектор эф один, плюс вектор эф два и так далее, плюс вектор эф эн.
+en: Vector F equals vector F one, plus vector F two, and so on, plus vector F n.
+@teng 3 | nazariya/10
+uz: Parallelogramm qoidasi. Ikki kuchni bir nuqtadan chizamiz va ularni parallelogrammning tomonlari qilib olamiz. Shu nuqtadan chiqqan diagonal yig‘indini beradi. Uchburchak qoidasi ham shu natijani beradi: ikkinchi kuchning boshini birinchisining uchiga ko‘chiramiz, so‘ng birinchi boshdan oxirgi uchgacha strelka chizamiz.
+ru: Правило параллелограмма. Изобразим две силы из одной точки и примем их за стороны параллелограмма. Диагональ, выходящая из этой точки, даёт сумму. Правило треугольника приводит к тому же: начало второй силы переносим к концу первой и проводим стрелку от первого начала к последнему концу.
+en: Parallelogram rule. Draw the two forces from one point, and make them the sides of a parallelogram. The diagonal from that point gives the sum. The triangle rule gives the same result: move the tail of the second force to the tip of the first, then draw an arrow from the first tail to the last tip.
+
+=uch-tort | nazariya/12
+@uch-tort 0 | nazariya/12
+uz: Uch qo‘shuv to‘rt beshga teng bo‘lishi mumkinmi?
+ru: Может ли три плюс четыре быть равно пяти?
+en: Can three plus four equal five?
+@uch-tort 1 | nazariya/13
+uz: Uch dinamometr bitta halqaga ulangan. Halqa tinch turibdi. O‘ngga uch nyuton, yuqoriga to‘rt nyuton tortmoqda, ularni bitta besh nyutonli dinamometr ushlab turibdi. Demak, uch nyuton va to‘rt nyuton birgalikda yetti nyuton emas, besh nyuton bergan.
+ru: К одному кольцу прикреплены три динамометра. Кольцо покоится. Вправо тянет сила три ньютона, вверх — четыре ньютона, а удерживает их один динамометр с показанием пять ньютонов. Значит, три ньютона и четыре ньютона вместе дали не семь ньютонов, а пять ньютонов.
+en: Three spring scales are attached to one ring. The ring is at rest. One pulls right with three newtons, one pulls up with four newtons, and a single five newton scale holds them both. So three newtons and four newtons together gave not seven newtons, but five newtons.
+@uch-tort 2 | nazariya/15
+uz: Kuchlar orasidagi burchak alfa bo‘lsa, yig‘indining moduli kosinuslar teoremasidan topiladi.
+ru: Если угол между силами равен альфа, модуль суммы находят по теореме косинусов.
+en: If the angle between the forces is alpha, the magnitude of the sum follows from the cosine rule.
+@uch-tort 3 | nazariya/16
+uz: Ef teng kvadrat ildiz ostida: ef birning kvadrati, qo‘shuv ef ikkining kvadrati, qo‘shuv ikki karra ef bir karra ef ikki karra kosinus alfa.
+ru: Эф равно корню квадратному из суммы: эф один в квадрате, плюс эф два в квадрате, плюс два эф один эф два, умноженное на косинус альфа.
+en: F equals the square root of: F one squared, plus F two squared, plus two F one F two cosine alpha.
+@uch-tort 4 | nazariya/17/thead tr
+uz: Jadval: uch nyuton va to‘rt nyuton kuchlar yig‘indisining burchakka bog‘liqligi.
+ru: Таблица: зависимость суммы сил три ньютона и четыре ньютона от угла.
+en: Table: how the sum of three newtons and four newtons depends on the angle.
+@uch-tort 5 | nazariya/17/tbody tr/0
+uz: Nol gradusda yetti nyuton. Bu eng katta qiymat: ef bir qo‘shuv ef ikki.
+ru: При угле ноль градусов — семь ньютонов. Это наибольшее значение: эф один плюс эф два.
+en: At zero degrees, seven newtons. This is the largest value: F one plus F two.
+@uch-tort 6 | nazariya/17/tbody tr/1
+uz: Oltmish gradusda olti butun yuzdan sakkiz nyuton.
+ru: При угле шестьдесят градусов — шесть целых восемь сотых ньютона.
+en: At sixty degrees, six point zero eight newtons.
+@uch-tort 7 | nazariya/17/tbody tr/2
+uz: To‘qson gradusda besh nyuton. Bu Pifagor teoremasi.
+ru: При угле девяносто градусов — пять ньютонов. Это теорема Пифагора.
+en: At ninety degrees, five newtons. This is Pythagoras’ theorem.
+@uch-tort 8 | nazariya/17/tbody tr/3
+uz: Bir yuz yigirma gradusda uch butun yuzdan oltmish bir nyuton. Yig‘indi ef ikkidan kichik.
+ru: При угле сто двадцать градусов — три целых шестьдесят одна сотая ньютона. Сумма меньше, чем эф два.
+en: At one hundred and twenty degrees, three point six one newtons. The sum is smaller than F two.
+@uch-tort 9 | nazariya/17/tbody tr/4
+uz: Bir yuz sakson gradusda bir nyuton. Bu eng kichik qiymat: ef bir va ef ikki ayirmasining moduli.
+ru: При угле сто восемьдесят градусов — один ньютон. Это наименьшее значение: модуль разности эф один и эф два.
+en: At one hundred and eighty degrees, one newton. This is the smallest value: the magnitude of F one minus F two.
+@uch-tort 10 | nazariya/18
+uz: Burchak ortgani sari yig‘indi kamayadi. Har qanday burchakda natija ef bir va ef ikki ayirmasining moduli bilan ularning yig‘indisi orasida qoladi.
+ru: С ростом угла сумма уменьшается. При любом угле результат лежит между модулем разности эф один и эф два и их суммой.
+en: As the angle grows, the sum gets smaller. At any angle the result stays between the magnitude of F one minus F two, and F one plus F two.
+@uch-tort 11 | nazariya/19
+uz: Sinab ko‘ring. To‘la sumkani avval bir qo‘lingizda, keyin ikki kishi ikki tutqichidan ushlab ko‘taring. Bir-biringizdan sekin uzoqlashing: qo‘llar yoyilgani sari sumka go‘yo og‘irlashadi. Nega?
+ru: Попробуйте сами. Поднимите полную сумку сначала одной рукой, затем вдвоём за две ручки. Медленно отходите друг от друга: чем шире разведены руки, тем тяжелее кажется сумка. Почему?
+en: Try it yourself. Lift a full bag with one hand, then with a friend, each holding one handle. Slowly step apart: the wider your arms spread, the heavier the bag feels. Why?
+
+=proyeksiya | nazariya/20
+@proyeksiya 0 | nazariya/20
+uz: Kuchning proyeksiyasi.
+ru: Проекция силы.
+en: Components of a force.
+@proyeksiya 1 | nazariya/21
+uz: Chana arqonini qiya tortasiz, chana esa gorizontal yuradi. Kuchning faqat bir qismi uni oldinga suradi. Shu qismni topish uchun kuchni o‘qlarga proyeksiyalaymiz: kuch uchidan har bir o‘qqa tik tushiramiz.
+ru: Верёвку санок тянут под углом, а едут санки горизонтально. Вперёд их двигает только часть силы. Чтобы найти эту часть, силу проецируют на оси: из конца силы опускают перпендикуляр на каждую ось.
+en: You pull a sledge rope at an angle, but the sledge moves horizontally. Only part of the force moves it forward. To find that part, we resolve the force along the axes: we drop a perpendicular from the tip of the force onto each axis.
+@proyeksiya 2 | nazariya/22/figcaption
+uz: Rasmda arqon chanani gorizontga o‘ttiz besh gradus burchak ostida tortadi. Kuchning ef iks qismi chanani oldinga suradi, ef igrek qismi esa uni qisman ko‘taradi.
+ru: На рисунке верёвка тянет санки под углом тридцать пять градусов к горизонту. Часть эф икс двигает санки вперёд, а часть эф игрек слегка приподнимает их.
+en: In the picture the rope pulls the sledge at thirty-five degrees to the horizontal. The part F sub x moves it forward, while the part F sub y lifts it slightly.
+@proyeksiya 3 | nazariya/23
+uz: Ef iks teng ef karra kosinus alfa. Ef igrek teng ef karra sinus alfa. Alfa burchak o iks o‘qining musbat yo‘nalishidan soat miliga teskari sanaladi.
+ru: Эф икс равно эф, умноженное на косинус альфа. Эф игрек равно эф, умноженное на синус альфа. Угол альфа отсчитывают от положительного направления оси о икс против часовой стрелки.
+en: F sub x equals F cosine alpha. F sub y equals F sine alpha. Angle alpha is measured anticlockwise from the positive direction of the x-axis.
+@proyeksiya 4 | nazariya/24
+uz: Proyeksiya vektor emas, son. Uning ishorasi bor: kuch o‘q yo‘nalishiga qarshi qarasa, proyeksiya manfiy. Masalan, alfa bir yuz yigirma gradus bo‘lganda kosinus alfa minus nol butun o‘ndan beshga teng, demak, ef iks manfiy.
+ru: Проекция — это не вектор, а число. У неё есть знак: если сила смотрит против оси, проекция отрицательна. Например, при угле альфа сто двадцать градусов косинус альфа — это минус ноль целых пять десятых, поэтому эф икс отрицательна.
+en: A component along an axis is a number, not a vector. It has a sign: if the force points against the axis, the component is negative. For example, when alpha is one hundred and twenty degrees, cosine alpha is minus zero point five, so F sub x is negative.
+@proyeksiya 5 | nazariya/25
+uz: Proyeksiyalar ma’lum bo‘lsa, kuchni qayta tiklash oson.
+ru: Если проекции известны, силу легко восстановить.
+en: If the components are known, it is easy to rebuild the force.
+@proyeksiya 6 | nazariya/26
+uz: Ef teng kvadrat ildiz ostida: ef iksning kvadrati, qo‘shuv ef igrekning kvadrati. Tangens alfa teng ef igrek taqsim ef iks.
+ru: Эф равно корню квадратному из суммы: эф икс в квадрате плюс эф игрек в квадрате. Тангенс альфа равен эф игрек, делённому на эф икс.
+en: F equals the square root of: F sub x squared, plus F sub y squared. The tangent of alpha equals F sub y divided by F sub x.
+@proyeksiya 7 | nazariya/27
+uz: Kalkulyator teskari tangens uchun faqat minus to‘qson gradusdan to‘qson gradusgacha burchak beradi. Ef iks manfiy bo‘lsa, chiqqan burchakka bir yuz sakson gradus qo‘shing.
+ru: Калькулятор для обратного тангенса даёт угол только от минус девяноста до девяноста градусов. Если эф икс отрицательна, прибавьте к нему сто восемьдесят градусов.
+en: For the inverse tangent, a calculator gives only angles from minus ninety degrees to ninety degrees. If F sub x is negative, add one hundred and eighty degrees to the result.
+@proyeksiya 8 | nazariya/28
+uz: Endi robot barmog‘idagi uchta son tushunarli: bu bitta kuchning uchta o‘zaro tik o‘qdagi proyeksiyalari.
+ru: Теперь понятны три числа от пальца робота: это проекции одной силы на три взаимно перпендикулярные оси.
+en: Now the three numbers from the robot finger make sense: they are the components of one force along three perpendicular axes.
+
+=xarita | nazariya/29
+@xarita 0 | nazariya/29
+uz: Haqiqiy xaritada vektor.
+ru: Вектор на настоящей карте.
+en: A vector on a real map.
+@xarita 1 | nazariya/30
+uz: Faqat kuch emas, ko‘chish ham vektor. U ham xuddi shu qoida bilan qismlarga ajraladi. Qo‘qondan Farg‘onaga ko‘chishni olaylik: avval sharqqa, keyin janubga yurgandek hisoblaymiz.
+ru: Вектор — это не только сила, но и перемещение. Оно раскладывается на части по тому же правилу. Возьмём перемещение из Коканда в Фергану: считаем так, будто сначала идём на восток, затем на юг.
+en: Not only force, but displacement is a vector too. It is split into parts by the same rule. Take the displacement from Kokand to Fergana: we calculate as if we went east first, and then south.
+@xarita 2 | nazariya/32/p/0
+uz: Xaritadan proyeksiyalarni o‘qing: yetmish bir butun o‘ndan olti kilometr sharqqa va o‘n besh butun o‘ndan sakkiz kilometr janubga. Ko‘chish moduli qancha?
+ru: Прочитайте проекции на карте: семьдесят одна целая шесть десятых километра на восток и пятнадцать целых восемь десятых километра на юг. Чему равен модуль перемещения?
+en: Read the components on the map: seventy-one point six kilometres east, and fifteen point eight kilometres south. What is the magnitude of the displacement?
+@xarita 3 | nazariya/33/p/0
+uz: Shu ko‘chish sharq yo‘nalishidan janubga necha gradusga og‘gan?
+ru: На сколько градусов это перемещение отклонено от востока к югу?
+en: By how many degrees is this displacement turned from east towards south?
+
+=kop-kuch | nazariya/35
+@kop-kuch 0 | nazariya/35
+uz: Ko‘p kuchni proyeksiyalar bilan qo‘shamiz.
+ru: Складываем много сил с помощью проекций.
+en: Adding many forces with components.
+@kop-kuch 1 | nazariya/36
+uz: Uchta, to‘rtta kuch uchun parallelogramm chizish noqulay. Proyeksiyalar usulida esa vektorlar o‘rniga oddiy sonlarni qo‘shamiz.
+ru: Строить параллелограмм для трёх или четырёх сил неудобно. В методе проекций вместо векторов складывают обычные числа.
+en: Drawing parallelograms for three or four forces is awkward. With components, we add ordinary numbers instead of vectors.
+@kop-kuch 2 | nazariya/37
+uz: Ef iks teng ef bir iks, qo‘shuv ef ikki iks va hokazo. Ef igrek teng ef bir igrek, qo‘shuv ef ikki igrek va hokazo.
+ru: Эф икс равно эф один икс плюс эф два икс и так далее. Эф игрек равно эф один игрек плюс эф два игрек и так далее.
+en: F sub x equals F one x, plus F two x, and so on. F sub y equals F one y, plus F two y, and so on.
+@kop-kuch 3 | nazariya/38/.ex-h
+uz: Izohli yechim. O‘ttiz nyuton kuch nol gradusga, qirq nyuton kuch oltmish gradusga yo‘nalgan. Yig‘indini toping.
+ru: Решение с пояснением. Сила тридцать ньютонов направлена под углом ноль градусов, сила сорок ньютонов — под углом шестьдесят градусов. Найдите сумму.
+en: Worked example. A thirty newton force points at zero degrees, and a forty newton force at sixty degrees. Find their sum.
+@kop-kuch 4 | nazariya/38/li/0
+uz: O iks bo‘yicha: o‘ttiz qo‘shuv qirq karra kosinus oltmish gradus. Bu o‘ttiz qo‘shuv yigirma, ya’ni ellik nyuton.
+ru: По оси о икс: тридцать плюс сорок, умноженное на косинус шестидесяти градусов. Это тридцать плюс двадцать, то есть пятьдесят ньютонов.
+en: Along x: thirty plus forty times the cosine of sixty degrees. That is thirty plus twenty, which gives fifty newtons.
+@kop-kuch 5 | nazariya/38/li/1
+uz: O igrek bo‘yicha: nol qo‘shuv qirq karra sinus oltmish gradus. Bu o‘ttiz to‘rt butun o‘ndan olti nyuton.
+ru: По оси о игрек: ноль плюс сорок, умноженное на синус шестидесяти градусов. Это тридцать четыре целых шесть десятых ньютона.
+en: Along y: zero plus forty times the sine of sixty degrees. That is thirty-four point six newtons.
+@kop-kuch 6 | nazariya/38/li/2
+uz: Moduli: ellikning kvadrati va o‘ttiz to‘rt butun o‘ndan oltining kvadrati yig‘indisidan kvadrat ildiz olamiz. Natija taxminan oltmish butun o‘ndan sakkiz nyuton.
+ru: Модуль: извлекаем квадратный корень из суммы пятидесяти в квадрате и тридцати четырёх целых шести десятых в квадрате. Получаем приблизительно шестьдесят целых восемь десятых ньютона.
+en: Magnitude: take the square root of fifty squared plus thirty-four point six squared. The result is approximately sixty point eight newtons.
+@kop-kuch 7 | nazariya/38/li/3
+uz: Yo‘nalishi: tangens alfa teng o‘ttiz to‘rt butun o‘ndan olti taqsim ellik, ya’ni nol butun mingdan olti yuz to‘qson uch. Alfa taxminan o‘ttiz to‘rt butun o‘ndan yetti gradus.
+ru: Направление: тангенс альфа равен тридцати четырём целым шести десятым, делённым на пятьдесят, то есть ноль целых шестьсот девяносто три тысячных. Угол альфа приблизительно тридцать четыре целых семь десятых градуса.
+en: Direction: the tangent of alpha is thirty-four point six divided by fifty, that is zero point six nine three. Alpha is approximately thirty-four point seven degrees.
+@kop-kuch 8 | nazariya/38/li/4
+uz: Tekshiruv, kosinuslar teoremasi: to‘qqiz yuz, bir ming olti yuz va bir ming ikki yuzni qo‘shsak, uch ming yetti yuz chiqadi. Undan olingan kvadrat ildiz taxminan oltmish butun o‘ndan sakkiz nyuton. Ikki usul bir xil natija berdi.
+ru: Проверка по теореме косинусов: девятьсот плюс тысяча шестьсот плюс тысяча двести — это три тысячи семьсот. Квадратный корень из этого числа приблизительно шестьдесят целых восемь десятых ньютона. Оба способа дали одинаковый результат.
+en: Check with the cosine rule: nine hundred, plus one thousand six hundred, plus one thousand two hundred, makes three thousand seven hundred. Its square root is approximately sixty point eight newtons. Both methods give the same result.
+
+=muvozanat | nazariya/39
+@muvozanat 0 | nazariya/39
+uz: Muvozanatlovchi kuch.
+ru: Уравновешивающая сила.
+en: The equilibrant.
+@muvozanat 1 | nazariya/40
+uz: Nyutonning birinchi qonuniga ko‘ra, kuchlar yig‘indisi nol bo‘lsa, jism tinch turadi yoki to‘g‘ri chiziqli tekis harakat qiladi. Berilgan kuchlarni muvozanatlash uchun ularning yig‘indisiga teng va qarama-qarshi kuch qo‘yiladi. U muvozanatlovchi kuch deyiladi.
+ru: По первому закону Ньютона, если сумма сил равна нулю, тело покоится или движется равномерно и прямолинейно. Чтобы уравновесить данные силы, прикладывают силу, равную их сумме по модулю и противоположную по направлению. Её называют уравновешивающей.
+en: By Newton’s first law, if the sum of the forces is zero, a body stays at rest, or moves uniformly in a straight line. To balance given forces, we apply a force equal and opposite to their sum. It is called the equilibrant.
+@muvozanat 2 | nazariya/41
+uz: Vektor ef bir, qo‘shuv vektor ef ikki, qo‘shuv vektor ef uch teng nol. Bundan vektor ef uch teng minus, qavs ichida vektor ef bir qo‘shuv vektor ef ikki.
+ru: Вектор эф один, плюс вектор эф два, плюс вектор эф три равно нулю. Отсюда вектор эф три равен минус, в скобках, вектор эф один плюс вектор эф два.
+en: Vector F one, plus vector F two, plus vector F three equals zero. So vector F three equals minus, in brackets, vector F one plus vector F two.
+@muvozanat 3 | nazariya/42/figcaption
+uz: Rasmda kuchlar stoli ko‘rsatilgan. Iplar halqani yuklar og‘irligiga teng kuchlar bilan tortadi. Uchinchi kuch, ef uch, birinchi ikkitasining yig‘indisi ef ga teng va qarama-qarshi.
+ru: На рисунке стол сил. Нити тянут кольцо с силами, равными весу грузов. Третья сила, эф три, равна сумме эф первых двух и противоположна ей.
+en: The picture shows a force table. The strings pull the ring with forces equal to the weights. The third force, F three, is equal and opposite to F, the sum of the first two.
+
+=sim | nazariya/44
+@sim 0 | nazariya/44
+uz: Nega yotiq sim uziladi?
+ru: Почему рвётся натянутый провод?
+en: Why does a flat wire snap?
+@sim 1 | nazariya/45
+uz: Ko‘cha chirog‘ini ikki sim tutib turibdi. Gorizontal proyeksiyalar bir-birini yo‘qotadi, vertikal proyeksiyalar esa og‘irlikni ko‘taradi: ikki te karra sinus alfa teng em ge. Bundan te teng em ge taqsim ikki karra sinus alfa. Sim qancha yotiq bo‘lsa, sinus alfa shuncha kichik, taranglik esa shuncha katta.
+ru: Уличный фонарь держат два троса. Горизонтальные проекции уничтожают друг друга, а вертикальные удерживают вес: два тэ, умноженное на синус альфа, равно эм жэ. Отсюда тэ равно эм жэ, делённому на два синуса альфа. Чем положе трос, тем меньше синус альфа и тем больше натяжение.
+en: Two cables hold a street lamp. The horizontal components cancel, and the vertical ones carry the weight: two T sine alpha equals m g. So T equals m g, divided by two sine alpha. The flatter the cable, the smaller sine alpha, and the larger the tension.
+@sim 2 | nazariya/47
+uz: Bilasizmi? Simni mutlaqo gorizontal tortib bo‘lmaydi. Alfa nolga teng bo‘lganda sinus alfa ham nolga teng, demak, eng yengil chiroqni ko‘tarish uchun ham cheksiz katta taranglik kerak bo‘lardi. Shuning uchun elektr simlari doim biroz osilib turadi.
+ru: Знаете ли вы? Натянуть провод строго горизонтально невозможно. Когда альфа равно нулю, синус альфа тоже равен нулю, и даже для самого лёгкого фонаря понадобилось бы бесконечно большое натяжение. Поэтому провода всегда немного провисают.
+en: Did you know? A loaded wire can never be perfectly horizontal. When alpha is zero, sine alpha is zero, so even the lightest lamp would need an infinite tension. That is why power lines always sag a little.
+
+=shart | nazariya/48
+@shart 0 | nazariya/48
+uz: Bu qoidalar qachon ishlaydi?
+ru: Когда работают эти правила?
+en: When do these rules work?
+@shart 1 | nazariya/49
+uz: Kuchlarning vektor sifatida qo‘shilishi tajribada tasdiqlangan qoida. Biz bu mavzuda jismni moddiy nuqta deb oldik, ya’ni barcha kuchlar bitta nuqtaga qo‘yilgan. Kuchlar turli nuqtalarga qo‘yilsa, jism aylanishi ham mumkin. Uni uchinchi bobda kuch momenti bilan o‘rganamiz.
+ru: То, что силы складываются как векторы, подтверждено опытом. В этой теме мы считаем тело материальной точкой, то есть все силы приложены в одной точке. Если силы приложены в разных точках, тело может ещё и вращаться. Это мы изучим в третьей главе с помощью момента силы.
+en: That forces add as vectors is confirmed by experiment. In this topic we treat the body as a point mass, so all forces act at one point. If forces act at different points, the body may also turn. We will study that in chapter three, using the moment of a force.
+
+=tayanch | nazariya/50
+@tayanch 0 | nazariya/50; nazariya/51
+uz: Tayanch tushunchalar. Vektor — moduli va yo‘nalishi bor, parallelogramm qoidasi bilan qo‘shiladigan kattalik. Teng ta’sir etuvchi kuch — jismga qo‘yilgan barcha kuchlarning vektor yig‘indisi. Proyeksiya — vektorning o‘qdagi ishorali soyasi: ef iks teng ef karra kosinus alfa. Muvozanatlovchi kuch — yig‘indiga teng va qarama-qarshi kuch.
+ru: Основные понятия. Вектор — величина с модулем и направлением, которая складывается по правилу параллелограмма. Равнодействующая — векторная сумма всех сил, приложенных к телу. Проекция — тень вектора на оси со знаком: эф икс равно эф, умноженное на косинус альфа. Уравновешивающая сила — сила, равная сумме и противоположная ей.
+en: Key terms. Vector: a quantity with size and direction, that adds by the parallelogram rule. Resultant: the vector sum of all forces on a body. Component: the signed shadow of a vector on an axis, F sub x equals F cosine alpha. Equilibrant: a force equal and opposite to the sum.
+
+=lab3d | lab3d/0
+@lab3d 0 | lab3d/0
+uz: Uch o‘lchamli laboratoriya: kuchlar stoli.
+ru: Трёхмерная лаборатория: стол сил.
+en: Three D lab: the force table.
+@lab3d 1 | lab3d/1
+uz: Laboratoriya ikki qismdan iborat. Birinchi qism: avval kuzataman. Tizim asbobni va butun tajribani o‘n qadamda tushuntirib, bajarib ko‘rsatadi. Ikkinchi qism: o‘zim bajaraman. Sizga boshqa massa va burchaklar beriladi, tajribani boshidan oxirigacha o‘zingiz o‘tkazasiz.
+ru: Лаборатория состоит из двух частей. Часть первая: сначала смотрю. Система объясняет прибор и показывает весь опыт за десять шагов. Часть вторая: делаю сам. Вы получаете другие массы и углы и проводите опыт от начала до конца самостоятельно.
+en: The lab has two parts. Part one: first I watch. The system explains the apparatus, and shows the whole experiment in ten steps. Part two: I do it myself. You get different masses and angles, and carry out the experiment on your own from start to finish.
+@lab3d 2 | lab3d/4/figcaption
+uz: Burchak qizil ko‘rsatkich bo‘yicha o‘qiladi. Ko‘z ko‘rsatkichning tik ustida tursin, aks holda paralaks xatosi chiqadi.
+ru: Угол читают по красному указателю. Смотрите на него строго сверху, иначе появится ошибка параллакса.
+en: Read the angle at the red pointer. Look from directly above it, otherwise you get a parallax error.
+@lab3d 3 | lab3d/5; lab3d/6/tr/0
+uz: Tajriba rejasi. Mustaqil kattalik: ef bir va ef ikki orasidagi alfa burchak, uni o‘zgartiramiz.
+ru: План опыта. Независимая величина: угол альфа между эф один и эф два, его меняем.
+en: Plan of the experiment. Independent variable: the angle alpha between F one and F two. We change it.
+@lab3d 4 | lab3d/6/tr/1
+uz: Bog‘liq kattalik: muvozanatlovchi kuch ef uch va uning teta uch burchagi, ularni o‘lchaymiz.
+ru: Зависимая величина: уравновешивающая сила эф три и её угол тэта три, их измеряем.
+en: Dependent variable: the equilibrant F three, and its angle theta three. We measure them.
+@lab3d 5 | lab3d/6/tr/2
+uz: Nazorat qilinadi: em bir va em ikki massalar, stolning gorizontalligi, bitta halqa va iplar.
+ru: Не меняем: массы эм один и эм два, горизонтальность стола, то же кольцо и нити.
+en: Kept constant: masses m one and m two, a level table, the same ring and strings.
+@lab3d 6 | lab3d/7
+uz: Haqiqiy asbobda ishlasangiz. Yuklar oyoqqa tushishi mumkin: ilgich ostiga yumshoq taglik qo‘ying, massani to‘rt yuz grammdan oshirmang. Shtiftni faqat halqa markazda turganda oling. Ishni o‘qituvchi nazoratida bajaring. Virtual tajribada mumkin bo‘lgan har bir amal haqiqiy asbobda xavfsiz bo‘lavermaydi.
+ru: Если работаете с настоящим прибором. Грузы могут упасть на ногу: положите под подвес мягкую подкладку и не превышайте четырёхсот граммов. Вынимайте штифт, только когда кольцо в центре. Работайте под наблюдением учителя. Не всё, что можно в виртуальном опыте, безопасно на настоящем приборе.
+en: If you use real apparatus. Masses can fall on your foot: put a soft mat under the hangers, and do not go above four hundred grams. Remove the pin only when the ring is at the centre. Work under a teacher’s supervision. Not everything possible in the virtual experiment is safe with real apparatus.
+
+=reja | reja/0
+@reja 0 | reja/0; reja/1
+uz: Reja bandlari, uchta. Har bir bandda yetti qadam bor. Taxminingiz saqlanadi va Tushuntir qadamida natija bilan solishtiriladi.
+ru: Пункты плана, их три. В каждом пункте семь шагов. Ваше предположение сохраняется и на шаге Объясни сравнивается с результатом.
+en: Lesson steps, three of them. Each step of the lesson has seven stages. Your prediction is saved, and compared with the result at the Explain stage.
+@reja 1 | reja/2/h3; reja/2/[id$="-p0"] > p
+uz: Birinchi band. Ikki kuchni qo‘shish. Ikki kishi og‘ir sumkani ikki tutqichidan ko‘tarmoqda. Ular bir-biridan uzoqlashsa, nega qo‘llar tezroq charchaydi?
+ru: Пункт первый. Сложение двух сил. Двое несут тяжёлую сумку за две ручки. Почему руки устают быстрее, если отойти друг от друга?
+en: Step one. Adding two forces. Two people carry a heavy bag by its two handles. Why do their arms tire faster when they move apart?
+@reja 2 | reja/3/h3; reja/3/[id$="-p0"] > p
+uz: Ikkinchi band. Kuchni proyeksiyalarga ajratish. Chanani tortayotgan bola arqonni uzaytirsa, tortish osonlashadimi?
+ru: Пункт второй. Разложение силы на проекции. Станет ли легче тянуть санки, если удлинить верёвку?
+en: Step two. Resolving a force into components. Does it get easier to pull a sledge if you lengthen the rope?
+@reja 3 | reja/4/h3; reja/4/[id$="-p0"] > p
+uz: Uchinchi band. Muvozanatlovchi kuchni topish. Halqani ikki kuch tortib ketmoqda. Bitta kuch bilan uni to‘xtatish mumkinmi?
+ru: Пункт третий. Находим уравновешивающую силу. Две силы тянут кольцо в сторону. Можно ли остановить его одной силой?
+en: Step three. Finding the equilibrant. Two forces are pulling a ring away. Can a single force stop it?
+
+=noaniqlik | noaniqlik/0
+@noaniqlik 0 | noaniqlik/0
+uz: O‘lchash noaniqligi.
+ru: Погрешность измерений.
+en: Measurement uncertainty.
+@noaniqlik 1 | noaniqlik/1
+uz: Kuchlar stolida ikki narsa o‘qiladi: yuk massasi va burchak. Burchak shkalasining bo‘linmasi bir gradus, eng kichik yuk esa besh gramm. Halqa markazda turganini ko‘z bilan baholaymiz, shuning uchun juda kichik farqni sezmaymiz.
+ru: На столе сил считывают две величины: массу груза и угол. Цена деления шкалы угла один градус, самый маленький груз пять граммов. Положение кольца в центре мы оцениваем на глаз, поэтому очень малую разницу не замечаем.
+en: Two things are read on a force table: the mass and the angle. The angle scale has one degree divisions, and the smallest mass is five grams. We judge by eye whether the ring is at the centre, so we miss very small differences.
+@noaniqlik 2 | noaniqlik/2
+uz: Noaniqlikni bunday topamiz: halqa sezilarli siljiguncha uchinchi ilgichga besh grammdan yuk qo‘shamiz, keyin olamiz. Masalan, halqa ikki yuz qirq besh gramm va ikki yuz ellik besh grammda siljisa, ikki yuz ellik grammda tursa, natija em uch teng ikki yuz ellik plyus-minus besh gramm, ya’ni ef uch teng ikki butun yuzdan qirq besh plyus-minus nol butun yuzdan besh nyuton. Nisbiy noaniqlik besh taqsim ikki yuz ellik, ya’ni ikki foiz.
+ru: Погрешность находим так: добавляем на третий подвес по пять граммов, пока кольцо заметно не сдвинется, затем снимаем. Например, если кольцо сдвигается при двухстах сорока пяти и двухстах пятидесяти пяти граммах, а при двухстах пятидесяти стоит, то эм три равно двести пятьдесят плюс-минус пять граммов, то есть эф три равно две целых сорок пять сотых плюс-минус ноль целых пять сотых ньютона. Относительная погрешность — пять, делённое на двести пятьдесят, то есть два процента.
+en: We find the uncertainty like this: add five grams at a time to the third hanger until the ring visibly moves, then remove them. For example, if the ring moves at two hundred and forty-five grams and two hundred and fifty-five grams, but stays at two hundred and fifty grams, then m three equals two hundred and fifty plus or minus five grams, that is, F three equals two point four five plus or minus zero point zero five newtons. The relative uncertainty is five divided by two hundred and fifty, which is two per cent.
+@noaniqlik 3 | noaniqlik/3
+uz: Virtual tajriba haqida. Bu yerdagi model g‘altakdagi ishqalanishni nol butun yuzdan ikki nyuton deb oladi va bir xil sharoitda doim bir xil natija beradi. Haqiqiy asbobda takroriy o‘lchovlar biroz farq qiladi, shuning uchun o‘rtacha qiymat olinadi.
+ru: О виртуальном опыте. Здесь модель считает трение в блоке равным двум сотым ньютона и при одинаковых условиях всегда даёт один и тот же результат. На настоящем приборе повторные измерения немного различаются, поэтому берут среднее значение.
+en: About the virtual experiment. This model takes the pulley friction as zero point zero two newtons, and always gives the same result under the same conditions. On real apparatus repeated readings differ slightly, so we take the mean.
+@noaniqlik 4 | noaniqlik/4/p/0
+uz: Amaliy topshiriq. Haqiqiy asbobda muvozanatlovchi massa uch marta o‘lchandi: ikki yuz qirq besh, ikki yuz ellik va ikki yuz ellik besh gramm. O‘rtacha massaga mos kuchni toping. Ge teng to‘qqiz butun o‘ndan sakkiz nyuton taqsim kilogramm.
+ru: Практическое задание. На настоящем приборе уравновешивающую массу измерили трижды: двести сорок пять, двести пятьдесят и двести пятьдесят пять граммов. Найдите силу, соответствующую средней массе. Величина жэ равна девяти целым восьми десятым ньютона на килограмм.
+en: Practical task. On real apparatus the balancing mass was measured three times: two hundred and forty-five, two hundred and fifty, and two hundred and fifty-five grams. Find the force for the mean mass. Take g as nine point eight newtons per kilogram.
+
+=texnika | texnika/0
+@texnika 0 | texnika/0
+uz: Zamonaviy fan va texnologiya.
+ru: Современная наука и технологии.
+en: Modern science and technology.
+@texnika 1 | texnika/1
+uz: Robotning sezgir barmog‘i. Panotak maqolasi mualliflari datchikni nol butun o‘ndan to‘rt nyutondan o‘n ikki nyutongacha bosim ostida sinagan. Mo‘rt buyumni ushlashda robot ikki xatodan qochadi: kam siqsa, buyum sirpanadi, ko‘p siqsa, sinadi. Sirt bo‘ylab va sirtga tik kuchlarni alohida bilish shu chegarani topishga yordam beradi.
+ru: Чуткий палец робота. Авторы статьи о датчике Панотак испытали его при нажатии от четырёх десятых ньютона до двенадцати ньютонов. Держа хрупкий предмет, робот избегает двух ошибок: сожмёт слабо — предмет выскользнет, сильно — треснет. Найти эту границу помогает раздельное измерение сил вдоль поверхности и перпендикулярно ей.
+en: A sensitive robot finger. The authors of the PanoTac paper tested the sensor under loads from zero point four newtons to twelve newtons. When holding something fragile, a robot must avoid two mistakes: too weak a grip and it slips, too strong and it breaks. Measuring the forces along the surface and at right angles to it separately helps find this limit.
+@texnika 2 | texnika/2/figcaption
+uz: Rasmda robot panjasi probirkani ushlab turibdi. Barmoqlar probirkani yon tomondan bosadi, ishqalanish kuchlari uni yuqoriga tutadi, og‘irlik kuchi pastga tortadi.
+ru: На рисунке захват робота держит пробирку. Пальцы давят на неё сбоку, силы трения удерживают её, сила тяжести тянет вниз.
+en: In the picture a robot gripper holds a test tube. The fingers press from the sides, friction holds it up, and gravity pulls it down.
+@texnika 3 | texnika/3/p/0
+uz: Bitta barmoqda o‘n ikki karra o‘ttiz ikkita nuqta bor, har biri uchta proyeksiyani beradi, o‘lchash sekundiga oltmish marta. Bir sekundda nechta son hosil bo‘ladi?
+ru: На одном пальце двенадцать на тридцать две точки, каждая даёт три проекции, измерение шестьдесят раз в секунду. Сколько чисел получается за секунду?
+en: One finger has twelve by thirty-two points, each gives three components, sixty times a second. How many numbers is that per second?
+@texnika 4 | texnika/4
+uz: Ulkan ko‘priklar. Ikki ming yigirma beshinchi yil yigirma sakkizinchi sentabrda Xitoyda Xuaszyan kanyoni ko‘prigi ochildi: yo‘l qismi suvdan olti yuz yigirma besh metr balandda, asosiy oralig‘i bir ming to‘rt yuz yigirma metr. Ochilishidan oldin u besh kunlik yuk sinovidan o‘tgan. Kabelli ko‘priklarda muhandis har bir kabelning tortish kuchini gorizontal va vertikal proyeksiyalarga ajratadi: vertikal qism yo‘lni ko‘taradi, gorizontal qismlar esa muvozanatlanishi kerak.
+ru: Огромные мосты. Двадцать восьмого сентября две тысячи двадцать пятого года в Китае открыли мост через каньон Хуацзян: проезжая часть на высоте шестьсот двадцать пять метров над водой, основной пролёт тысяча четыреста двадцать метров. Перед открытием он прошёл пятидневные испытания нагрузкой. В мостах с тросами инженер раскладывает натяжение каждого троса на горизонтальную и вертикальную проекции: вертикальная часть держит дорогу, а горизонтальные должны уравновешиваться.
+en: Giant bridges. On the twenty-eighth of September, twenty twenty-five, the Huajiang Canyon Bridge opened in China: its deck is six hundred and twenty-five metres above the water, and its main span is one thousand four hundred and twenty metres. Before opening it went through a five-day load test. In cable bridges an engineer resolves the pull of every cable into horizontal and vertical components: the vertical part holds up the road, while the horizontal parts must balance.
+@texnika 5 | texnika/5/figcaption
+uz: Fotosuratda Buyuk Britaniyadagi Ikkinchi Severn ko‘prigi. Minoraning ikki tomonidagi kabellar uni te bir va te ikki kuch bilan tortadi. Simmetrik juftlikda gorizontal qismlar bir-birini yo‘qotadi, yig‘indi minora bo‘ylab pastga yo‘naladi. Strelkalar uzunligi shartli.
+ru: На фотографии Второй Севернский мост, Великобритания. Тросы по обе стороны тянут пилон с силами тэ один и тэ два. В симметричной паре горизонтальные части уничтожают друг друга, а сумма направлена вниз вдоль пилона. Длина стрелок условная.
+en: The photograph shows the Second Severn Crossing in Great Britain. Cables on both sides pull the tower with forces T one and T two. In a symmetric pair the horizontal parts cancel, and the sum points down along the tower. The arrow lengths are schematic.
+@texnika 6 | texnika/6/p/0
+uz: Vantli ko‘prikda bir juft kabelning har biri to‘rt meganyuton kuch bilan tortiladi va gorizont bilan qirq gradus hosil qiladi. Bular shartli qiymatlar. Minoraga pastga yo‘nalgan umumiy kuch qancha?
+ru: В вантовом мосту каждый трос пары натянут с силой четыре меганьютона под углом сорок градусов к горизонту. Это условные значения. Чему равна общая сила, действующая на пилон вниз?
+en: In a cable-stayed bridge each cable of a pair is pulled with four meganewtons, at forty degrees to the horizontal. These are assumed values. What is the total downward force on the tower?
+@texnika 7 | texnika/7; texnika/8/tr/1
+uz: Bu bilim qayerda kerak? Robot panjasi. Hodisa: ushlash va sirpanish. Mavzudagi g‘oya: kuch proyeksiyalari. Kasb: robototexnik.
+ru: Где пригодятся эти знания? Захват робота. Явление: удержание и скольжение. Идея из темы: проекции силы. Профессия: робототехник.
+en: Where is this knowledge used? Robot gripper. Phenomenon: gripping and slipping. Idea from the topic: components of a force. Profession: robotics engineer.
+@texnika 8 | texnika/8/tr/2
+uz: Vantli ko‘prik. Hodisa: kabellar muvozanati. G‘oya: vektor yig‘indi. Kasb: ko‘prik muhandisi.
+ru: Вантовый мост. Явление: равновесие тросов. Идея: векторная сумма. Профессия: инженер-мостостроитель.
+en: Cable-stayed bridge. Phenomenon: balance of cables. Idea: vector sum. Profession: bridge engineer.
+@texnika 9 | texnika/8/tr/3
+uz: Tortuvchi kema. Hodisa: birgalikda tortish. G‘oya: parallelogramm qoidasi. Kasb: kema kapitani.
+ru: Буксир. Явление: совместная тяга. Идея: правило параллелограмма. Профессия: капитан судна.
+en: Tugboat. Phenomenon: pulling together. Idea: parallelogram rule. Profession: ship’s captain.
+@texnika 10 | texnika/8/tr/4
+uz: Suyak cho‘zish moslamasi. Hodisa: bemor oyog‘ini to‘g‘ri tortish. G‘oya: muvozanatlovchi kuch. Kasb: travmatolog.
+ru: Устройство для вытяжения кости. Явление: ровная тяга ноги пациента. Идея: уравновешивающая сила. Профессия: травматолог.
+en: Traction device for a broken bone. Phenomenon: pulling the patient’s leg straight. Idea: equilibrant. Profession: trauma surgeon.
+@texnika 11 | texnika/9
+uz: Matematika bilan bog‘lanish. Daftaringizda alfa burchakning nol, o‘ttiz gradus va hokazo, bir yuz sakson gradusgacha qiymatlari uchun ef kuchning alfaga bog‘liqligi jadvalini tuzing va grafigini chizing. U to‘g‘ri chiziqmi?
+ru: Связь с математикой. Составьте в тетради таблицу зависимости силы эф от угла альфа для значений ноль, тридцать градусов и так далее до ста восьмидесяти градусов и постройте график. Это прямая линия?
+en: Link with maths. In your notebook make a table of F as a function of alpha, for alpha equal to zero, thirty degrees, and so on, up to one hundred and eighty degrees, and draw its graph. Is it a straight line?
+
+=si | si/0
+@si 0 | si/0; si/1
+uz: Sun’iy intellekt bilan ishlash. Qoida. Sun’iy intellekt yordamchi, hakam emas. U bergan har bir sonni o‘zingiz qayta hisoblang yoki uch o‘lchamli laboratoriyada tekshiring.
+ru: Работа с искусственным интеллектом. Правило. Искусственный интеллект — помощник, а не судья. Каждое его число пересчитайте сами или проверьте в трёхмерной лаборатории.
+en: Working with artificial intelligence. Rule. Artificial intelligence is a helper, not a judge. Recalculate every number it gives you, or test it in the three D lab.
+@si 1 | si/3; si/4/li/0
+uz: Javobni tekshirish ro‘yxati. Birinchi. Yig‘indi ef bir va ef ikki ayirmasining moduli bilan ularning yig‘indisi orasidami?
+ru: Список для проверки ответа. Первое. Лежит ли сумма между модулем разности эф один и эф два и их суммой?
+en: Checklist for the answer. One. Is the sum between the magnitude of F one minus F two, and F one plus F two?
+@si 2 | si/4/li/1
+uz: Ikkinchi. Burchak qaysi o‘qdan sanalgani aytilganmi?
+ru: Второе. Сказано ли, от какой оси отсчитан угол?
+en: Two. Does it say from which axis the angle is measured?
+@si 3 | si/4/li/2
+uz: Uchinchi. Kalkulyator gradus rejimidami?
+ru: Третье. Калькулятор в режиме градусов?
+en: Three. Is the calculator in degree mode?
+@si 4 | si/4/li/3
+uz: To‘rtinchi. Ef iksning kvadrati qo‘shuv ef igrekning kvadrati teng ef ning kvadrati, degan tenglik bajariladimi?
+ru: Четвёртое. Выполняется ли равенство: эф икс в квадрате плюс эф игрек в квадрате равно эф в квадрате?
+en: Four. Does F sub x squared, plus F sub y squared, equal F squared?
+@si 5 | si/5
+uz: Xavfsizlik. Sun’iy intellektga ism-familiya, manzil, telefon raqami yoki suratingizni yozmang.
+ru: Безопасность. Не сообщайте искусственному интеллекту имя и фамилию, адрес, номер телефона и не отправляйте свои фотографии.
+en: Safety. Do not give an artificial intelligence your full name, address, phone number or photo.
+
+=xatolar | xatolar/0
+@xatolar 0 | xatolar/0
+uz: Tipik xatolar.
+ru: Типичные ошибки.
+en: Common mistakes.
+@xatolar 1 | xatolar/1/tr/1
+uz: Birinchi noto‘g‘ri tasavvur: uch nyuton va to‘rt nyuton kuchlar doim yetti nyuton beradi. Qarshi misol: tik yo‘nalishda besh nyuton, qarama-qarshi yo‘nalishda bir nyuton. O‘zingizni tekshiring: yig‘indi yetti nyuton bo‘ladigan yagona burchak qaysi?
+ru: Первое неверное представление: силы три ньютона и четыре ньютона всегда дают семь ньютонов. Контрпример: перпендикулярно — пять ньютонов, в противоположные стороны — один ньютон. Проверьте себя: при каком единственном угле сумма равна семи ньютонам?
+en: Misconception one: three newtons and four newtons always give seven newtons. Counterexample: at right angles five newtons, in opposite directions one newton. Check yourself: what is the only angle at which the sum is seven newtons?
+@xatolar 2 | xatolar/1/tr/2
+uz: Ikkinchi noto‘g‘ri tasavvur: kuchning ikki qismi yig‘indisi kuchning o‘ziga teng, ya’ni ef iks qo‘shuv ef igrek teng ef. Qarshi misol: ellik nyuton, o‘ttiz besh gradus. Qirq bir qo‘shuv yigirma sakkiz butun o‘ndan yetti teng oltmish to‘qqiz butun o‘ndan yetti nyuton, ellik nyuton emas. Kvadratlari qo‘shiladi. O‘zingizni tekshiring: qaysi burchakda ef iks qo‘shuv ef igrek teng ef bo‘ladi?
+ru: Второе неверное представление: сумма двух частей силы равна самой силе, то есть эф икс плюс эф игрек равно эф. Контрпример: пятьдесят ньютонов, тридцать пять градусов. Сорок один плюс двадцать восемь целых семь десятых — это шестьдесят девять целых семь десятых ньютона, а не пятьдесят ньютонов. Складываются квадраты. Проверьте себя: при каком угле эф икс плюс эф игрек равно эф?
+en: Misconception two: the two parts of a force add up to the force, F sub x plus F sub y equals F. Counterexample: fifty newtons, thirty-five degrees. Forty-one plus twenty-eight point seven is sixty-nine point seven newtons, not fifty newtons. It is the squares that add. Check yourself: at what angle is F sub x plus F sub y equal to F?
+@xatolar 3 | xatolar/1/tr/3
+uz: Uchinchi noto‘g‘ri tasavvur: gorizontal proyeksiya doim kosinus bilan topiladi. Qarshi misol: burchak vertikaldan berilsa, gorizontal proyeksiya ef karra sinus beta bo‘ladi. O‘zingizni tekshiring: arqon vertikal bilan yigirma gradus hosil qilsa, ef iks qanday topiladi?
+ru: Третье неверное представление: горизонтальную проекцию всегда находят через косинус. Контрпример: если угол дан от вертикали, горизонтальная проекция равна эф, умноженное на синус бета. Проверьте себя: как найти эф икс, если верёвка составляет двадцать градусов с вертикалью?
+en: Misconception three: the horizontal component always uses the cosine. Counterexample: if the angle is given from the vertical, the horizontal component is F sine beta. Check yourself: how do you find F sub x, if the rope makes twenty degrees with the vertical?
+@xatolar 4 | xatolar/1/tr/4
+uz: To‘rtinchi noto‘g‘ri tasavvur: muvozanatlovchi kuch va teng ta’sir etuvchi kuch bitta narsa. Qarshi misol: modullari teng, yo‘nalishlari qarama-qarshi. O‘zingizni tekshiring: ef teng besh nyuton, ellik uch gradus bo‘lsa, muvozanatlovchi kuch burchagi qancha?
+ru: Четвёртое неверное представление: уравновешивающая сила и равнодействующая — одно и то же. Контрпример: модули равны, направления противоположны. Проверьте себя: если эф равно пять ньютонов под углом пятьдесят три градуса, каков угол уравновешивающей силы?
+en: Misconception four: the equilibrant and the resultant are the same thing. Counterexample: their magnitudes are equal, their directions are opposite. Check yourself: if F is five newtons at fifty-three degrees, what is the angle of the equilibrant?
+@xatolar 5 | xatolar/1/tr/5
+uz: Beshinchi noto‘g‘ri tasavvur: sim qancha tarang tortilsa, chiroqni shuncha oson ushlaydi. Qarshi misol: olti kilogrammli chiroq uchun o‘n sakkiz gradusda te taxminan to‘qson besh nyuton, besh gradusda te taxminan uch yuz o‘ttiz yetti nyuton. O‘zingizni tekshiring: taranglik og‘irlikning yarmiga teng bo‘ladigan burchak qaysi?
+ru: Пятое неверное представление: чем туже натянут трос, тем легче ему держать фонарь. Контрпример: для фонаря массой шесть килограммов при восемнадцати градусах тэ приблизительно девяносто пять ньютонов, при пяти градусах тэ приблизительно триста тридцать семь ньютонов. Проверьте себя: при каком угле натяжение равно половине веса?
+en: Misconception five: the tighter the cable, the more easily it holds the lamp. Counterexample: for a six kilogram lamp, at eighteen degrees T is approximately ninety-five newtons, at five degrees T is approximately three hundred and thirty-seven newtons. Check yourself: at what angle is the tension half the weight?
+
+=blits | blits/0
+@blits 0 | blits/0; blits/1
+uz: Blits-so‘rov. Javobni ovoz chiqarib ayting, keyin nazariya bilan solishtiring.
+ru: Блиц-опрос. Скажите ответ вслух, затем сверьтесь с теорией.
+en: Quick-fire questions. Say the answer aloud, then compare with the theory.
+@blits 1 | blits/2/li/0
+uz: Kuchni to‘liq tasvirlash uchun nimalarni bilish kerak?
+ru: Что нужно знать, чтобы полностью описать силу?
+en: What must you know to describe a force completely?
+@blits 2 | blits/2/li/1
+uz: Ikki kuch yig‘indisi qachon eng kichik bo‘ladi?
+ru: Когда сумма двух сил наименьшая?
+en: When is the sum of two forces smallest?
+@blits 3 | blits/2/li/2
+uz: Proyeksiyaning manfiy ishorasi nimani bildiradi?
+ru: Что означает отрицательный знак проекции?
+en: What does a negative sign of a component mean?
+@blits 4 | blits/2/li/3
+uz: Kuchlar stolida shtift nima uchun kerak?
+ru: Для чего на столе сил нужен штифт?
+en: What is the pin on a force table for?
+@blits 5 | blits/2/li/4
+uz: Nega elektr simlari biroz osilib turadi?
+ru: Почему электрические провода немного провисают?
+en: Why do power lines sag a little?
+
+=refleksiya | refleksiya/0
+@refleksiya 0 | refleksiya/0; refleksiya/1; refleksiya/2
+uz: Refleksiya. Dars boshidagi farazingizga qayting. Laboratoriya natijasi uni tasdiqladimi? Quyidagi savollarga o‘z dalilingiz bilan javob bering.
+ru: Рефлексия. Вернитесь к своей гипотезе в начале урока. Подтвердил ли её результат лаборатории? Ответьте на вопросы ниже, приводя свои доводы.
+en: Reflection. Go back to your prediction at the start of the lesson. Did the lab confirm it? Answer the questions below using your own evidence.
+@refleksiya 1 | refleksiya/3/li/0
+uz: Qanday hodisani kuzatdim?
+ru: Какое явление я наблюдал?
+en: What phenomenon did I observe?
+@refleksiya 2 | refleksiya/3/li/1
+uz: U qanday va nima sababdan yuz berdi?
+ru: Как и почему оно произошло?
+en: How and why did it happen?
+@refleksiya 3 | refleksiya/3/li/2
+uz: Buni kundalik hayotda qayerda ko‘raman?
+ru: Где я вижу это в повседневной жизни?
+en: Where do I see this in everyday life?
+@refleksiya 4 | refleksiya/3/li/3
+uz: Qaysi qonuniyat uni tushuntiradi va u qachon amal qiladi?
+ru: Какая закономерность его объясняет и когда она действует?
+en: Which law explains it, and when does it apply?
+@refleksiya 5 | refleksiya/3/li/4
+uz: Uni qanday tekshiraman, nimani o‘lchayman?
+ru: Как я это проверю, что буду измерять?
+en: How will I test it, and what will I measure?
+@refleksiya 6 | refleksiya/3/li/5
+uz: Qaysi qurilmada u qanday vazifani bajaradi?
+ru: В каком устройстве и для чего это используется?
+en: In which device is it used, and what does it do there?
+@refleksiya 7 | refleksiya/3/li/6
+uz: Bu bilim menga qanday qaror qabul qilishda yordam beradi?
+ru: Какое решение помогут мне принять эти знания?
+en: What decision will this knowledge help me make?
+@refleksiya 8 | refleksiya/3/li/7
+uz: Shu bilim bilan qanday muammoni hal qilaman?
+ru: Какую проблему я решу с помощью этих знаний?
+en: What problem can I solve with this knowledge?
