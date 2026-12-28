@@ -1,0 +1,17 @@
+/* Mavzu bayoni pleyeri (js/bayon.js). Tugma va ranglar darslik.css dagi .yaf-player / .f7-player dan, bu yerda joylashuv va xabar qatori. */
+.bayon { flex-wrap:wrap; justify-content:center; width:max-content; border-radius:26px; }
+.bayon .bol select { width:clamp(12rem,24vw,20rem); text-overflow:ellipsis; }
+.bayon .tm { min-width:6.9em; text-align:center; white-space:nowrap; }
+.bayon .hol { flex:1 0 0; width:0; min-width:100%; margin:0;   /* xabar panelni kengaytirmaydi, o'z qatorida turadi */
+  padding:0 .6rem .15rem; text-align:center; font-size:.8rem; line-height:1.35; color:#e2e8f0; }
+.bayon .hol:empty { display:none; }
+.bayon button[aria-disabled="true"] { opacity:.45; cursor:default; }
+[data-theme="light"] .bayon button.main { background:linear-gradient(135deg,#2563eb,#0891b2); border-color:transparent; }
+[data-theme="light"] .bayon .hol { color:#334155; }
+[data-theme="light"] .bayon .tm { color:#475569; }
+@media (max-width:560px) {
+  .bayon { width:calc(100vw - 16px); }
+  .bayon .bol { flex:1 1 calc(100% - 7rem); }
+  .bayon .bol select { width:100%; }
+  .bayon select { height:40px; }
+}

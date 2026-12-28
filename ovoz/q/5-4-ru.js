@@ -1,0 +1,1 @@
+/* ru-RU-SvetlanaNeural: sun'iy ovoz */(window.F10_OVOZ??=[]).push({"src":"ovoz/q/5-4-ru.mp3","t":{"T5_4P07-y0":[0.0,4.12],"T5_4P09-y1":[4.32,5.83],"T5_4P10-y0":[10.35,5.93],"T5_4M01-y1":[16.48,4.48]}})

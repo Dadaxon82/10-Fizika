@@ -1,0 +1,1 @@
+/* uz-UZ-SardorNeural: sun'iy ovoz */(window.F10_OVOZ??=[]).push({"src":"ovoz/q/7-7-uz.mp3","t":{"T7_7M05-y0":[0.0,4.01],"T7_7M06-y0":[4.21,6.11],"T7_7P07-y1":[10.52,7.82],"T7_7P10-y0":[18.54,5.66]}})
