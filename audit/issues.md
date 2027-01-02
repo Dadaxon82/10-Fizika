@@ -3,7 +3,7 @@
 Yangilangan: 2027-01-02. Boshlang‘ich versiya: `e8efe69` va uning ustidagi commit qilinmagan nusxa (2026-12-29 da egasi uni oraliq holatda `b229bcf` bilan saqlagan).
 **yuqori** — o‘quvchi noto‘g‘ri ma’lumot oladi yoki funksiya ishlamaydi; **o‘rta** — ishlaydi, lekin mazmun, til yoki belgi xato; **past** — ko‘rinish yoki qulaylik.
 
-Tuzatilgan: 110 ta. Ochiq: 4 ta (hammasi past darajali). Bundan tashqari, cheklovlar bo‘limiga qarang.
+Tuzatilgan: 111 ta. Ochiq: 4 ta (hammasi past darajali). Bundan tashqari, cheklovlar bo‘limiga qarang.
 
 ## A. 1.1-mavzu (1-bosqich): tuzatildi va qayta sinaldi
 
@@ -865,6 +865,14 @@ Tuzatilgan: 110 ta. Ochiq: 4 ta (hammasi past darajali). Bundan tashqari, cheklo
 - **Tuzatish:** kunduzgi rejim uchun och fon qo‘shildi (`css/darslik.css`).
 - **Oldin → keyin:** kontrast 1,1 → 11,9 (talab 4,5). 306 sahifadagi har bir testning birinchi savolida hamma variant ikki rejimda tekshirildi (3 372 ta): yetarsizi 0.
 - **Dalil:** `dalil/kontrast.json`, `natija/hover-test-f.jsonl`, `natija/kontrast-hover-f.json`.
+
+### F10-205 · o‘rta · Bayondagi javob maydoni «4,2·10⁻³» ko‘rinishida yozilgan to‘g‘ri javobni qabul qilmaydi
+- **Manzil:** `mavzu-N-N` dagi javob maydonlari, uch tilda: 153 sahifa.
+- **Takrorlash:** javobni darslikdagidek yozing: «4,2·10⁻³ J» yoki minusni uzun chiziqcha bilan «–5 m» → «birligini tanimadim» yoki «Sonni tanib bo‘lmadi» xabari chiqadi. Mashq, masala va laboratoriya maydonlari bu yozuvlarni qabul qilardi.
+- **Sabab:** `js/darslik7.js` dagi sonni o‘qish kodi faqat `10^-3` ni va qisqa chiziqchani bilgan.
+- **Tuzatish:** yuqori indeksli daraja va uzun chiziqcha ham o‘qiladi. Tuzatish loyiha papkasiga boshqa ish oynasidan kelgan va `7bf2979` commitiga izohsiz tushgan edi, tekshiruv undan keyin o‘tkazildi.
+- **Oldin → keyin:** 1 365 maydonga 6 807 marta yozib ko‘rildi: to‘g‘risi qabul qilindi, ataylab buzilgani (boshqa daraja, teskari ishora) rad etildi, xato 0. Kodning eski va yangi holati 32 840 ta yozuvda solishtirildi: farq faqat shu ikki belgi bor joyda.
+- **Dalil:** `natija/daraja-test.json`.
 
 ## C. Ochiq
 
