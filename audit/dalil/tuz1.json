@@ -1,0 +1,4869 @@
+[
+{
+"kod": "F10-109",
+"eski": "g = g = …",
+"yangi": "g = …",
+"joy": [
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-4",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:masala-1-5",
+"en:mashq-1-4",
+"en:mashq-1-4",
+"en:mashq-1-4",
+"en:mashq-1-4",
+"en:mashq-1-4",
+"en:mashq-1-5",
+"en:mashq-1-5",
+"en:mashq-1-5",
+"en:mashq-1-5",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-4",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:masala-1-5",
+"uz:mashq-1-4",
+"uz:mashq-1-4",
+"uz:mashq-1-4",
+"uz:mashq-1-4",
+"uz:mashq-1-4",
+"uz:mashq-1-5",
+"uz:mashq-1-5",
+"uz:mashq-1-5",
+"uz:mashq-1-5",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-4",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:masala-1-5",
+"ru:mashq-1-4",
+"ru:mashq-1-4",
+"ru:mashq-1-4",
+"ru:mashq-1-4",
+"ru:mashq-1-4",
+"ru:mashq-1-5",
+"ru:mashq-1-5",
+"ru:mashq-1-5",
+"ru:mashq-1-5",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:masala-1-4",
+"ru:masala-1-4",
+"en:masala-1-4",
+"uz:mashq-1-4",
+"ru:mashq-1-4",
+"en:mashq-1-4",
+"uz:mashq-1-4",
+"ru:mashq-1-4",
+"en:mashq-1-4",
+"uz:mashq-1-4",
+"ru:mashq-1-4",
+"en:mashq-1-4",
+"uz:mashq-1-4",
+"ru:mashq-1-4",
+"en:mashq-1-4",
+"uz:mashq-1-4",
+"ru:mashq-1-4",
+"en:mashq-1-4",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:masala-1-5",
+"ru:masala-1-5",
+"en:masala-1-5",
+"uz:mashq-1-5",
+"ru:mashq-1-5",
+"en:mashq-1-5",
+"uz:mashq-1-5",
+"ru:mashq-1-5",
+"en:mashq-1-5",
+"uz:mashq-1-5",
+"ru:mashq-1-5",
+"en:mashq-1-5",
+"uz:mashq-1-5",
+"ru:mashq-1-5",
+"en:mashq-1-5"
+]
+},
+{
+"kod": "F10-110",
+"eski": "F_{nat}",
+"yangi": "F_{net}",
+"joy": [
+"en:mashq-1-3"
+]
+},
+{
+"kod": "F10-110",
+"eski": "A_f = mgh",
+"yangi": "A_u = mgh",
+"joy": [
+"en:mashq-1-7"
+]
+},
+{
+"kod": "F10-110",
+"eski": "F_{ishq}",
+"yangi": "F_{fr}",
+"joy": [
+"en:mashq-1-7"
+]
+},
+{
+"kod": "F10-110",
+"eski": "A_{chet}",
+"yangi": "A_{ext}",
+"joy": [
+"en:mashq-8-2",
+"en:mavzu-8-2",
+"en:mavzu-8-2"
+]
+},
+{
+"kod": "F10-110",
+"eski": "I_{q.t.}",
+"yangi": "I_{sc}",
+"joy": [
+"en:mashq-8-2"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 1 · TEKISLIKDAGI HARAKAT",
+"yangi": "CHAPTER 1 · MOTION IN A PLANE",
+"joy": [
+"en:mavzu-1-2",
+"en:mavzu-1-3",
+"en:mavzu-1-4",
+"en:mavzu-1-5",
+"en:mavzu-1-6",
+"en:mavzu-1-7"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 2 · AYLANMA HARAKAT, GRAVITATSIYA VA TO‘QNASHUV",
+"yangi": "CHAPTER 2 · CIRCULAR MOTION, GRAVITATION AND COLLISIONS",
+"joy": [
+"en:mavzu-2-1",
+"en:mavzu-2-2",
+"en:mavzu-2-3",
+"en:mavzu-2-4",
+"en:mavzu-2-5",
+"en:mavzu-2-6"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 3 · STATIKA VA SUYUQLIK OQIMI",
+"yangi": "CHAPTER 3 · STATICS AND FLUID FLOW",
+"joy": [
+"en:mavzu-3-1",
+"en:mavzu-3-2",
+"en:mavzu-3-3",
+"en:mavzu-3-4",
+"en:mavzu-3-5",
+"en:mavzu-3-6"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 4 · MEXANIK TEBRANISHLAR VA TO‘LQINLAR",
+"yangi": "CHAPTER 4 · MECHANICAL OSCILLATIONS AND WAVES",
+"joy": [
+"en:mavzu-4-1",
+"en:mavzu-4-2",
+"en:mavzu-4-3",
+"en:mavzu-4-4",
+"en:mavzu-4-5",
+"en:mavzu-4-6",
+"en:mavzu-4-7",
+"en:mavzu-4-8"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 5 · MOLEKULYAR-KINETIK NAZARIYA VA MODDA XOSSALARI",
+"yangi": "CHAPTER 5 · KINETIC THEORY AND PROPERTIES OF MATTER",
+"joy": [
+"en:mavzu-5-1",
+"en:mavzu-5-2",
+"en:mavzu-5-3",
+"en:mavzu-5-4",
+"en:mavzu-5-5",
+"en:mavzu-5-6",
+"en:mavzu-5-7",
+"en:mavzu-5-8",
+"en:mavzu-5-9"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 6 · TERMODINAMIKA",
+"yangi": "CHAPTER 6 · THERMODYNAMICS",
+"joy": [
+"en:mavzu-6-1",
+"en:mavzu-6-2",
+"en:mavzu-6-3",
+"en:mavzu-6-4"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 7 · ELEKTR MAYDON",
+"yangi": "CHAPTER 7 · ELECTRIC FIELD",
+"joy": [
+"en:mavzu-7-1",
+"en:mavzu-7-2",
+"en:mavzu-7-3",
+"en:mavzu-7-4",
+"en:mavzu-7-5",
+"en:mavzu-7-6",
+"en:mavzu-7-7"
+]
+},
+{
+"kod": "F10-103",
+"eski": "CHAPTER 8 · O‘ZGARMAS TOK QONUNLARI",
+"yangi": "CHAPTER 8 · LAWS OF DIRECT CURRENT",
+"joy": [
+"en:mavzu-8-1",
+"en:mavzu-8-2",
+"en:mavzu-8-3",
+"en:mavzu-8-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Новый рекорд: 151 K",
+"yangi": "Новый рекорд: 151 К",
+"joy": [
+"ru:haqida"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На трёх расстояниях снимите F и вычислите G = Fr²/(m₁m₂). Массы варианта не меняйте. F в наноньютонах: 1 нН = 10⁻⁹ N.",
+"yangi": "На трёх расстояниях снимите F и вычислите G = Fr²/(m₁m₂). Массы варианта не меняйте. F в наноньютонах: 1 нН = 10⁻⁹ Н.",
+"joy": [
+"ru:lab-2-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите ε неизвестного диэлектрика (S = 400 см², ε₀S = 354 pF·mm).",
+"yangi": "Найдите ε неизвестного диэлектрика (S = 400 см², ε₀S = 354 пФ·мм).",
+"joy": [
+"ru:lab-7-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "m1, kg",
+"yangi": "m1, кг",
+"joy": [
+"ru:masala-1-2",
+"ru:masala-1-2",
+"ru:masala-1-2",
+"ru:masala-1-3",
+"ru:masala-1-3",
+"ru:masala-1-7",
+"ru:masala-2-3",
+"ru:masala-2-6",
+"ru:masala-2-6",
+"ru:masala-3-1",
+"ru:masala-3-3",
+"ru:masala-4-1",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:mashq-1-1",
+"ru:mashq-1-2",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-3-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "m2, kg",
+"yangi": "m2, кг",
+"joy": [
+"ru:masala-1-2",
+"ru:masala-1-3",
+"ru:masala-1-3",
+"ru:masala-1-7",
+"ru:masala-2-3",
+"ru:masala-2-6",
+"ru:masala-2-6",
+"ru:masala-3-3",
+"ru:masala-4-1",
+"ru:masala-5-2",
+"ru:mashq-1-1",
+"ru:mashq-1-2",
+"ru:mashq-1-3",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-2-6",
+"ru:mashq-3-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M, kg",
+"yangi": "M, кг",
+"joy": [
+"ru:masala-1-3",
+"ru:masala-3-3",
+"ru:masala-5-8",
+"ru:masala-5-8",
+"ru:mashq-5-8",
+"ru:mashq-5-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "m, kg",
+"yangi": "m, кг",
+"joy": [
+"ru:masala-1-6",
+"ru:masala-1-7",
+"ru:masala-1-7",
+"ru:masala-2-2",
+"ru:masala-2-2",
+"ru:masala-2-2",
+"ru:masala-2-5",
+"ru:masala-2-6",
+"ru:masala-2-6",
+"ru:masala-3-1",
+"ru:masala-3-1",
+"ru:masala-3-1",
+"ru:masala-3-2",
+"ru:masala-3-3",
+"ru:masala-3-3",
+"ru:masala-3-4",
+"ru:masala-3-5",
+"ru:masala-4-2",
+"ru:masala-4-2",
+"ru:masala-4-4",
+"ru:masala-4-4",
+"ru:masala-4-4",
+"ru:masala-4-5",
+"ru:masala-4-8",
+"ru:masala-4-8",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-8",
+"ru:masala-5-8",
+"ru:masala-5-8",
+"ru:masala-7-1",
+"ru:masala-7-1",
+"ru:masala-7-2",
+"ru:masala-7-4",
+"ru:masala-7-5",
+"ru:masala-7-5",
+"ru:masala-7-5",
+"ru:masala-7-5",
+"ru:masala-7-7",
+"ru:mashq-1-7",
+"ru:mashq-1-7",
+"ru:mashq-1-7",
+"ru:mashq-1-7",
+"ru:mashq-2-2",
+"ru:mashq-2-2",
+"ru:mashq-2-2",
+"ru:mashq-2-5",
+"ru:mashq-2-5",
+"ru:mashq-3-1",
+"ru:mashq-3-3",
+"ru:mashq-3-6",
+"ru:mashq-4-1",
+"ru:mashq-4-2",
+"ru:mashq-4-2",
+"ru:mashq-4-4",
+"ru:mashq-4-8",
+"ru:mashq-5-1",
+"ru:mashq-5-2",
+"ru:mashq-5-2",
+"ru:mashq-5-2",
+"ru:mashq-5-5",
+"ru:mashq-5-8",
+"ru:mashq-5-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "проверю единицы: N · m = J",
+"yangi": "проверю единицы: Н · м = Дж",
+"joy": [
+"ru:masala-1-7",
+"ru:masala-1-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Космонавт m = 70 кг, масса Луны M = 7,35 · 10²² kg, радиус R = 1740 км.",
+"yangi": "Космонавт m = 70 кг, масса Луны M = 7,35 · 10²² кг, радиус R = 1740 км.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "С какой силой его притягивает Луна? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "С какой силой его притягивает Луна? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите силу притяжения. G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Найдите силу притяжения. G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:mashq-2-3",
+"ru:masala-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите массу Земли. G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Найдите массу Земли. G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса Солнца M = 1,99 · 10³⁰ kg, Земли m = 5,97 · 10²⁴ kg, расстояние r = 1,5 · 10⁸ km.",
+"yangi": "Масса Солнца M = 1,99 · 10³⁰ кг, Земли m = 5,97 · 10²⁴ кг, расстояние r = 1,5 · 10⁸ км.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Какое ускорение сообщает Земле Солнце? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Какое ускорение сообщает Земле Солнце? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "С какой силой они притягиваются? G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "С какой силой они притягиваются? G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "ρ, kg/m³",
+"yangi": "ρ, кг/м³",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-3-5",
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите среднюю плотность. G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "Найдите среднюю плотность. G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "До Земли r₁ = 300 000 км, до Луны r₂ = 84 000 км. Масса Земли M = 5,97 · 10²⁴ kg, Луны m = 7,35 · 10²² kg.",
+"yangi": "До Земли r₁ = 300 000 км, до Луны r₂ = 84 000 км. Масса Земли M = 5,97 · 10²⁴ кг, Луны m = 7,35 · 10²² кг.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Каково результирующее ускорение корабля? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Каково результирующее ускорение корабля? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Избыточная масса руды m = 4 · 10⁹ kg, её центр на r = 250 м ниже прибора.",
+"yangi": "Избыточная масса руды m = 4 · 10⁹ кг, её центр на r = 250 м ниже прибора.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На сколько увеличится g? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "На сколько увеличится g? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Чувствительность прибора 10⁻⁷ m/s². Найдёте ли вы руду?",
+"yangi": "Чувствительность прибора 10⁻⁷ м/с². Найдёте ли вы руду?",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Каким может быть наибольшее расстояние между центрами? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Каким может быть наибольшее расстояние между центрами? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Рост l = 1,9 м, скорость прыжка v = 3 м/с. Масса Марса M = 6,42 · 10²³ kg, радиус R = 3390 км.",
+"yangi": "Рост l = 1,9 м, скорость прыжка v = 3 м/с. Масса Марса M = 6,42 · 10²³ кг, радиус R = 3390 км.",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На какой наименьшей высоте сделать потолок? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "На какой наименьшей высоте сделать потолок? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-3",
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса Луны M = 7,35 · 10²² kg, радиус R = 1740 км.",
+"yangi": "Масса Луны M = 7,35 · 10²² кг, радиус R = 1740 км.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Какова скорость корабля? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Какова скорость корабля? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса Марса M = 6,42 · 10²³ kg, радиус R = 3390 км.",
+"yangi": "Масса Марса M = 6,42 · 10²³ кг, радиус R = 3390 км.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите вторую космическую скорость. G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Найдите вторую космическую скорость. G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Радиус орбиты Земли r = 1,5 · 10⁸ km, период T = 8766 ч.",
+"yangi": "Радиус орбиты Земли r = 1,5 · 10⁸ км, период T = 8766 ч.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите массу Солнца. G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "Найдите массу Солнца. G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Во сколько раз ответ больше массы Земли (6·10²⁴ kg)?",
+"yangi": "Во сколько раз ответ больше массы Земли (6·10²⁴ кг)?",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость v = 5 км/с, масса Земли M = 5,97 · 10²⁴ kg, радиус R = 6370 км.",
+"yangi": "Скорость v = 5 км/с, масса Земли M = 5,97 · 10²⁴ кг, радиус R = 6370 км.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На какой высоте спутник? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "На какой высоте спутник? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "От центра Земли ближняя точка r₁ = 6670 км, дальняя r₂ = 42 200 км. Масса Земли M = 5,97 · 10²⁴ kg.",
+"yangi": "От центра Земли ближняя точка r₁ = 6670 км, дальняя r₂ = 42 200 км. Масса Земли M = 5,97 · 10²⁴ кг.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите период обращения. G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "Найдите период обращения. G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:masala-2-4",
+"ru:mashq-2-4",
+"ru:masala-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Марсианские сутки T = 24,6 ч, масса M = 6,42 · 10²³ kg, радиус R = 3390 км.",
+"yangi": "Марсианские сутки T = 24,6 ч, масса M = 6,42 · 10²³ кг, радиус R = 3390 км.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На какую высоту вывести спутник? G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "На какую высоту вывести спутник? G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:masala-2-4",
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Орбитальная скорость v = 30 км/с, радиус орбиты R = 1,5 · 10⁸ km.",
+"yangi": "Орбитальная скорость v = 30 км/с, радиус орбиты R = 1,5 · 10⁸ км.",
+"joy": [
+"ru:masala-2-5",
+"ru:masala-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Радиусы орбит r₁ = 6670 км и r₂ = 6970 км. Масса Земли M = 5,97 · 10²⁴ kg.",
+"yangi": "Радиусы орбит r₁ = 6670 км и r₂ = 6970 км. Масса Земли M = 5,97 · 10²⁴ кг.",
+"joy": [
+"ru:masala-2-5",
+"ru:masala-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На сколько отличаются круговые скорости? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "На сколько отличаются круговые скорости? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:masala-2-5",
+"ru:masala-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Радиус орбиты r = 6770 км, снижение d = 10 км. Масса Земли M = 5,97 · 10²⁴ kg.",
+"yangi": "Радиус орбиты r = 6770 км, снижение d = 10 км. Масса Земли M = 5,97 · 10²⁴ кг.",
+"joy": [
+"ru:masala-2-5",
+"ru:masala-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На сколько секунд сократится период? G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "На сколько секунд сократится период? G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:masala-2-5",
+"ru:masala-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость зонда v = 6 км/с, масса астероида M = 4 · 10⁹ kg. Нужное изменение скорости u = 0,1 см/с.",
+"yangi": "Скорость зонда v = 6 км/с, масса астероида M = 4 · 10⁹ кг. Нужное изменение скорости u = 0,1 см/с.",
+"joy": [
+"ru:masala-2-6",
+"ru:masala-2-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "С какой скоростью течёт кровь в капиллярах (cm/s)?",
+"yangi": "С какой скоростью течёт кровь в капиллярах (см/с)?",
+"joy": [
+"ru:masala-3-4",
+"ru:masala-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "ν, Hz",
+"yangi": "ν, Гц",
+"joy": [
+"ru:masala-4-5",
+"ru:masala-4-7",
+"ru:masala-4-7",
+"ru:masala-4-8",
+"ru:masala-4-8",
+"ru:mashq-4-1",
+"ru:masala-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На каком расстоянии лад от конца (cm)?",
+"yangi": "На каком расстоянии лад от конца (см)?",
+"joy": [
+"ru:masala-4-6",
+"ru:masala-4-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "μ1, kg/m",
+"yangi": "μ1, кг/м",
+"joy": [
+"ru:masala-4-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "μ2, kg/m",
+"yangi": "μ2, кг/м",
+"joy": [
+"ru:masala-4-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Кто движется? → приближается? → знак → m/s → сравнить ν′ с ν.",
+"yangi": "Кто движется? → приближается? → знак → м/с → сравнить ν′ с ν.",
+"joy": [
+"ru:masala-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "f, Hz",
+"yangi": "f, Гц",
+"joy": [
+"ru:masala-4-7",
+"ru:masala-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "μ, kg/m",
+"yangi": "μ, кг/м",
+"joy": [
+"ru:masala-4-8",
+"ru:mashq-4-5",
+"ru:mashq-4-5",
+"ru:mashq-4-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A, cm",
+"yangi": "A, см",
+"joy": [
+"ru:masala-4-8",
+"ru:masala-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M, kg/mol",
+"yangi": "M, кг/моль",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-1",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-3",
+"ru:masala-5-3",
+"ru:masala-5-3",
+"ru:masala-5-3",
+"ru:masala-5-3",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-6-2",
+"ru:masala-6-2",
+"ru:mashq-5-1",
+"ru:mashq-5-1",
+"ru:mashq-5-1",
+"ru:mashq-5-1",
+"ru:mashq-5-2",
+"ru:mashq-5-2",
+"ru:mashq-5-2",
+"ru:mashq-5-2",
+"ru:mashq-5-2",
+"ru:mashq-5-3",
+"ru:mashq-5-3",
+"ru:mashq-5-4",
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Ученик получил массу молекулы кислорода 5,3·10⁻²³ kg. Он не перевёл граммы в килограммы.",
+"yangi": "Ученик получил массу молекулы кислорода 5,3·10⁻²³ кг. Он не перевёл граммы в килограммы.",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "5,3·10⁻²⁶ kg",
+"yangi": "5,3·10⁻²⁶ кг",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "5,3·10⁻²³ kg",
+"yangi": "5,3·10⁻²³ кг",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "5,3·10⁻²⁰ kg",
+"yangi": "5,3·10⁻²⁰ кг",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "V, mm³",
+"yangi": "V, мм³",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D, cm",
+"yangi": "D, см",
+"joy": [
+"ru:masala-5-1",
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Шарик наполнили гелием при 0 °Кл и нормальном давлении. При этом 1 моль газа занимает 22,4 л.",
+"yangi": "Шарик наполнили гелием при 0 °C и нормальном давлении. При этом 1 моль газа занимает 22,4 л.",
+"joy": [
+"ru:masala-5-2",
+"ru:masala-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M1, kg/mol",
+"yangi": "M1, кг/моль",
+"joy": [
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-3",
+"ru:masala-5-6",
+"ru:mashq-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M2, kg/mol",
+"yangi": "M2, кг/моль",
+"joy": [
+"ru:masala-5-2",
+"ru:masala-5-2",
+"ru:masala-5-3",
+"ru:masala-5-6",
+"ru:mashq-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "ν, mol",
+"yangi": "ν, моль",
+"joy": [
+"ru:masala-5-2",
+"ru:masala-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Средняя кинетическая энергия молекулы E = 8,28 · 10⁻²¹ J.",
+"yangi": "Средняя кинетическая энергия молекулы E = 8,28 · 10⁻²¹ Дж.",
+"joy": [
+"ru:masala-5-3",
+"ru:masala-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "400 К — это сколько °Кл?",
+"yangi": "400 К — это сколько °C?",
+"joy": [
+"ru:masala-5-3",
+"ru:masala-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "127 °Кл",
+"yangi": "127 °C",
+"joy": [
+"ru:masala-5-3",
+"ru:masala-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "673 °Кл",
+"yangi": "673 °C",
+"joy": [
+"ru:masala-5-3",
+"ru:masala-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "400 °Кл",
+"yangi": "400 °C",
+"joy": [
+"ru:masala-5-3",
+"ru:masala-5-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "p, Pa",
+"yangi": "p, Па",
+"joy": [
+"ru:masala-5-3",
+"ru:masala-5-3",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-5",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-6-1",
+"ru:masala-6-1",
+"ru:masala-6-1",
+"ru:masala-6-1",
+"ru:mashq-3-5",
+"ru:mashq-3-6",
+"ru:mashq-5-3",
+"ru:mashq-5-4",
+"ru:mashq-5-4",
+"ru:mashq-5-4",
+"ru:mashq-5-4",
+"ru:mashq-5-6",
+"ru:mashq-6-1",
+"ru:mashq-6-1",
+"ru:mashq-6-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "361 °Кл",
+"yangi": "361 °C",
+"joy": [
+"ru:masala-5-4",
+"ru:masala-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "634 °Кл",
+"yangi": "634 °C",
+"joy": [
+"ru:masala-5-4",
+"ru:masala-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "88 °Кл",
+"yangi": "88 °C",
+"joy": [
+"ru:masala-5-4",
+"ru:masala-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "p1, Pa",
+"yangi": "p1, Па",
+"joy": [
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-6-1",
+"ru:masala-6-1",
+"ru:masala-6-2",
+"ru:mashq-3-5",
+"ru:mashq-3-6",
+"ru:mashq-5-4",
+"ru:mashq-5-5",
+"ru:mashq-5-5",
+"ru:mashq-5-6",
+"ru:mashq-5-6",
+"ru:mashq-5-6",
+"ru:mashq-6-1",
+"ru:mashq-6-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "p2, Pa",
+"yangi": "p2, Па",
+"joy": [
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-4",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-6-1",
+"ru:masala-6-1",
+"ru:masala-6-2",
+"ru:mashq-3-6",
+"ru:mashq-5-4",
+"ru:mashq-5-6",
+"ru:mashq-5-6",
+"ru:mashq-5-6",
+"ru:mashq-6-1",
+"ru:mashq-6-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "p, kPa",
+"yangi": "p, кПа",
+"joy": [
+"ru:masala-5-4",
+"ru:masala-5-5",
+"ru:masala-5-4",
+"ru:masala-5-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "p0, Pa",
+"yangi": "p0, Па",
+"joy": [
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-5",
+"ru:masala-5-6",
+"ru:masala-5-6",
+"ru:masala-6-1",
+"ru:masala-6-1",
+"ru:mashq-5-5",
+"ru:mashq-5-5",
+"ru:mashq-5-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Сколько поверхностей? → вдоль какой длины тянет → приравняйте к весу → единицы (mN/m, mm) → оцените ответ.",
+"yangi": "Сколько поверхностей? → вдоль какой длины тянет → приравняйте к весу → единицы (мН/м, мм) → оцените ответ.",
+"joy": [
+"ru:masala-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "r, mm",
+"yangi": "r, мм",
+"joy": [
+"ru:masala-5-7",
+"ru:masala-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "h, mm",
+"yangi": "h, мм",
+"joy": [
+"ru:masala-5-7",
+"ru:masala-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M1, kg",
+"yangi": "M1, кг",
+"joy": [
+"ru:masala-5-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M2, kg",
+"yangi": "M2, кг",
+"joy": [
+"ru:masala-5-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "σ, Pa",
+"yangi": "σ, Па",
+"joy": [
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:mashq-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E1, Pa",
+"yangi": "E1, Па",
+"joy": [
+"ru:masala-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E2, Pa",
+"yangi": "E2, Па",
+"joy": [
+"ru:masala-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Не забудьте про mm²",
+"yangi": "Не забудьте про мм²",
+"joy": [
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:oqituvchi",
+"ru:masala-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E, Pa",
+"yangi": "E, Па",
+"joy": [
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:masala-5-9",
+"ru:mashq-5-9",
+"ru:mashq-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Δl, mm",
+"yangi": "Δl, мм",
+"joy": [
+"ru:masala-5-9",
+"ru:masala-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Если баллон нагреть вдвое (K), U:",
+"yangi": "Если баллон нагреть вдвое (К), U:",
+"joy": [
+"ru:masala-6-1",
+"ru:masala-6-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "321 °Кл",
+"yangi": "321 °C",
+"joy": [
+"ru:masala-6-1",
+"ru:masala-6-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "594 °Кл",
+"yangi": "594 °C",
+"joy": [
+"ru:masala-6-1",
+"ru:masala-6-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "48 °Кл",
+"yangi": "48 °C",
+"joy": [
+"ru:masala-6-1",
+"ru:masala-6-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Пар выбрасывают горячее 100 °Кл. Это:",
+"yangi": "Пар выбрасывают горячее 100 °C. Это:",
+"joy": [
+"ru:masala-6-1",
+"ru:masala-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "q, J/kg",
+"yangi": "q, Дж/кг",
+"joy": [
+"ru:masala-6-3",
+"ru:masala-6-4",
+"ru:masala-6-4",
+"ru:mashq-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "L, J/kg",
+"yangi": "L, Дж/кг",
+"joy": [
+"ru:masala-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "λ, J/kg",
+"yangi": "λ, Дж/кг",
+"joy": [
+"ru:masala-6-4",
+"ru:mashq-6-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "А если добавить воду при 0 °Кл?",
+"yangi": "А если добавить воду при 0 °C?",
+"joy": [
+"ru:masala-6-4",
+"ru:masala-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "9 · 10⁹ N",
+"yangi": "9 · 10⁹ Н",
+"joy": [
+"ru:masala-7-1",
+"ru:masala-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "r, cm",
+"yangi": "r, см",
+"joy": [
+"ru:masala-7-1",
+"ru:masala-7-2",
+"ru:masala-7-3",
+"ru:masala-7-4",
+"ru:masala-7-1",
+"ru:masala-7-2",
+"ru:masala-7-3",
+"ru:masala-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F, mN",
+"yangi": "F, мН",
+"joy": [
+"ru:masala-7-1",
+"ru:masala-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E, kV/m",
+"yangi": "E, кВ/м",
+"joy": [
+"ru:masala-7-2",
+"ru:masala-7-3",
+"ru:masala-7-2",
+"ru:masala-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите ускорение электрона: m = 9,1 · 10⁻³¹ kg, k_e = 9 · 10⁹, e = 1,6 · 10⁻¹⁹.",
+"yangi": "Найдите ускорение электрона: m = 9,1 · 10⁻³¹ кг, k_e = 9 · 10⁹, e = 1,6 · 10⁻¹⁹.",
+"joy": [
+"ru:masala-7-3",
+"ru:masala-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "число вольт = число eV",
+"yangi": "число вольт = число эВ",
+"joy": [
+"ru:masala-7-5",
+"ru:masala-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Напряжение U = 50 кВ, масса m = 1,67 · 10⁻²⁷ kg.",
+"yangi": "Напряжение U = 50 кВ, масса m = 1,67 · 10⁻²⁷ кг.",
+"joy": [
+"ru:masala-7-5",
+"ru:masala-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Напряжение U = 45,5 В, расстояние d = 1 см, масса электрона m = 9,1 · 10⁻³¹ kg.",
+"yangi": "Напряжение U = 45,5 В, расстояние d = 1 см, масса электрона m = 9,1 · 10⁻³¹ кг.",
+"joy": [
+"ru:masala-7-5",
+"ru:masala-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "y, mm",
+"yangi": "y, мм",
+"joy": [
+"ru:masala-7-5",
+"ru:masala-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "9 · 10⁹ m",
+"yangi": "9 · 10⁹ м",
+"joy": [
+"ru:masala-7-6",
+"ru:masala-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Ученик разделил cm² на 100 и ошибся.",
+"yangi": "Ученик разделил см² на 100 и ошибся.",
+"joy": [
+"ru:masala-7-6",
+"ru:masala-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "d, mm",
+"yangi": "d, мм",
+"joy": [
+"ru:masala-7-6",
+"ru:masala-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C, pF",
+"yangi": "C, пФ",
+"joy": [
+"ru:masala-7-6",
+"ru:masala-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "W, mJ",
+"yangi": "W, мДж",
+"joy": [
+"ru:masala-7-7",
+"ru:masala-7-7"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Изоляция выдерживает 130 °Кл. Вначале было 20 °Кл. Опасно ли это?",
+"yangi": "Изоляция выдерживает 130 °C. Вначале было 20 °C. Опасно ли это?",
+"joy": [
+"ru:masala-8-1",
+"ru:masala-8-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "да, выше 150 °Кл",
+"yangi": "да, выше 150 °C",
+"joy": [
+"ru:masala-8-1",
+"ru:masala-8-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "нет, около 90 °Кл",
+"yangi": "нет, около 90 °C",
+"joy": [
+"ru:masala-8-1",
+"ru:masala-8-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "При −20 °Кл: A 9 мОм, B 14 мОм. Какой подходит?",
+"yangi": "При −20 °C: A 9 мОм, B 14 мОм. Какой подходит?",
+"joy": [
+"ru:masala-8-2",
+"ru:masala-8-2"
+]
+},
+{
+"kod": "F10-110",
+"eski": "F_{nat}",
+"yangi": "F",
+"joy": [
+"ru:mashq-1-3"
+]
+},
+{
+"kod": "F10-110",
+"eski": "A_f = mgh,\\qquad A_t = FL",
+"yangi": "A_п = mgh,\\qquad A = FL",
+"joy": [
+"ru:mashq-1-7"
+]
+},
+{
+"kod": "F10-110",
+"eski": "F_{ishq}",
+"yangi": "F_{тр}",
+"joy": [
+"ru:mashq-1-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 1 км = 10³ m.",
+"yangi": ". 1 км = 10³ м.",
+"joy": [
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "С какой силой они притягиваются? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "С какой силой они притягиваются? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:mashq-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса Земли M = 5,97 · 10²⁴ kg, Луны m = 7,35 · 10²² kg, расстояние r = 384 000 км.",
+"yangi": "Масса Земли M = 5,97 · 10²⁴ кг, Луны m = 7,35 · 10²² кг, расстояние r = 384 000 км.",
+"joy": [
+"ru:mashq-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Высота h = 400 км, радиус Земли R = 6370 км, масса M = 5,97 · 10²⁴ kg.",
+"yangi": "Высота h = 400 км, радиус Земли R = 6370 км, масса M = 5,97 · 10²⁴ кг.",
+"joy": [
+"ru:mashq-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Каково ускорение свободного падения на этой высоте? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Каково ускорение свободного падения на этой высоте? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:mashq-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса Марса M = 6,42 · 10²³ kg, радиус R = 3390 км, масса марсохода m = 900 кг.",
+"yangi": "Масса Марса M = 6,42 · 10²³ кг, радиус R = 3390 км, масса марсохода m = 900 кг.",
+"joy": [
+"ru:mashq-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Какая сила тяжести действует на марсоход? G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Какая сила тяжести действует на марсоход? G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:mashq-2-3",
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Радиус орбиты r = 6770 км, масса Земли M = 5,97 · 10²⁴ kg.",
+"yangi": "Радиус орбиты r = 6770 км, масса Земли M = 5,97 · 10²⁴ кг.",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите скорость станции. G = 6,67 · 10⁻¹¹ N·m²/kg².",
+"yangi": "Найдите скорость станции. G = 6,67 · 10⁻¹¹ Н·м²/кг².",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Высота h = 800 км, радиус Земли R = 6370 км, масса M = 5,97 · 10²⁴ kg.",
+"yangi": "Высота h = 800 км, радиус Земли R = 6370 км, масса M = 5,97 · 10²⁴ кг.",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Ближайшая точка r₁ = 10⁸ km, там v = 46 км/с. Самая далёкая r₂ = 4 · 10⁸ km.",
+"yangi": "Ближайшая точка r₁ = 10⁸ км, там v = 46 км/с. Самая далёкая r₂ = 4 · 10⁸ км.",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Период T = 24 ч, масса Земли M = 5,97 · 10²⁴ kg, радиус R = 6370 км.",
+"yangi": "Период T = 24 ч, масса Земли M = 5,97 · 10²⁴ кг, радиус R = 6370 км.",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На какой высоте он должен летать? G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "На какой высоте он должен летать? G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите массу Юпитера. G = 6,67 · 10⁻¹¹ N·m²/kg², π = 3,14159.",
+"yangi": "Найдите массу Юпитера. G = 6,67 · 10⁻¹¹ Н·м²/кг², π = 3,14159.",
+"joy": [
+"ru:mashq-2-4",
+"ru:mashq-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) kg",
+"yangi": "A) кг",
+"joy": [
+"ru:mashq-3-6",
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) m³/s",
+"yangi": "B) м³/с",
+"joy": [
+"ru:mashq-3-6",
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) l/min",
+"yangi": "C) л/мин",
+"joy": [
+"ru:mashq-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Найдите массу самолёта (t). g = 9,8 м/с².",
+"yangi": "Найдите массу самолёта (т). g = 9,8 м/с².",
+"joy": [
+"ru:mashq-3-6",
+"ru:mashq-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". Единица должна быть m/s².",
+"yangi": ". Единица должна быть м/с².",
+"joy": [
+"ru:mashq-4-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "При какой скорости вагон качается сильнее всего? В km/h.",
+"yangi": "При какой скорости вагон качается сильнее всего? В км/ч.",
+"joy": [
+"ru:mashq-4-4",
+"ru:mashq-4-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На сколько λ позади больше, чем впереди (cm)?",
+"yangi": "На сколько λ позади больше, чем впереди (см)?",
+"joy": [
+"ru:mashq-4-7",
+"ru:mashq-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". Единица — метр: m³ : m².",
+"yangi": ". Единица — метр: м³ : м².",
+"joy": [
+"ru:mashq-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "До Солнца 1,5·10⁸ km. Цепочка из 1 см³ (в 1000 раз длиннее):",
+"yangi": "До Солнца 1,5·10⁸ км. Цепочка из 1 см³ (в 1000 раз длиннее):",
+"joy": [
+"ru:mashq-5-1",
+"ru:mashq-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". g : (g/mol) = mol.",
+"yangi": ". г : (г/моль) = моль.",
+"joy": [
+"ru:mashq-5-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "при −5 °Кл: под корнем минус",
+"yangi": "при −5 °C: под корнем минус",
+"joy": [
+"ru:mashq-5-3",
+"ru:mashq-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "при 30 °Кл",
+"yangi": "при 30 °C",
+"joy": [
+"ru:mashq-5-3",
+"ru:mashq-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Ученик искал объём газа при 27 °Кл, взял T = 27 и получил ответ в 11 раз меньше.",
+"yangi": "Ученик искал объём газа при 27 °C, взял T = 27 и получил ответ в 11 раз меньше.",
+"joy": [
+"ru:mashq-5-4",
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Почему неверно, что «при 0 °Кл объём газа ноль»?",
+"yangi": "Почему неверно, что «при 0 °C объём газа ноль»?",
+"joy": [
+"ru:mashq-5-4",
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "газ замерзает при 0 °Кл",
+"yangi": "газ замерзает при 0 °C",
+"joy": [
+"ru:mashq-5-4",
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "0 °Кл — это 273 К",
+"yangi": "0 °C — это 273 К",
+"joy": [
+"ru:mashq-5-4",
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "На баллончике пишут «не выше 50 °Кл», потому что:",
+"yangi": "На баллончике пишут «не выше 50 °C», потому что:",
+"joy": [
+"ru:mashq-5-5",
+"ru:mashq-5-5"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Ученик: «Нагрели с 20 °Кл до 40 °Кл, значит, объём удвоился». Найдите ошибку.",
+"yangi": "Ученик: «Нагрели с 20 °C до 40 °C, значит, объём удвоился». Найдите ошибку.",
+"joy": [
+"ru:mashq-5-5",
+"ru:mashq-5-5"
+]
+},
+{
+"kod": "F10-108",
+"eski": "333 К (60 °Кл)",
+"yangi": "333 К (60 °C)",
+"joy": [
+"ru:mashq-5-5",
+"ru:mashq-5-5"
+]
+},
+{
+"kod": "F10-108",
+"eski": "586 К (313 °Кл)",
+"yangi": "586 К (313 °C)",
+"joy": [
+"ru:mashq-5-5",
+"ru:mashq-5-5"
+]
+},
+{
+"kod": "F10-108",
+"eski": "313 К (40 °Кл)",
+"yangi": "313 К (40 °C)",
+"joy": [
+"ru:mashq-5-5",
+"ru:mashq-5-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "ΔM, kg",
+"yangi": "ΔM, кг",
+"joy": [
+"ru:mashq-5-8"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Если взять ΔT в °Кл, ответ:",
+"yangi": "Если взять ΔT в °C, ответ:",
+"joy": [
+"ru:mashq-6-1",
+"ru:mashq-6-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "1. Смешали воду 40 °Кл и 20 °Кл. Температура:",
+"yangi": "1. Смешали воду 40 °C и 20 °C. Температура:",
+"joy": [
+"ru:mashq-6-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "A) 60 °Кл",
+"yangi": "A) 60 °C",
+"joy": [
+"ru:mashq-6-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Из льда при 0 °Кл получили тёплую воду. Ученик учёл только cmΔT.",
+"yangi": "Из льда при 0 °C получили тёплую воду. Ученик учёл только cmΔT.",
+"joy": [
+"ru:mashq-6-4",
+"ru:mashq-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость v = 2 · 10⁷ m/s, масса m = 9,1 · 10⁻³¹ kg.",
+"yangi": "Скорость v = 2 · 10⁷ м/с, масса m = 9,1 · 10⁻³¹ кг.",
+"joy": [
+"ru:mashq-7-5",
+"ru:mashq-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Ускорение a = 4 · 10¹⁴ m/s², время пролёта t = 6 нс.",
+"yangi": "Ускорение a = 4 · 10¹⁴ м/с², время пролёта t = 6 нс.",
+"joy": [
+"ru:mashq-7-5",
+"ru:mashq-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса m = 1,6 · 10⁻¹⁵ kg, расстояние d = 2 см, напряжение U = 490 В.",
+"yangi": "Масса m = 1,6 · 10⁻¹⁵ кг, расстояние d = 2 см, напряжение U = 490 В.",
+"joy": [
+"ru:mashq-7-5",
+"ru:mashq-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F·V² = J",
+"yangi": "Ф·В² = Дж",
+"joy": [
+"ru:mashq-7-7",
+"ru:mashq-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F·V = J",
+"yangi": "Ф·В = Дж",
+"joy": [
+"ru:mashq-7-7",
+"ru:mashq-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F/V² = J",
+"yangi": "Ф/В² = Дж",
+"joy": [
+"ru:mashq-7-7",
+"ru:mashq-7-7"
+]
+},
+{
+"kod": "F10-110",
+"eski": "A_{chet}",
+"yangi": "A_{ст}",
+"joy": [
+"ru:mashq-8-2",
+"ru:mavzu-8-2",
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-110",
+"eski": "I_{q.t.}",
+"yangi": "I_{к.з.}",
+"joy": [
+"ru:mashq-8-2"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 1 · TEKISLIKDAGI HARAKAT",
+"yangi": "ГЛАВА 1 · ДВИЖЕНИЕ НА ПЛОСКОСТИ",
+"joy": [
+"ru:mavzu-1-2",
+"ru:mavzu-1-3",
+"ru:mavzu-1-4",
+"ru:mavzu-1-5",
+"ru:mavzu-1-6",
+"ru:mavzu-1-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Физика 10. Учебник (на узбекском языке). Ташкент: Республиканский центр образования, 2022. Тема 6, с. 23–25. В примере с блоком дано время 0,5 s, а в расчёте взято 5 s. Мы этот пример не использовали.",
+"yangi": "Физика 10. Учебник (на узбекском языке). Ташкент: Республиканский центр образования, 2022. Тема 6, с. 23–25. В примере с блоком дано время 0,5 с, а в расчёте взято 5 с. Мы этот пример не использовали.",
+"joy": [
+"ru:mavzu-1-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Ящик 20 кг из состояния покоя прошёл 2 м за 1,25 с, сила тяги 110 Н. Найдём трение. Сначала кинематика: \\(a = 2s/t^2 = 2{,}56\\) m/s². Затем динамика: \\(F_{тр} = F - ma = 110 - 51{,}2 = 58{,}8\\) N.",
+"yangi": "Ящик 20 кг из состояния покоя прошёл 2 м за 1,25 с, сила тяги 110 Н. Найдём трение. Сначала кинематика: \\(a = 2s/t^2 = 2{,}56\\) м/с². Затем динамика: \\(F_{тр} = F - ma = 110 - 51{,}2 = 58{,}8\\) Н.",
+"joy": [
+"ru:mavzu-1-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Физика 10. Учебник (на узбекском языке). Ташкент: Республиканский центр образования, 2022. Отдельной темы нет: горизонтальный бросок дан коротким примером в теме 3, с. 14–16 (h = 20 m, v₀ = 6 m/s).",
+"yangi": "Физика 10. Учебник (на узбекском языке). Ташкент: Республиканский центр образования, 2022. Отдельной темы нет: горизонтальный бросок дан коротким примером в теме 3, с. 14–16 (h = 20 м, v₀ = 6 м/с).",
+"joy": [
+"ru:mavzu-1-4"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 2 · AYLANMA HARAKAT, GRAVITATSIYA VA TO‘QNASHUV",
+"yangi": "ГЛАВА 2 · ВРАЩАТЕЛЬНОЕ ДВИЖЕНИЕ, ГРАВИТАЦИЯ И СТОЛКНОВЕНИЯ",
+"joy": [
+"ru:mavzu-2-1",
+"ru:mavzu-2-2",
+"ru:mavzu-2-3",
+"ru:mavzu-2-4",
+"ru:mavzu-2-5",
+"ru:mavzu-2-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F = 6,67·10⁻¹¹ · 60 · 60 : 1² ≈ 2,40·10⁻⁷ N = 0,240 мкН.",
+"yangi": "F = 6,67·10⁻¹¹ · 60 · 60 : 1² ≈ 2,40·10⁻⁷ Н = 0,240 мкН.",
+"joy": [
+"ru:mavzu-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) N·m²/kg²",
+"yangi": "A) Н·м²/кг²",
+"joy": [
+"ru:mavzu-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) N/kg",
+"yangi": "B) Н/кг",
+"joy": [
+"ru:mavzu-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) m/s²",
+"yangi": "C) м/с²",
+"joy": [
+"ru:mavzu-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) N·kg²/m²",
+"yangi": "D) Н·кг²/м²",
+"joy": [
+"ru:mavzu-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса Луны 7,35·10²² kg, Земли 5,97·10²⁴ kg. Во сколько раз Земля тяжелее?",
+"yangi": "Масса Луны 7,35·10²² кг, Земли 5,97·10²⁴ кг. Во сколько раз Земля тяжелее?",
+"joy": [
+"ru:mavzu-2-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Солнце притягивает Луну с силой 4,34·10²⁰ N, Земля — 1,98·10²⁰ N. Во сколько раз сила Солнца больше?",
+"yangi": "Солнце притягивает Луну с силой 4,34·10²⁰ Н, Земля — 1,98·10²⁰ Н. Во сколько раз сила Солнца больше?",
+"joy": [
+"ru:mavzu-2-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Корабль Artemis II удалился от Земли на 252 756 миль. 1 миля = 1,609 км. Сколько это тысяч km?",
+"yangi": "Корабль Artemis II удалился от Земли на 252 756 миль. 1 миля = 1,609 км. Сколько это тысяч км?",
+"joy": [
+"ru:mavzu-2-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "252,756 · 1,609 ≈ 407 тысяч km.",
+"yangi": "252,756 · 1,609 ≈ 407 тысяч км.",
+"joy": [
+"ru:mavzu-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Все величины в СИ (km/h, km, минуты)?",
+"yangi": "Все величины в СИ (км/ч, км, минуты)?",
+"joy": [
+"ru:mavzu-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". Единица kg·m/s.",
+"yangi": ". Единица кг·м/с.",
+"joy": [
+"ru:mavzu-2-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Удар изменил скорость астероида на 1 мм/с. На сколько км он сместится за 10 лет (3,16·10⁸ s), если движение прямолинейное?",
+"yangi": "Удар изменил скорость астероида на 1 мм/с. На сколько км он сместится за 10 лет (3,16·10⁸ с), если движение прямолинейное?",
+"joy": [
+"ru:mavzu-2-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 3 · STATIKA VA SUYUQLIK OQIMI",
+"yangi": "ГЛАВА 3 · СТАТИКА И ДВИЖЕНИЕ ЖИДКОСТИ",
+"joy": [
+"ru:mavzu-3-1",
+"ru:mavzu-3-2",
+"ru:mavzu-3-3",
+"ru:mavzu-3-4",
+"ru:mavzu-3-5",
+"ru:mavzu-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) N·m",
+"yangi": "A) Н·м",
+"joy": [
+"ru:mavzu-3-1",
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) N/m",
+"yangi": "B) Н/м",
+"joy": [
+"ru:mavzu-3-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) kg·m/s",
+"yangi": "C) кг·м/с",
+"joy": [
+"ru:mavzu-3-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) W",
+"yangi": "D) Вт",
+"joy": [
+"ru:mavzu-3-1",
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость зависит от квадрата диаметра. Ошибка 1 мм при \\(d = 20\\) mm (5 %) даёт для площади и скорости ошибку",
+"yangi": "Скорость зависит от квадрата диаметра. Ошибка 1 мм при \\(d = 20\\) мм (5 %) даёт для площади и скорости ошибку",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Как сообщил Всемирный банк 2 сентября 2026 года, в Ферганской долине отремонтировано около 365 км оросительных каналов, а снижение потерь сберегает до 130 миллионов m³ воды в год. Автоматизированная насосная станция «Аввал-Логон» подаёт более 60 миллионов m³ в год.",
+"yangi": "Как сообщил Всемирный банк 2 сентября 2026 года, в Ферганской долине отремонтировано около 365 км оросительных каналов, а снижение потерь сберегает до 130 миллионов м³ воды в год. Автоматизированная насосная станция «Аввал-Логон» подаёт более 60 миллионов м³ в год.",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Насосная станция «Аввал-Логон» подаёт 60 млн m³ воды в год. Каков средний расход в м³/с (1 год = 3,15·10⁷ s)?",
+"yangi": "Насосная станция «Аввал-Логон» подаёт 60 млн м³ воды в год. Каков средний расход в м³/с (1 год = 3,15·10⁷ с)?",
+"joy": [
+"ru:mavzu-3-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Расход в м³/с (не l/min)?",
+"yangi": "Расход в м³/с (не л/мин)?",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Площадь в м²: 1 см² = 10⁻⁴ m²?",
+"yangi": "Площадь в м²: 1 см² = 10⁻⁴ м²?",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "«Переводить cm² в м² делением на 100.»",
+"yangi": "«Переводить см² в м² делением на 100.»",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) kg/m³",
+"yangi": "A) кг/м³",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) m/s",
+"yangi": "C) м/с",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) m²/s",
+"yangi": "D) м²/с",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 4·10⁻⁴ · 2 = 8·10⁻⁴ m³/s.",
+"yangi": ". 4·10⁻⁴ · 2 = 8·10⁻⁴ м³/с.",
+"joy": [
+"ru:mavzu-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Врач измеряет скорость ультразвуком. Если вышло 80 см/с, каков диаметр сужения (mm)?",
+"yangi": "Врач измеряет скорость ультразвуком. Если вышло 80 см/с, каков диаметр сужения (мм)?",
+"joy": [
+"ru:mavzu-3-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса шарика 2,7 г. С какой силой поток его удерживает (mN)? g = 10 м/с².",
+"yangi": "Масса шарика 2,7 г. С какой силой поток его удерживает (мН)? g = 10 м/с².",
+"joy": [
+"ru:mavzu-3-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Уровень в трубке читают с точностью \\(\\pm 1\\) mm. При вычитании двух уровней ошибка \\(\\pm 2\\) mm. Для \\(h_1 - h_2 = 12\\) cm это меньше 2 %, а для 1 см уже 20 %. Поэтому точнее измерять",
+"yangi": "Уровень в трубке читают с точностью \\(\\pm 1\\) мм. При вычитании двух уровней ошибка \\(\\pm 2\\) мм. Для \\(h_1 - h_2 = 12\\) см это меньше 2 %, а для 1 см уже 20 %. Поэтому точнее измерять",
+"joy": [
+"ru:mavzu-3-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Давление в Па (не kPa)?",
+"yangi": "Давление в Па (не кПа)?",
+"joy": [
+"ru:mavzu-3-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость в м/с (не km/h)?",
+"yangi": "Скорость в м/с (не км/ч)?",
+"joy": [
+"ru:mavzu-3-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Отверстие на 0,8 м ниже уровня и на 0,2 м выше земли. На каком расстоянии упадёт струя (m)?",
+"yangi": "Отверстие на 0,8 м ниже уровня и на 0,2 м выше земли. На каком расстоянии упадёт струя (м)?",
+"joy": [
+"ru:mavzu-3-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Если \\(l = 1{,}60 \\pm 0{,}02\\) m и \\(t = 0{,}404 \\pm 0{,}004\\) s, относительные погрешности 1,3 % и 1 %. Для скорости они складываются: около 2,3 %. Для \\(v^2\\) погрешность вдвое больше,",
+"yangi": "Если \\(l = 1{,}60 \\pm 0{,}02\\) м и \\(t = 0{,}404 \\pm 0{,}004\\) с, относительные погрешности 1,3 % и 1 %. Для скорости они складываются: около 2,3 %. Для \\(v^2\\) погрешность вдвое больше,",
+"joy": [
+"ru:mavzu-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". Значит, \\(v^2/H = 19{,}6 \\pm 0{,}9\\) m/s².",
+"yangi": ". Значит, \\(v^2/H = 19{,}6 \\pm 0{,}9\\) м/с².",
+"joy": [
+"ru:mavzu-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "P = 1000 · 10 · 25 · 4 = 10⁶ W = 1000 кВт.",
+"yangi": "P = 1000 · 10 · 25 · 4 = 10⁶ Вт = 1000 кВт.",
+"joy": [
+"ru:mavzu-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 мм² = 10⁻⁶ m²?",
+"yangi": "1 мм² = 10⁻⁶ м²?",
+"joy": [
+"ru:mavzu-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 1 мм² = 10⁻⁶ m².",
+"yangi": ". 1 мм² = 10⁻⁶ м².",
+"joy": [
+"ru:mavzu-3-6",
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "В сосуд каждую секунду льётся 0,2 л. Каким должен быть диаметр отверстия в дне (mm), чтобы уровень 8,3 см не менялся? g = 9,8 м/с².",
+"yangi": "В сосуд каждую секунду льётся 0,2 л. Каким должен быть диаметр отверстия в дне (мм), чтобы уровень 8,3 см не менялся? g = 9,8 м/с².",
+"joy": [
+"ru:mavzu-3-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "0,1 ml/s · 2 592 000 с = 259,2 л.",
+"yangi": "0,1 мл/с · 2 592 000 с = 259,2 л.",
+"joy": [
+"ru:mavzu-3-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Q = 300 : (1000 · 10 · 20) = 0,0015 м³/с = 5,4 m³/h.",
+"yangi": "Q = 300 : (1000 · 10 · 20) = 0,0015 м³/с = 5,4 м³/ч.",
+"joy": [
+"ru:mavzu-3-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 4 · MEXANIK TEBRANISHLAR VA TO‘LQINLAR",
+"yangi": "ГЛАВА 4 · МЕХАНИЧЕСКИЕ КОЛЕБАНИЯ И ВОЛНЫ",
+"joy": [
+"ru:mavzu-4-1",
+"ru:mavzu-4-2",
+"ru:mavzu-4-3",
+"ru:mavzu-4-4",
+"ru:mavzu-4-5",
+"ru:mavzu-4-6",
+"ru:mavzu-4-7",
+"ru:mavzu-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Если измерить вручную один период, ошибка реакции \\(\\pm 0{,}2\\) s. При \\(T = 1\\) s это 20 %. Измерьте время",
+"yangi": "Если измерить вручную один период, ошибка реакции \\(\\pm 0{,}2\\) с. При \\(T = 1\\) с это 20 %. Измерьте время",
+"joy": [
+"ru:mavzu-4-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Амплитуда в метрах (не cm)?",
+"yangi": "Амплитуда в метрах (не см)?",
+"joy": [
+"ru:mavzu-4-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "x = 0,04 cos(10πt) (m). Каково смещение в см при t = 0,05 с?",
+"yangi": "x = 0,04 cos(10πt) (м). Каково смещение в см при t = 0,05 с?",
+"joy": [
+"ru:mavzu-4-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Пружинные весы растягиваются на 2 см при 1 кг. С каким периодом колеблется на них 1 кг (s)? g = 9,8 м/с².",
+"yangi": "Пружинные весы растягиваются на 2 см при 1 кг. С каким периодом колеблется на них 1 кг (с)? g = 9,8 м/с².",
+"joy": [
+"ru:mavzu-4-2",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "На дороге бугры через каждые 8 м. При какой скорости тряска сильнее всего (km/h)?",
+"yangi": "На дороге бугры через каждые 8 м. При какой скорости тряска сильнее всего (км/ч)?",
+"joy": [
+"ru:mavzu-4-2",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Период подвески вагона 1,25 с, длина рельса 25 м. При какой скорости вагон качается сильнее всего (km/h)?",
+"yangi": "Период подвески вагона 1,25 с, длина рельса 25 м. При какой скорости вагон качается сильнее всего (км/ч)?",
+"joy": [
+"ru:mavzu-4-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Плечо детектора 4 км. Гравитационная волна растянула его на 10⁻¹⁸ m. Какая это доля? Ответ в единицах 10⁻²².",
+"yangi": "Плечо детектора 4 км. Гравитационная волна растянула его на 10⁻¹⁸ м. Какая это доля? Ответ в единицах 10⁻²².",
+"joy": [
+"ru:mavzu-4-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "g/m переведены в кг/м?",
+"yangi": "г/м переведены в кг/м?",
+"joy": [
+"ru:mavzu-4-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "8. Амплитуда в y = 0,1·cos(10t − 2x) (m):",
+"yangi": "8. Амплитуда в y = 0,1·cos(10t − 2x) (м):",
+"joy": [
+"ru:mavzu-4-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "В печи без вращения шоколад плавится через каждые 6 см. Частота 2,45 GHz. Какая скорость света получится в Mm/s? (1 Mm = 10⁶ m)",
+"yangi": "В печи без вращения шоколад плавится через каждые 6 см. Частота 2,45 ГГц. Какая скорость света получится в Мм/с? (1 Мм = 10⁶ м)",
+"joy": [
+"ru:mavzu-4-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "λ = 12 см; c = 0,12 · 2,45 · 10⁹ m/s = 294 Mm/s.",
+"yangi": "λ = 12 см; c = 0,12 · 2,45 · 10⁹ м/с = 294 Мм/с.",
+"joy": [
+"ru:mavzu-4-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "До какой длины вместо 90 см надо укоротить струну, чтобы получить то же без натяжения (cm)?",
+"yangi": "До какой длины вместо 90 см надо укоротить струну, чтобы получить то же без натяжения (см)?",
+"joy": [
+"ru:mavzu-4-6",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "2. \\(v = 340\\) m/s, \\(\\nu = 170\\) Hz. \\(\\lambda\\):",
+"yangi": "2. \\(v = 340\\) м/с, \\(\\nu = 170\\) Гц. \\(\\lambda\\):",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость звука, m/s",
+"yangi": "Скорость звука, м/с",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-108",
+"eski": "воздух, 0 °Кл",
+"yangi": "воздух, 0 °C",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-108",
+"eski": "воздух, 20 °Кл",
+"yangi": "воздух, 20 °C",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-108",
+"eski": "вода, 8 °Кл",
+"yangi": "вода, 8 °C",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-108",
+"eski": "железо, 20 °Кл",
+"yangi": "железо, 20 °C",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "km/h переведены в м/с?",
+"yangi": "км/ч переведены в м/с?",
+"joy": [
+"ru:mavzu-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(v = \\dfrac{l}{T_0} = \\dfrac{25}{1{,}25} = 20\\ \\text{m/s} = 72\\ \\text{km/h}\\)",
+"yangi": "\\(v = \\dfrac{l}{T_0} = \\dfrac{25}{1{,}25} = 20\\ \\text{м/с} = 72\\ \\text{км/ч}\\)",
+"joy": [
+"ru:mavzu-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A, A : 2 cm",
+"yangi": "A, A : 2 см",
+"joy": [
+"ru:mavzu-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "cm переведены в м?",
+"yangi": "см переведены в м?",
+"joy": [
+"ru:mavzu-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "T = 1/ν. Смотрите на единицу: s или Hz.",
+"yangi": "T = 1/ν. Смотрите на единицу: с или Гц.",
+"joy": [
+"ru:mavzu-4-8"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 5 · MOLEKULYAR-KINETIK NAZARIYA VA MODDA XOSSALARI",
+"yangi": "ГЛАВА 5 · МОЛЕКУЛЯРНО-КИНЕТИЧЕСКАЯ ТЕОРИЯ И СВОЙСТВА ВЕЩЕСТВА",
+"joy": [
+"ru:mavzu-5-1",
+"ru:mavzu-5-2",
+"ru:mavzu-5-3",
+"ru:mavzu-5-4",
+"ru:mavzu-5-5",
+"ru:mavzu-5-6",
+"ru:mavzu-5-7",
+"ru:mavzu-5-8",
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Для воды \\(m_0 = \\dfrac{0{,}018}{6{,}02\\cdot 10^{23}} \\approx 3\\cdot 10^{-26}\\) kg.",
+"yangi": "Для воды \\(m_0 = \\dfrac{0{,}018}{6{,}02\\cdot 10^{23}} \\approx 3\\cdot 10^{-26}\\) кг.",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Для воды \\(d \\approx 0{,}31\\) nm.",
+"yangi": "Для воды \\(d \\approx 0{,}31\\) нм.",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса, kg",
+"yangi": "Масса, кг",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Размер, nm",
+"yangi": "Размер, нм",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Размер молекул около 0,1–1 нм, масса 10⁻²⁷–10⁻²⁵ kg. Это",
+"yangi": "Размер молекул около 0,1–1 нм, масса 10⁻²⁷–10⁻²⁵ кг. Это",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "d = 0,3 · 10⁻⁹ : 0,15 = 2 · 10⁻⁹ m = 2 нм.",
+"yangi": "d = 0,3 · 10⁻⁹ : 0,15 = 2 · 10⁻⁹ м = 2 нм.",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "V = 0,0452 · 2 · 10⁻⁹ m³ ≈ 0,09 мм³.",
+"yangi": "V = 0,0452 · 2 · 10⁻⁹ м³ ≈ 0,09 мм³.",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса белковой сборки 4,5 мегадальтона. 1 дальтон = 1,66 · 10⁻²⁷ kg. Во сколько раз она тяжелее молекулы воды (18 дальтон)?",
+"yangi": "Масса белковой сборки 4,5 мегадальтона. 1 дальтон = 1,66 · 10⁻²⁷ кг. Во сколько раз она тяжелее молекулы воды (18 дальтон)?",
+"joy": [
+"ru:mavzu-5-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "g/mol переведены в кг/моль?",
+"yangi": "г/моль переведены в кг/моль?",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "mm³ переведены в м³ (10⁻⁹)?",
+"yangi": "мм³ переведены в м³ (10⁻⁹)?",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Порядок ответа 10⁻¹⁰–10⁻⁹ m?",
+"yangi": "Порядок ответа 10⁻¹⁰–10⁻⁹ м?",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "«Переводить mm³ через 10⁻³.»",
+"yangi": "«Переводить мм³ через 10⁻³.»",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 мм³ = 10⁻⁹ m³.",
+"yangi": "1 мм³ = 10⁻⁹ м³.",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) 10⁻⁶ m",
+"yangi": "A) 10⁻⁶ м",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) 10⁻¹⁵ m",
+"yangi": "B) 10⁻¹⁵ м",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) 10⁻⁹–10⁻¹⁰ m",
+"yangi": "C) 10⁻⁹–10⁻¹⁰ м",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) 10⁻³ m",
+"yangi": "D) 10⁻³ м",
+"joy": [
+"ru:mavzu-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "d = 2·10⁻⁸ : 0,04 = 5·10⁻⁷ m = 500 нм. Это порядка длины волны света, поэтому видны радужные цвета.",
+"yangi": "d = 2·10⁻⁸ : 0,04 = 5·10⁻⁷ м = 500 нм. Это порядка длины волны света, поэтому видны радужные цвета.",
+"joy": [
+"ru:mavzu-5-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Молекулы 200 г воды пометили и размешали в Мировом океане (1,4·10²⁴ g). Затем снова зачерпнули 200 г. Сколько в них меченых молекул?",
+"yangi": "Молекулы 200 г воды пометили и размешали в Мировом океане (1,4·10²⁴ г). Затем снова зачерпнули 200 г. Сколько в них меченых молекул?",
+"joy": [
+"ru:mavzu-5-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 1 г = 10⁻³ kg.",
+"yangi": ". 1 г = 10⁻³ кг.",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "mol",
+"yangi": "моль",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(M\\). Её берут из таблицы Менделеева: для воды \\(M = 2\\cdot 1 + 16 = 18\\) g/mol.",
+"yangi": "\\(M\\). Её берут из таблицы Менделеева: для воды \\(M = 2\\cdot 1 + 16 = 18\\) г/моль.",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "M, g/mol",
+"yangi": "M, г/моль",
+"joy": [
+"ru:mavzu-5-2",
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "любой газ (0 °Кл, 101 кПа)",
+"yangi": "любой газ (0 °C, 101 кПа)",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Кусок меди: в 63,5 g содержится 1 mol атомов.",
+"yangi": "Кусок меди: в 63,5 г содержится 1 моль атомов.",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Молярная масса: масса 1 моль, g/mol",
+"yangi": "Молярная масса: масса 1 моль, г/моль",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "ν = m/M: единицы g : (g/mol) = mol.",
+"yangi": "ν = m/M: единицы г : (г/моль) = моль.",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Только при 0 °Кл и 101 кПа.",
+"yangi": "Только при 0 °C и 101 кПа.",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) g/mol",
+"yangi": "B) г/моль",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) m³",
+"yangi": "C) м³",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) mol",
+"yangi": "D) моль",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "9. 1 моль газа при 0 °Кл и 101 кПа занимает:",
+"yangi": "9. 1 моль газа при 0 °C и 101 кПа занимает:",
+"joy": [
+"ru:mavzu-5-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "2. 27 °Кл — это сколько кельвинов?",
+"yangi": "2. 27 °C — это сколько кельвинов?",
+"joy": [
+"ru:mavzu-5-3",
+"ru:mavzu-5-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(k = 1{,}38\\cdot 10^{-23}\\) J/K —",
+"yangi": "\\(k = 1{,}38\\cdot 10^{-23}\\) Дж/К —",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Какова средняя кинетическая энергия молекулы при 400 К в единицах 10⁻²¹ J?",
+"yangi": "Какова средняя кинетическая энергия молекулы при 400 К в единицах 10⁻²¹ Дж?",
+"joy": [
+"ru:mavzu-5-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(R = kN_A = 8{,}31\\) J/(mol·K).",
+"yangi": "\\(R = kN_A = 8{,}31\\) Дж/(моль·К).",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Газ, 20 °Кл",
+"yangi": "Газ, 20 °C",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E, 10⁻²¹ J, M",
+"yangi": "E, 10⁻²¹ Дж, M",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Налейте в два стакана поровну воды: холодной и горячей (не выше 50 °Кл). Капните в каждый по капле чернил и не мешайте.",
+"yangi": "Налейте в два стакана поровну воды: холодной и горячей (не выше 50 °C). Капните в каждый по капле чернил и не мешайте.",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "«При 0 °Кл молекулы останавливаются.»",
+"yangi": "«При 0 °C молекулы останавливаются.»",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "5. 127 °Кл — это сколько кельвинов?",
+"yangi": "5. 127 °C — это сколько кельвинов?",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "A) 273 °Кл",
+"yangi": "A) 273 °C",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "B) −273 °Кл",
+"yangi": "B) −273 °C",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "C) 0 °Кл",
+"yangi": "C) 0 °C",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "D) −100 °Кл",
+"yangi": "D) −100 °C",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": ". 0 К = −273 °Кл.",
+"yangi": ". 0 К = −273 °C.",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Лазиз: «При нагреве с 10 °Кл до 20 °Кл энергия молекул удвоится». Зухра: «Вырастет лишь на 3,5 %». Кто прав?",
+"yangi": "Лазиз: «При нагреве с 10 °C до 20 °C энергия молекул удвоится». Зухра: «Вырастет лишь на 3,5 %». Кто прав?",
+"joy": [
+"ru:mavzu-5-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 1 л = 1 dm³ = 10⁻³ m³.",
+"yangi": ". 1 л = 1 дм³ = 10⁻³ м³.",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". \\(R = 8{,}31\\) J/(mol·K) — универсальная газовая постоянная.",
+"yangi": ". \\(R = 8{,}31\\) Дж/(моль·К) — универсальная газовая постоянная.",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Объём в м³ и давление в Па (или l и kPa)?",
+"yangi": "Объём в м³ и давление в Па (или л и кПа)?",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "«Подставлять T в °Кл.»",
+"yangi": "«Подставлять T в °C.»",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "l · kPa = J или m³ · Pa = J.",
+"yangi": "л · кПа = Дж или м³ · Па = Дж.",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) Pa·m",
+"yangi": "A) Па·м",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) mol/K",
+"yangi": "B) моль/К",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) J/(mol·K)",
+"yangi": "C) Дж/(моль·К)",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) J/kg",
+"yangi": "D) Дж/кг",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 10⁵ Pa · 5·10⁻³ m³ = 500 Дж.",
+"yangi": ". 10⁵ Па · 5·10⁻³ м³ = 500 Дж.",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "8. При нагреве с 27 °Кл до 327 °Кл во сколько раз растёт T?",
+"yangi": "8. При нагреве с 27 °C до 327 °C во сколько раз растёт T?",
+"joy": [
+"ru:mavzu-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Pa · m³ = (N/m²) · m³ = N·m = J.",
+"yangi": "Па · м³ = (Н/м²) · м³ = Н·м = Дж.",
+"joy": [
+"ru:mavzu-5-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Наденьте пустой шарик на бутылку 0,5 л. Подержите её 5 минут в тёплой воде (50 °Кл), затем в холодной.",
+"yangi": "Наденьте пустой шарик на бутылку 0,5 л. Подержите её 5 минут в тёплой воде (50 °C), затем в холодной.",
+"joy": [
+"ru:mavzu-5-5"
+]
+},
+{
+"kod": "F10-108",
+"eski": "«При нагреве с 20 °Кл до 40 °Кл объём вырастет вдвое.»",
+"yangi": "«При нагреве с 20 °C до 40 °C объём вырастет вдвое.»",
+"joy": [
+"ru:mavzu-5-5"
+]
+},
+{
+"kod": "F10-108",
+"eski": "C) температура 0 °Кл",
+"yangi": "C) температура 0 °C",
+"joy": [
+"ru:mavzu-5-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "В шприце 12 мл воздуха. До скольких ml его сжать, чтобы давление выросло в 1,5 раза (T = const)?",
+"yangi": "В шприце 12 мл воздуха. До скольких мл его сжать, чтобы давление выросло в 1,5 раза (T = const)?",
+"joy": [
+"ru:mavzu-5-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": ", N/m. У воды при 20 °Кл он 0,0728 Н/м. Чтобы увеличить поверхность на \\(\\Delta S\\), нужна работа \\(A = \\sigma\\,\\Delta S\\).",
+"yangi": ", Н/м. У воды при 20 °C он 0,0728 Н/м. Чтобы увеличить поверхность на \\(\\Delta S\\), нужна работа \\(A = \\sigma\\,\\Delta S\\).",
+"joy": [
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) kg/m",
+"yangi": "B) кг/м",
+"joy": [
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) N/m",
+"yangi": "C) Н/м",
+"joy": [
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) N/m²",
+"yangi": "D) Н/м²",
+"joy": [
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". Или J/m².",
+"yangi": ". Или Дж/м².",
+"joy": [
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Покажите, что N/m и J/m² — одно и то же.",
+"yangi": "Покажите, что Н/м и Дж/м² — одно и то же.",
+"joy": [
+"ru:mavzu-5-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "J/m² = N·m/m² = N/m.",
+"yangi": "Дж/м² = Н·м/м² = Н/м.",
+"joy": [
+"ru:mavzu-5-7",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "2. σ воды при 20 °Кл:",
+"yangi": "2. σ воды при 20 °C:",
+"joy": [
+"ru:mavzu-5-8"
+]
+},
+{
+"kod": "F10-108",
+"eski": "7. Воду нагрели до 60 °Кл. Капли стали:",
+"yangi": "7. Воду нагрели до 60 °C. Капли стали:",
+"joy": [
+"ru:mavzu-5-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". 1 мН = 10⁻³ N.",
+"yangi": ". 1 мН = 10⁻³ Н.",
+"joy": [
+"ru:mavzu-5-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "300 : 2 = 150 N/mm² = 150 МПа.",
+"yangi": "300 : 2 = 150 Н/мм² = 150 МПа.",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Здесь σ — механическое напряжение (Pa), а не поверхностное натяжение из прошлой темы.",
+"yangi": "Здесь σ — механическое напряжение (Па), а не поверхностное натяжение из прошлой темы.",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "В \\(E = \\dfrac{Fl}{S\\Delta l}\\) труднее всего измерить \\(\\Delta l\\). Если \\(\\Delta l = 0{,}40 \\pm 0{,}01\\) mm, а диаметр \\(0{,}80 \\pm 0{,}01\\) mm, ошибка \\(2{,}5 + 2 \\cdot 1{,}25 = 5\\) %. Диаметр входит",
+"yangi": "В \\(E = \\dfrac{Fl}{S\\Delta l}\\) труднее всего измерить \\(\\Delta l\\). Если \\(\\Delta l = 0{,}40 \\pm 0{,}01\\) мм, а диаметр \\(0{,}80 \\pm 0{,}01\\) мм, ошибка \\(2{,}5 + 2 \\cdot 1{,}25 = 5\\) %. Диаметр входит",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Модель рассматривает атомы на расстоянии 5 Å. Сколько это nm (1 Å = 0,1 нм)?",
+"yangi": "Модель рассматривает атомы на расстоянии 5 Å. Сколько это нм (1 Å = 0,1 нм)?",
+"joy": [
+"ru:mavzu-5-9",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Сечение переведено в м² (1 мм² = 10⁻⁶ m²)?",
+"yangi": "Сечение переведено в м² (1 мм² = 10⁻⁶ м²)?",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E в ГПа: 1 ГПа = 10⁹ Pa?",
+"yangi": "E в ГПа: 1 ГПа = 10⁹ Па?",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) N/m",
+"yangi": "A) Н/м",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) J",
+"yangi": "B) Дж",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) Pa",
+"yangi": "C) Па",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) N",
+"yangi": "D) Н",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". N/m².",
+"yangi": ". Н/м².",
+"joy": [
+"ru:mavzu-5-9"
+]
+},
+{
+"kod": "F10-108",
+"eski": "У льда есть горизонтальный участок при 0 °Кл (плавление). У стекла его нет, оно размягчается постепенно.",
+"yangi": "У льда есть горизонтальный участок при 0 °C (плавление). У стекла его нет, оно размягчается постепенно.",
+"joy": [
+"ru:mavzu-5-9",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 6 · TERMODINAMIKA",
+"yangi": "ГЛАВА 6 · ТЕРМОДИНАМИКА",
+"joy": [
+"ru:mavzu-6-1",
+"ru:mavzu-6-2",
+"ru:mavzu-6-3",
+"ru:mavzu-6-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Пар обжигает сильнее, чем вода при 100 °Кл. Открывайте крышку от себя и не грейте закрытые сосуды.",
+"yangi": "Пар обжигает сильнее, чем вода при 100 °C. Открывайте крышку от себя и не грейте закрытые сосуды.",
+"joy": [
+"ru:mavzu-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(A = p(V_2 - V_1)\\): если объёмы известны до ±0,1 л, а \\(\\Delta V = 3\\) l, ошибка работы \\(\\dfrac{0{,}2}{3} = 7\\) %. При \\(\\Delta V = 10\\) l — лишь 2 %. Значит,",
+"yangi": "\\(A = p(V_2 - V_1)\\): если объёмы известны до ±0,1 л, а \\(\\Delta V = 3\\) л, ошибка работы \\(\\dfrac{0{,}2}{3} = 7\\) %. При \\(\\Delta V = 10\\) л — лишь 2 %. Значит,",
+"joy": [
+"ru:mavzu-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Давление в Па, объём в м³ (или kPa и l)?",
+"yangi": "Давление в Па, объём в м³ (или кПа и л)?",
+"joy": [
+"ru:mavzu-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "8. Температура (K) выросла вдвое. U:",
+"yangi": "8. Температура (К) выросла вдвое. U:",
+"joy": [
+"ru:mavzu-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Докажите, что kPa · l = J.",
+"yangi": "Докажите, что кПа · л = Дж.",
+"joy": [
+"ru:mavzu-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "10³ Pa · 10⁻³ m³ = N/m² · m³ = N·m = J.",
+"yangi": "10³ Па · 10⁻³ м³ = Н/м² · м³ = Н·м = Дж.",
+"joy": [
+"ru:mavzu-6-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "В цилиндре дизеля воздух мгновенно сжимают в 20 раз. Его никто не греет, но температура превышает 500 °Кл, и топливо",
+"yangi": "В цилиндре дизеля воздух мгновенно сжимают в 20 раз. Его никто не греет, но температура превышает 500 °C, и топливо",
+"joy": [
+"ru:mavzu-6-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Работу адиабаты находят по разности температур: \\(A = \\dfrac{3}{2}\\nu R(T_1 - T_2)\\). Если термометр ошибается на ±2 К, а \\(\\Delta T = 40\\) K, ошибка 10 %; при \\(\\Delta T = 200\\) K — 2 %.",
+"yangi": "Работу адиабаты находят по разности температур: \\(A = \\dfrac{3}{2}\\nu R(T_1 - T_2)\\). Если термометр ошибается на ±2 К, а \\(\\Delta T = 40\\) К, ошибка 10 %; при \\(\\Delta T = 200\\) К — 2 %.",
+"joy": [
+"ru:mavzu-6-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": ". Плёнка из никеля и титана при 86 °Кл сжимается и совершает работу. Эта работа растягивает и отпускает вторую плёнку, и та охлаждается: материал изменил температуру почти на 13 °Кл, соединённая деталь — на 4 °Кл. Работа вышла в Nature Energy. Тепло, работа и внутренняя энергия в одной цепочке — первый закон.",
+"yangi": ". Плёнка из никеля и титана при 86 °C сжимается и совершает работу. Эта работа растягивает и отпускает вторую плёнку, и та охлаждается: материал изменил температуру почти на 13 °C, соединённая деталь — на 4 °C. Работа вышла в Nature Energy. Тепло, работа и внутренняя энергия в одной цепочке — первый закон.",
+"joy": [
+"ru:mavzu-6-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "В охладителе на тепле материал изменил температуру на 13 °Кл, а деталь — на 4 °Кл. Сколько это процентов?",
+"yangi": "В охладителе на тепле материал изменил температуру на 13 °C, а деталь — на 4 °C. Сколько это процентов?",
+"joy": [
+"ru:mavzu-6-2",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Газ расширяется очень быстро, не успевает получить тепло и остывает до −78 °Кл.",
+"yangi": "Газ расширяется очень быстро, не успевает получить тепло и остывает до −78 °C.",
+"joy": [
+"ru:mavzu-6-2",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Можно ли из 1 kW·h электричества дать дому 4 kW·h тепла?",
+"yangi": "Можно ли из 1 кВт·ч электричества дать дому 4 кВт·ч тепла?",
+"joy": [
+"ru:mavzu-6-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "160 °Кл",
+"yangi": "160 °C",
+"joy": [
+"ru:mavzu-6-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": ". Рабочее вещество — бутан: он мало вредит климату, но горюч, поэтому безопасность изучают отдельно. Если речная вода холоднее 6 °Кл, мощность падает.",
+"yangi": ". Рабочее вещество — бутан: он мало вредит климату, но горюч, поэтому безопасность изучают отдельно. Если речная вода холоднее 6 °C, мощность падает.",
+"joy": [
+"ru:mavzu-6-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Насос берёт тепло у реки при 283 К и даёт пар при 433 К (160 °Кл). Каков идеальный k?",
+"yangi": "Насос берёт тепло у реки при 283 К и даёт пар при 433 К (160 °C). Каков идеальный k?",
+"joy": [
+"ru:mavzu-6-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Только кельвины: 27 °Кл = 300 К.",
+"yangi": "Только кельвины: 27 °C = 300 К.",
+"joy": [
+"ru:mavzu-6-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "«Холодильник без электричества»: вложите один глиняный горшок в другой, между ними мокрый песок. Следите за температурой внутри 2 часа. Время: 45 минут и наблюдение. Критерий: внутри холоднее комнаты хотя бы на 5 °Кл.",
+"yangi": "«Холодильник без электричества»: вложите один глиняный горшок в другой, между ними мокрый песок. Следите за температурой внутри 2 часа. Время: 45 минут и наблюдение. Критерий: внутри холоднее комнаты хотя бы на 5 °C.",
+"joy": [
+"ru:mavzu-6-3"
+]
+},
+{
+"kod": "F10-108",
+"eski": "В 300 г воды (20 °Кл) опустили 200 г меди (100 °Кл). Какой станет температура: 24, 47 или 60 градусов?",
+"yangi": "В 300 г воды (20 °C) опустили 200 г меди (100 °C). Какой станет температура: 24, 47 или 60 градусов?",
+"joy": [
+"ru:mavzu-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Для воды \\(c = 4200\\) J/(kg·K), \\(L = 2{,}26\\) MJ/kg, для льда \\(\\lambda = 330\\) kJ/kg.",
+"yangi": "Для воды \\(c = 4200\\) Дж/(кг·К), \\(L = 2{,}26\\) МДж/кг, для льда \\(\\lambda = 330\\) кДж/кг.",
+"joy": [
+"ru:mavzu-6-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Измерьте температуру 200 мл холодной и 200 мл тёплой воды (не выше 50 °Кл). Смешайте и сразу измерьте снова.",
+"yangi": "Измерьте температуру 200 мл холодной и 200 мл тёплой воды (не выше 50 °C). Смешайте и сразу измерьте снова.",
+"joy": [
+"ru:mavzu-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Тепловая батарея хранит 100 МВт·ч = 3,6 · 10¹¹ J. Если для кирпича c = 1000 Дж/(кг·К) и ΔT = 1000 К, сколько т кирпича нужно?",
+"yangi": "Тепловая батарея хранит 100 МВт·ч = 3,6 · 10¹¹ Дж. Если для кирпича c = 1000 Дж/(кг·К) и ΔT = 1000 К, сколько т кирпича нужно?",
+"joy": [
+"ru:mavzu-6-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "8. Пар при 100 °Кл обжигает сильнее воды при 100 °Кл, потому что:",
+"yangi": "8. Пар при 100 °C обжигает сильнее воды при 100 °C, потому что:",
+"joy": [
+"ru:mavzu-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "J/(kg·K) · kg · K = J.",
+"yangi": "Дж/(кг·К) · кг · К = Дж.",
+"joy": [
+"ru:mavzu-6-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Сколько ещё MJ, чтобы превратить её в пар?",
+"yangi": "Сколько ещё МДж, чтобы превратить её в пар?",
+"joy": [
+"ru:mavzu-6-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "«Домашняя тепловая батарея»: нагрейте в тёплой воде до 50 °Кл равные объёмы воды, песка и соли. Одинаково укутайте и 30 минут следите за остыванием. Время: 60 минут. Критерий: три кривые на одном графике и вывод через c и m.",
+"yangi": "«Домашняя тепловая батарея»: нагрейте в тёплой воде до 50 °C равные объёмы воды, песка и соли. Одинаково укутайте и 30 минут следите за остыванием. Время: 60 минут. Критерий: три кривые на одном графике и вывод через c и m.",
+"joy": [
+"ru:mavzu-6-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "4200 · 100 · 25 = 10,5 · 10⁶ J = 10,5 МДж.",
+"yangi": "4200 · 100 · 25 = 10,5 · 10⁶ Дж = 10,5 МДж.",
+"joy": [
+"ru:mavzu-6-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Сколько это kW·h?",
+"yangi": "Сколько это кВт·ч?",
+"joy": [
+"ru:mavzu-6-4",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 7 · ELEKTR MAYDON",
+"yangi": "ГЛАВА 7 · ЭЛЕКТРИЧЕСКОЕ ПОЛЕ",
+"joy": [
+"ru:mavzu-7-1",
+"ru:mavzu-7-2",
+"ru:mavzu-7-3",
+"ru:mavzu-7-4",
+"ru:mavzu-7-5",
+"ru:mavzu-7-6",
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "(C). Наименьший свободный заряд — у электрона: \\(e = 1{,}6\\cdot10^{-19}\\) C. Любой заряд кратен ему: \\(q = Ne\\). В замкнутой системе сумма зарядов",
+"yangi": "(C). Наименьший свободный заряд — у электрона: \\(e = 1{,}6\\cdot10^{-19}\\) Кл. Любой заряд кратен ему: \\(q = Ne\\). В замкнутой системе сумма зарядов",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "10¹⁰ · 1,6 · 10⁻¹⁹ C = 1,6 нКл.",
+"yangi": "10¹⁰ · 1,6 · 10⁻¹⁹ Кл = 1,6 нКл.",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(F = \\dfrac{k_e\\,|q_1||q_2|}{r^2},\\qquad k_e = 9\\cdot10^9\\ \\dfrac{\\text{N·m}^2}{\\text{C}^2}\\)",
+"yangi": "\\(F = \\dfrac{k_e\\,|q_1||q_2|}{r^2},\\qquad k_e = 9\\cdot10^9\\ \\dfrac{\\text{Н·м}^2}{\\text{Кл}^2}\\)",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "9 · 10⁹ · 10⁻¹⁶ : 0,01 = 9 · 10⁻⁵ N = 90 мкН.",
+"yangi": "9 · 10⁹ · 10⁻¹⁶ : 0,01 = 9 · 10⁻⁵ Н = 90 мкН.",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Учёные измерили заряд частицы с точностью до 500 электронов. Сколько это в aC (1 aC = 10⁻¹⁸ C)?",
+"yangi": "Учёные измерили заряд частицы с точностью до 500 электронов. Сколько это в аКл (1 аКл = 10⁻¹⁸ Кл)?",
+"joy": [
+"ru:mavzu-7-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "число и единица: … aC",
+"yangi": "число и единица: … аКл",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "500 · 1,6 · 10⁻¹⁹ C = 8 · 10⁻¹⁷ C = 80 aC.",
+"yangi": "500 · 1,6 · 10⁻¹⁹ Кл = 8 · 10⁻¹⁷ Кл = 80 аКл.",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "«nC = 10⁻⁶ C.»",
+"yangi": "«нКл = 10⁻⁶ Кл.»",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) 1,6 · 10⁻¹⁹ C",
+"yangi": "B) 1,6 · 10⁻¹⁹ Кл",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) 9 · 10⁹ C",
+"yangi": "C) 9 · 10⁹ Кл",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) 1,38 · 10⁻²³ C",
+"yangi": "D) 1,38 · 10⁻²³ Кл",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". e = 1,6 · 10⁻¹⁹ C.",
+"yangi": ". e = 1,6 · 10⁻¹⁹ Кл.",
+"joy": [
+"ru:mavzu-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "В атоме водорода электрическая сила 8,2 · 10⁻⁸ N, гравитационная 3,6 · 10⁻⁴⁷ N. Отношение порядка 10ⁿ. Чему близко n?",
+"yangi": "В атоме водорода электрическая сила 8,2 · 10⁻⁸ Н, гравитационная 3,6 · 10⁻⁴⁷ Н. Отношение порядка 10ⁿ. Чему близко n?",
+"joy": [
+"ru:mavzu-7-1",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(\\vec E = \\dfrac{\\vec F}{q_0},\\qquad [E] = \\dfrac{\\text{N}}{\\text{C}} = \\dfrac{\\text{V}}{\\text{m}}\\)",
+"yangi": "\\(\\vec E = \\dfrac{\\vec F}{q_0},\\qquad [E] = \\dfrac{\\text{Н}}{\\text{Кл}} = \\dfrac{\\text{В}}{\\text{м}}\\)",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Какая сила в fN действует на заряд, равный заряду электрона, в поле 5 кВ/м (1 fN = 10⁻¹⁵ N)?",
+"yangi": "Какая сила в фН действует на заряд, равный заряду электрона, в поле 5 кВ/м (1 фН = 10⁻¹⁵ Н)?",
+"joy": [
+"ru:mavzu-7-2",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "число и единица: … fN",
+"yangi": "число и единица: … фН",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1,6 · 10⁻¹⁹ · 5000 = 8 · 10⁻¹⁶ N = 0,8 fN.",
+"yangi": "1,6 · 10⁻¹⁹ · 5000 = 8 · 10⁻¹⁶ Н = 0,8 фН.",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "q переведён из nC в Кл, r из cm в м?",
+"yangi": "q переведён из нКл в Кл, r из см в м?",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) J/C",
+"yangi": "A) Дж/Кл",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) N/C",
+"yangi": "B) Н/Кл",
+"joy": [
+"ru:mavzu-7-2",
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) N·C",
+"yangi": "C) Н·Кл",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) C/N",
+"yangi": "D) Кл/Н",
+"joy": [
+"ru:mavzu-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) C·m²",
+"yangi": "A) Кл·м²",
+"joy": [
+"ru:mavzu-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) C/m²",
+"yangi": "B) Кл/м²",
+"joy": [
+"ru:mavzu-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) C/m³",
+"yangi": "C) Кл/м³",
+"joy": [
+"ru:mavzu-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) N/C",
+"yangi": "D) Н/Кл",
+"joy": [
+"ru:mavzu-7-3",
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "По E = kₑq/R² и R = 6,4 · 10⁶ m найдите модуль заряда в kC (до целых).",
+"yangi": "По E = kₑq/R² и R = 6,4 · 10⁶ м найдите модуль заряда в кКл (до целых).",
+"joy": [
+"ru:mavzu-7-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "число и единица: … kC",
+"yangi": "число и единица: … кКл",
+"joy": [
+"ru:mavzu-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "130 · (6,4 · 10⁶)² : 9 · 10⁹ ≈ 592 kC.",
+"yangi": "130 · (6,4 · 10⁶)² : 9 · 10⁹ ≈ 592 кКл.",
+"joy": [
+"ru:mavzu-7-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "3 · 10⁻⁶ · 2000 · 0,05 = 3 · 10⁻⁴ J = 0,3 мДж.",
+"yangi": "3 · 10⁻⁶ · 2000 · 0,05 = 3 · 10⁻⁴ Дж = 0,3 мДж.",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(\\varphi = \\dfrac{W}{q_0},\\qquad [\\varphi] = 1\\ \\text{V} = 1\\ \\dfrac{\\text{J}}{\\text{C}}\\)",
+"yangi": "\\(\\varphi = \\dfrac{W}{q_0},\\qquad [\\varphi] = 1\\ \\text{В} = 1\\ \\dfrac{\\text{Дж}}{\\text{Кл}}\\)",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Пройдя разность 1 В, электрон получает энергию 1 электронвольт (eV): 1 эВ = 1,6 · 10⁻¹⁹ J.",
+"yangi": "Пройдя разность 1 В, электрон получает энергию 1 электронвольт (эВ): 1 эВ = 1,6 · 10⁻¹⁹ Дж.",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) J·C",
+"yangi": "A) Дж·Кл",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) C/V",
+"yangi": "B) Кл/В",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) V = J/C",
+"yangi": "C) В = Дж/Кл",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) 9 · 10⁹ J",
+"yangi": "B) 9 · 10⁹ Дж",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) 1,6 · 10¹⁹ J",
+"yangi": "C) 1,6 · 10¹⁹ Дж",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) 1,6 · 10⁻¹⁹ J",
+"yangi": "D) 1,6 · 10⁻¹⁹ Дж",
+"joy": [
+"ru:mavzu-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Если ускоритель на 4 м даёт по 5 GV на метр, сколько GeV получит электрон?",
+"yangi": "Если ускоритель на 4 м даёт по 5 ГВ на метр, сколько ГэВ получит электрон?",
+"joy": [
+"ru:mavzu-7-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "число и единица: … GeV",
+"yangi": "число и единица: … ГэВ",
+"joy": [
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "5 · 4 = 20 GeV.",
+"yangi": "5 · 4 = 20 ГэВ.",
+"joy": [
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "2. Чему равен V/m?",
+"yangi": "2. Чему равен В/м?",
+"joy": [
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) C/N",
+"yangi": "A) Кл/Н",
+"joy": [
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) J/C",
+"yangi": "C) Дж/Кл",
+"joy": [
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) N·C",
+"yangi": "D) Н·Кл",
+"joy": [
+"ru:mavzu-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Скорость электрона 2 · 10⁷ m/s, длина пластин 10 см. Время пролёта в нс?",
+"yangi": "Скорость электрона 2 · 10⁷ м/с, длина пластин 10 см. Время пролёта в нс?",
+"joy": [
+"ru:mavzu-7-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Ускорение 8 · 10¹⁴ m/s². Отклонение в мм?",
+"yangi": "Ускорение 8 · 10¹⁴ м/с². Отклонение в мм?",
+"joy": [
+"ru:mavzu-7-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "d = 2 см, L = 10 см, Uₖ = 2500 В. Электрон влетает посередине. При каком наибольшем U (V) он не заденет пластину?",
+"yangi": "d = 2 см, L = 10 см, Uₖ = 2500 В. Электрон влетает посередине. При каком наибольшем U (В) он не заденет пластину?",
+"joy": [
+"ru:mavzu-7-5",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(C = \\dfrac{q}{U},\\qquad [C] = 1\\ \\text{F} = 1\\ \\dfrac{\\text{C}}{\\text{V}}\\)",
+"yangi": "\\(C = \\dfrac{q}{U},\\qquad [C] = 1\\ \\text{Ф} = 1\\ \\dfrac{\\text{Кл}}{\\text{В}}\\)",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "— очень много. На деле применяют μF (\\(10^{-6}\\) F), nF (\\(10^{-9}\\) F) и pF (\\(10^{-12}\\) F). Ёмкость одинокого шара \\(C = R/k_e\\).",
+"yangi": "— очень много. На деле применяют мкФ (\\(10^{-6}\\) Ф), нФ (\\(10^{-9}\\) Ф) и пФ (\\(10^{-12}\\) Ф). Ёмкость одинокого шара \\(C = R/k_e\\).",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Положите бумагу между двумя листами фольги 10×10 см. Измерьте мультиметром в режиме ёмкости («nF»). Затем прижмите тяжёлой книгой и повторите.",
+"yangi": "Положите бумагу между двумя листами фольги 10×10 см. Измерьте мультиметром в режиме ёмкости («нФ»). Затем прижмите тяжёлой книгой и повторите.",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "«cm² = 10⁻² m².»",
+"yangi": "«см² = 10⁻² м².»",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 см² = 10⁻⁴ m².",
+"yangi": "1 см² = 10⁻⁴ м².",
+"joy": [
+"ru:mavzu-7-6",
+"ru:mashq-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) 10⁻⁹ F",
+"yangi": "A) 10⁻⁹ Ф",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) 10⁻⁶ F",
+"yangi": "B) 10⁻⁶ Ф",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) 10⁻¹² F",
+"yangi": "C) 10⁻¹² Ф",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) 10⁻³ F",
+"yangi": "D) 10⁻³ Ф",
+"joy": [
+"ru:mavzu-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(w = \\dfrac{W}{V} = \\dfrac{\\varepsilon\\varepsilon_0E^2}{2},\\qquad [w] = 1\\ \\dfrac{\\text{J}}{\\text{m}^3}\\)",
+"yangi": "\\(w = \\dfrac{W}{V} = \\dfrac{\\varepsilon\\varepsilon_0E^2}{2},\\qquad [w] = 1\\ \\dfrac{\\text{Дж}}{\\text{м}^3}\\)",
+"joy": [
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "μF, V → J: не забудьте 10⁻⁶.",
+"yangi": "мкФ, В → Дж: не забудьте 10⁻⁶.",
+"joy": [
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) J/kg",
+"yangi": "A) Дж/кг",
+"joy": [
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) V/m",
+"yangi": "B) В/м",
+"joy": [
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) J/m³",
+"yangi": "C) Дж/м³",
+"joy": [
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "D) J/m²",
+"yangi": "D) Дж/м²",
+"joy": [
+"ru:mavzu-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Отключённый конденсатор: q = 2 мкКл, E = 10⁶ V/m. Какая работа в мДж нужна, чтобы раздвинуть пластины на 1 мм? (ΔW = qEΔd/2)",
+"yangi": "Отключённый конденсатор: q = 2 мкКл, E = 10⁶ В/м. Какая работа в мДж нужна, чтобы раздвинуть пластины на 1 мм? (ΔW = qEΔd/2)",
+"joy": [
+"ru:mavzu-7-7",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-103",
+"eski": "ГЛАВА 8 · O‘ZGARMAS TOK QONUNLARI",
+"yangi": "ГЛАВА 8 · ЗАКОНЫ ПОСТОЯННОГО ТОКА",
+"joy": [
+"ru:mavzu-8-1",
+"ru:mavzu-8-2",
+"ru:mavzu-8-3",
+"ru:mavzu-8-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(j = \\dfrac{I}{S} = nev,\\qquad [j] = 1\\ \\dfrac{\\text{A}}{\\text{m}^2}\\)",
+"yangi": "\\(j = \\dfrac{I}{S} = nev,\\qquad [j] = 1\\ \\dfrac{\\text{А}}{\\text{м}^2}\\)",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Материал (20 °Кл)",
+"yangi": "Материал (20 °C)",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(\\rho\\), Ω·mm²/m",
+"yangi": "\\(\\rho\\), Ом·мм²/м",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Табличное \\(\\rho\\) дано для чистого металла при 20 °Кл. В настоящем проводе есть примеси, поэтому возможна разница в несколько процентов. Формула \\(R = R_0(1 + \\alpha\\Delta T)\\) тоже приближённая: при очень низких и очень высоких температурах график не прямая.",
+"yangi": "Табличное \\(\\rho\\) дано для чистого металла при 20 °C. В настоящем проводе есть примеси, поэтому возможна разница в несколько процентов. Формула \\(R = R_0(1 + \\alpha\\Delta T)\\) тоже приближённая: при очень низких и очень высоких температурах график не прямая.",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "и обычном атмосферном давлении. Прежний рекорд был 133 К. В этом состоянии сопротивление равно нулю, и ток не нагревает провод. 151 К — это около −122 °Кл, то есть всё ещё очень холодно. Сверхпроводник для комнатной температуры пока не найден.",
+"yangi": "и обычном атмосферном давлении. Прежний рекорд был 133 К. В этом состоянии сопротивление равно нулю, и ток не нагревает провод. 151 К — это около −122 °C, то есть всё ещё очень холодно. Сверхпроводник для комнатной температуры пока не найден.",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "mm² → 10⁻⁶ m².",
+"yangi": "мм² → 10⁻⁶ м².",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Быстро распространяется поле, а электроны дрейфуют на mm/s.",
+"yangi": "Быстро распространяется поле, а электроны дрейфуют на мм/с.",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) 3 · 10⁸ m/s",
+"yangi": "A) 3 · 10⁸ м/с",
+"joy": [
+"ru:mavzu-8-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "\\(\\varepsilon = \\dfrac{A_{chet}}{q},\\qquad [\\varepsilon] = 1\\ \\text{V}\\)",
+"yangi": "\\(\\varepsilon = \\dfrac{A_{chet}}{q},\\qquad [\\varepsilon] = 1\\ \\text{В}\\)",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "аккумуляторе компании CATL. По данным компании, он вмещает 175 Вт·ч на килограмм и даже при −40 °Кл сохраняет",
+"yangi": "аккумуляторе компании CATL. По данным компании, он вмещает 175 Вт·ч на килограмм и даже при −40 °C сохраняет",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Натрий-ионный аккумулятор при −40 °Кл сохраняет 90 % ёмкости. Сколько кВт·ч останется у аккумулятора 50 кВт·ч?",
+"yangi": "Натрий-ионный аккумулятор при −40 °C сохраняет 90 % ёмкости. Сколько кВт·ч останется у аккумулятора 50 кВт·ч?",
+"joy": [
+"ru:mavzu-8-2",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите mΩ в Ом.",
+"yangi": "Переведите мОм в Ом.",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A) V",
+"yangi": "A) В",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "B) N",
+"yangi": "B) Н",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C) A",
+"yangi": "C) А",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". J/C = V.",
+"yangi": ". Дж/Кл = В.",
+"joy": [
+"ru:mavzu-8-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": ". При таком токе каждый 1 мОм внутреннего сопротивления даёт \\(1800^2 · 0{,}001 = 3240\\) W тепла. Поэтому без жидкостного охлаждения не обойтись.",
+"yangi": ". При таком токе каждый 1 мОм внутреннего сопротивления даёт \\(1800^2 · 0{,}001 = 3240\\) Вт тепла. Поэтому без жидкостного охлаждения не обойтись.",
+"joy": [
+"ru:mavzu-8-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "mΩ → 10⁻³ Ω; min → s.",
+"yangi": "мОм → 10⁻³ Ом; мин → с.",
+"joy": [
+"ru:mavzu-8-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "При каком ещё R (Ω) мощность такая же?",
+"yangi": "При каком ещё R (Ом) мощность такая же?",
+"joy": [
+"ru:mavzu-8-3",
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Пример: \\(\\varepsilon = 4{,}50 \\pm 0{,}02\\) V, \\(U = 4{,}20 \\pm 0{,}02\\) V, \\(I = 0{,}30 \\pm 0{,}01\\) A. Разность 0,30 В, её ошибка до 0,04 В, то есть 13 %. Ошибка тока 3 %. Значит, \\(r = 1{,}0 \\pm 0{,}2\\) Ω. Писать ответ «1,0237 Ом» неверно.",
+"yangi": "Пример: \\(\\varepsilon = 4{,}50 \\pm 0{,}02\\) В, \\(U = 4{,}20 \\pm 0{,}02\\) В, \\(I = 0{,}30 \\pm 0{,}01\\) А. Разность 0,30 В, её ошибка до 0,04 В, то есть 13 %. Ошибка тока 3 %. Значит, \\(r = 1{,}0 \\pm 0{,}2\\) Ом. Писать ответ «1,0237 Ом» неверно.",
+"joy": [
+"ru:mavzu-8-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Шкала прибора: V, mV, A, mA?",
+"yangi": "Шкала прибора: В, мВ, А, мА?",
+"joy": [
+"ru:mavzu-8-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Измерьте температуру в комнате: 23 °Кл. Сколько это кельвинов?",
+"yangi": "Измерьте температуру в комнате: 23 °C. Сколько это кельвинов?",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Сравнение гипотезы с результатом. Главная ошибка: «Подставлять T в °Кл.»",
+"yangi": "Сравнение гипотезы с результатом. Главная ошибка: «Подставлять T в °C.»",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Сравнение гипотезы с результатом. Главная ошибка: «При нагреве с 20 °Кл до 40 °Кл объём вырастет вдвое.»",
+"yangi": "Сравнение гипотезы с результатом. Главная ошибка: «При нагреве с 20 °C до 40 °C объём вырастет вдвое.»",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Быстро качните велонасос 20 раз: его конец нагрелся с 20 °Кл до 45 °Кл. На сколько К выросла температура?",
+"yangi": "Быстро качните велонасос 20 раз: его конец нагрелся с 20 °C до 45 °C. На сколько К выросла температура?",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Потрясите 5 минут термос с 0,2 кг воды. Температура выросла с 20,0 °Кл до 20,3 °Кл, c = 4200 Дж/(кг·К). Сколько Дж дала работа?",
+"yangi": "Потрясите 5 минут термос с 0,2 кг воды. Температура выросла с 20,0 °C до 20,3 °C, c = 4200 Дж/(кг·К). Сколько Дж дала работа?",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Нагрейте 1 кг воды от 20 °Кл до 100 °Кл в чайнике 2000 Вт и засеките время. Например, 200 с. КПД в процентах?",
+"yangi": "Нагрейте 1 кг воды от 20 °C до 100 °C в чайнике 2000 Вт и засеките время. Например, 200 с. КПД в процентах?",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "80 aC",
+"yangi": "80 аКл",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "0,8 fN",
+"yangi": "0,8 фН",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "592 kC",
+"yangi": "592 кКл",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "20 GeV",
+"yangi": "20 ГэВ",
+"joy": [
+"ru:oqituvchi"
+]
+},
+{
+"kod": "F10-104",
+"eski": "d = V/S. 1 мм³ = 10⁻⁹ m³, 1 см² = 10⁻⁴ m².",
+"yangi": "d = V/S. 1 мм³ = 10⁻⁹ м³, 1 см² = 10⁻⁴ м².",
+"joy": [
+"ru:lab-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "энергия молекулы, 10⁻²¹ J",
+"yangi": "энергия молекулы, 10⁻²¹ Дж",
+"joy": [
+"ru:lab-5-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E, 10⁻²¹ J",
+"yangi": "E, 10⁻²¹ Дж",
+"joy": [
+"ru:lab-5-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "kPa умножить на литры — получатся джоули.",
+"yangi": "кПа умножить на литры — получатся джоули.",
+"joy": [
+"ru:lab-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "умножьте kPa на литры.",
+"yangi": "умножьте кПа на литры.",
+"joy": [
+"ru:lab-5-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "σ = F/S, 1 N/mm² = 1 МПа.",
+"yangi": "σ = F/S, 1 Н/мм² = 1 МПа.",
+"joy": [
+"ru:lab-5-9"
+]
+},
+{
+"kod": "F10-104",
+"eski": "A = p(V₂ − 6 л), kPa · l = J.",
+"yangi": "A = p(V₂ − 6 л), кПа · л = J.",
+"joy": [
+"ru:lab-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "умножьте mN на cm².",
+"yangi": "умножьте мН на см².",
+"joy": [
+"ru:lab-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "q₂ = F r²/(kₑ q₁): разделите F·r² (mN·cm²) на 4,5.",
+"yangi": "q₂ = F r²/(kₑ q₁): разделите F·r² (мН·см²) на 4,5.",
+"joy": [
+"ru:lab-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E₁ = kₑq₁/x². Для 40 нКл: разделите 3600 на x² (cm²).",
+"yangi": "E₁ = kₑq₁/x². Для 40 нКл: разделите 3600 на x² (см²).",
+"joy": [
+"ru:lab-7-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "q = Er²/kₑ: разделите E·r² (kV/m · cm²) на 90.",
+"yangi": "q = Er²/kₑ: разделите E·r² (кВ/м · см²) на 90.",
+"joy": [
+"ru:lab-7-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "q = φr/kₑ: разделите φ·r (V · cm) на 900.",
+"yangi": "q = φr/kₑ: разделите φ·r (В · см) на 900.",
+"joy": [
+"ru:lab-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Uₖ = UL²/(4dy): разделите 160·U на y (mm).",
+"yangi": "Uₖ = UL²/(4dy): разделите 160·U на y (мм).",
+"joy": [
+"ru:lab-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "умножьте pF на mm.",
+"yangi": "умножьте пФ на мм.",
+"joy": [
+"ru:lab-7-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "C = 2W/U². Если W в нДж, умножьте на 1000: получите pF.",
+"yangi": "C = 2W/U². Если W в нДж, умножьте на 1000: получите пФ.",
+"joy": [
+"ru:lab-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Время не возведено в квадрат. Проверьте единицу: должно получиться m/s².",
+"yangi": "Время не возведено в квадрат. Проверьте единицу: должно получиться м/с².",
+"joy": [
+"ru:mashq-1-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите тонны и km/h в СИ.",
+"yangi": "Переведите тонны и км/ч в СИ.",
+"joy": [
+"ru:masala-2-2"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите радиус: 1,74·10⁶ m.",
+"yangi": "Переведите радиус: 1,74·10⁶ м.",
+"joy": [
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "200 000 т = 2·10⁸ kg.",
+"yangi": "200 000 т = 2·10⁸ кг.",
+"joy": [
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1,5·10⁸ km = 1,5·10¹¹ m.",
+"yangi": "1,5·10⁸ км = 1,5·10¹¹ м.",
+"joy": [
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Произведение масс m².",
+"yangi": "Произведение масс м².",
+"joy": [
+"ru:masala-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "384 000 км = 3,84·10⁸ m.",
+"yangi": "384 000 км = 3,84·10⁸ м.",
+"joy": [
+"ru:mashq-2-3"
+]
+},
+{
+"kod": "F10-104",
+"eski": "8766 ч = 3,16·10⁷ s.",
+"yangi": "8766 ч = 3,16·10⁷ с.",
+"joy": [
+"ru:masala-2-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Разделите m/s² на 9,8.",
+"yangi": "Разделите м/с² на 9,8.",
+"joy": [
+"ru:masala-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Умножьте m/s на 3,6.",
+"yangi": "Умножьте м/с на 3,6.",
+"joy": [
+"ru:mashq-2-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Грузовой момент в каждой строке 120 t·m.",
+"yangi": "Грузовой момент в каждой строке 120 т·м.",
+"joy": [
+"ru:masala-3-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "И единицы разные: kg и N.",
+"yangi": "И единицы разные: кг и Н.",
+"joy": [
+"ru:mashq-3-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите kg в т.",
+"yangi": "Переведите кг в т.",
+"joy": [
+"ru:masala-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите в м³ и m³/s.",
+"yangi": "Переведите в м³ и м³/с.",
+"joy": [
+"ru:masala-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите l/min в м³/с.",
+"yangi": "Переведите л/мин в м³/с.",
+"joy": [
+"ru:masala-3-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Умножьте на 3,6, чтобы получить km/h.",
+"yangi": "Умножьте на 3,6, чтобы получить км/ч.",
+"joy": [
+"ru:masala-3-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Разделите km/h на 3,6.",
+"yangi": "Разделите км/ч на 3,6.",
+"joy": [
+"ru:mashq-3-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 МПа = 10⁶ Pa.",
+"yangi": "1 МПа = 10⁶ Па.",
+"joy": [
+"ru:masala-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Именно эта ошибка: 1 см² = 10⁻⁴ m².",
+"yangi": "Именно эта ошибка: 1 см² = 10⁻⁴ м².",
+"joy": [
+"ru:masala-3-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите Hz в рад/с.",
+"yangi": "Переведите Гц в рад/с.",
+"joy": [
+"ru:masala-4-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите mm в см.",
+"yangi": "Переведите мм в см.",
+"joy": [
+"ru:masala-4-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите cm в м.",
+"yangi": "Переведите см в м.",
+"joy": [
+"ru:mashq-4-5",
+"ru:mashq-4-8"
+]
+},
+{
+"kod": "F10-104",
+"eski": "3 МГц = 3·10⁶ Hz; 1,6 кГц = 1600 Гц.",
+"yangi": "3 МГц = 3·10⁶ Гц; 1,6 кГц = 1600 Гц.",
+"joy": [
+"ru:masala-4-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 л = 10⁻³ m³.",
+"yangi": "1 л = 10⁻³ м³.",
+"joy": [
+"ru:masala-5-1",
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Город — миллионы m².",
+"yangi": "Город — миллионы м².",
+"joy": [
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 мл = 10⁻⁶ m³.",
+"yangi": "1 мл = 10⁻⁶ м³.",
+"joy": [
+"ru:masala-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 мм³ = 10⁻⁹ m³; 1 см² = 10⁻⁴ m².",
+"yangi": "1 мм³ = 10⁻⁹ м³; 1 см² = 10⁻⁴ м².",
+"joy": [
+"ru:mashq-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Переведите 1,7·10¹⁵ s в годы.",
+"yangi": "Переведите 1,7·10¹⁵ с в годы.",
+"joy": [
+"ru:mashq-5-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Сравните с 1,04·10¹⁰ km.",
+"yangi": "Сравните с 1,04·10¹⁰ км.",
+"joy": [
+"ru:mashq-5-1"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Азот сжижается при −196 °Кл.",
+"yangi": "Азот сжижается при −196 °C.",
+"joy": [
+"ru:mashq-5-4"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Это 0 °Кл.",
+"yangi": "Это 0 °C.",
+"joy": [
+"ru:masala-5-6"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Бензин мёрзнет около −60 °Кл.",
+"yangi": "Бензин мёрзнет около −60 °C.",
+"joy": [
+"ru:masala-5-6"
+]
+},
+{
+"kod": "F10-104",
+"eski": "1 мм² = 10⁻⁶ m².",
+"yangi": "1 мм² = 10⁻⁶ м².",
+"joy": [
+"ru:masala-5-9"
+]
+},
+{
+"kod": "F10-108",
+"eski": "Разность 1 К = 1 °Кл.",
+"yangi": "Разность 1 К = 1 °C.",
+"joy": [
+"ru:mashq-6-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Масса электрона порядка 10⁻³⁰ kg.",
+"yangi": "Масса электрона порядка 10⁻³⁰ кг.",
+"joy": [
+"ru:masala-7-1"
+]
+},
+{
+"kod": "F10-104",
+"eski": "V = J/C.",
+"yangi": "В = Дж/Кл.",
+"joy": [
+"ru:masala-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Должно быть φ · r = 27 000 В · cm.",
+"yangi": "Должно быть φ · r = 27 000 В · см.",
+"joy": [
+"ru:masala-7-4"
+]
+},
+{
+"kod": "F10-104",
+"eski": "E = eU; 1 эВ = 1,6 · 10⁻¹⁹ J.",
+"yangi": "E = eU; 1 эВ = 1,6 · 10⁻¹⁹ Дж.",
+"joy": [
+"ru:masala-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "Должно быть y/U = 0,08 mm/V.",
+"yangi": "Должно быть y/U = 0,08 мм/В.",
+"joy": [
+"ru:masala-7-5"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F·V = C (кулон).",
+"yangi": "Ф·В = Кл (кулон).",
+"joy": [
+"ru:mashq-7-7"
+]
+},
+{
+"kod": "F10-104",
+"eski": "F = C/V.",
+"yangi": "Ф = Кл/В.",
+"joy": [
+"ru:mashq-7-7"
+]
+}
+]

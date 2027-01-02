@@ -1,0 +1,1695 @@
+[
+{
+"id": "T1_5P05",
+"k": 2,
+"xato": "2*g*H/sin(α)",
+"eski": "a_ildiz",
+"yangi": "T1_5P05e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_1P06",
+"k": 2,
+"xato": "2*π*R/a",
+"eski": "a_ildiz",
+"yangi": "T2_1P06e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_1P08",
+"k": 1,
+"xato": "a/R/(2*π)",
+"eski": "a_ildiz",
+"yangi": "T2_1P08e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_1P11",
+"k": 1,
+"xato": "t*a/R/(2*π)",
+"eski": "a_ildiz",
+"yangi": "T2_1P11e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_1M03",
+"k": 1,
+"xato": "v^2*R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_2P01",
+"k": 1,
+"xato": "m*v^2*R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_2P04",
+"k": 2,
+"xato": "sqrt(g*R/tan(α))",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_2M01",
+"k": 1,
+"xato": "m*v^2*R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_2M02",
+"k": 1,
+"xato": "m*ω^2/R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_3P03",
+"k": 2,
+"xato": "a/(G*R^2)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_3P04",
+"k": 1,
+"xato": "R*(n-1)",
+"eski": "a_ildiz",
+"yangi": "T2_3P04e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_3P05",
+"k": 1,
+"xato": "g*n*k^2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_3P10",
+"k": 1,
+"xato": "G*m*r^2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_3M01",
+"k": 1,
+"xato": "G*m1*m2*r^2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_4P05",
+"k": 2,
+"xato": "R*g/(R+h)",
+"eski": "a_ildiz",
+"yangi": "T2_4P05e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_4P06",
+"k": 1,
+"xato": "T1*n^3",
+"eski": "a_ildiz",
+"yangi": "T2_4P06e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_4P06",
+"k": 2,
+"xato": "T1/sqrt(n^3)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_5P01",
+"k": 1,
+"xato": "ω^2/R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_5P03",
+"k": 1,
+"xato": "v^2*R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_5P07",
+"k": 2,
+"xato": "F/(m*l)/(2*π)",
+"eski": "a_ildiz",
+"yangi": "T2_5P07e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_5P08",
+"k": 1,
+"xato": "2*π*R/g",
+"eski": "a_ildiz",
+"yangi": "T2_5P08e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_5P10",
+"k": 2,
+"xato": "2*π*R/a",
+"eski": "a_ildiz",
+"yangi": "T2_5P10e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_5M02",
+"k": 2,
+"xato": "sqrt(a/R)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_5M04",
+"k": 2,
+"xato": "μ*g/r/(2*π)",
+"eski": "a_ildiz",
+"yangi": "T2_5M04e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_5M05",
+"k": 2,
+"xato": "sqrt(g*R*(n+1))",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_6P04",
+"k": 2,
+"xato": "(m+M)/m*2*g*h",
+"eski": "a_ildiz",
+"yangi": "T2_6P04e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T2_6P07",
+"k": 1,
+"xato": "m1*m2*v*t/(m1+m2)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_6P08",
+"k": 2,
+"xato": "(m1+m2)/m1*2*μ*g*s",
+"eski": "a_ildiz",
+"yangi": "T2_6P08e2",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T3_1P01",
+"k": 0,
+"xato": "M*d",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_1P05",
+"k": 1,
+"xato": "M*sin(α)/F",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_1P07",
+"k": 1,
+"xato": "a*tan(α)/2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_1M01",
+"k": 0,
+"xato": "F/l",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_2P07",
+"k": 1,
+"xato": "m*g*h*η/(2*π*F)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_2P10",
+"k": 1,
+"xato": "m*g*η/F",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_2M02",
+"k": 1,
+"xato": "m*g*2",
+"eski": "teskari",
+"yangi": "a_koef",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_3P02",
+"k": 0,
+"xato": "m*g*tan(α)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_3P03",
+"k": 1,
+"xato": "tan(α)/2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_3P07",
+"k": 2,
+"xato": "(m/2+n*M)*g*tan(α)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_3P12",
+"k": 1,
+"xato": "a*μ/2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_3M02",
+"k": 1,
+"xato": "m*g*sin(α)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_3M04",
+"k": 1,
+"xato": "m*g*tan(α)/2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_4P03",
+"k": 0,
+"xato": "Q*S",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_4P08",
+"k": 0,
+"xato": "Q*S",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_4P10",
+"k": 0,
+"xato": "Q*h*v",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_4M01",
+"k": 0,
+"xato": "v/S",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_4M01",
+"k": 1,
+"xato": "S/v",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_4M05",
+"k": 1,
+"xato": "2*Q/(π*v)",
+"eski": "a_ildiz",
+"yangi": "T3_4M05e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T3_5P06",
+"k": 1,
+"xato": "2*H*h",
+"eski": "a_ildiz",
+"yangi": "T3_5P06e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T3_5P07",
+"k": 0,
+"xato": "S*2*g*H",
+"eski": "a_ildiz",
+"yangi": "T3_5P07e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T3_6P02",
+"k": 1,
+"xato": "V2/(V1*t1)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_6P04",
+"k": 0,
+"xato": "S*2*g*H",
+"eski": "a_ildiz",
+"yangi": "T3_6P04e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T3_6P07",
+"k": 1,
+"xato": "ρ*S*2*g*h*t",
+"eski": "a_ildiz",
+"yangi": "T3_6P07e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T3_6P12",
+"k": 0,
+"xato": "S*d*b*h*v",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T3_6M02",
+"k": 0,
+"xato": "m*v/(ρ*t)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_1P01",
+"k": 0,
+"xato": "t/ν",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_1P12",
+"k": 0,
+"xato": "m*a*A",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_1M02",
+"k": 1,
+"xato": "A/ω",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_2P02",
+"k": 1,
+"xato": "2*π*l/a",
+"eski": "a_ildiz",
+"yangi": "T4_2P02e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_2M01",
+"k": 1,
+"xato": "2*π*m/k",
+"eski": "a_ildiz",
+"yangi": "T4_2M01e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_2M02",
+"k": 1,
+"xato": "2*π*l/g",
+"eski": "a_ildiz",
+"yangi": "T4_2M02e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_2M04",
+"k": 1,
+"xato": "T^2/(4*π^2*g)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_2M05",
+"k": 1,
+"xato": "2*π*l/g",
+"eski": "a_ildiz",
+"yangi": "T4_2M05e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_4P06",
+"k": 0,
+"xato": "v1*m1/m2",
+"eski": "a_ildiz",
+"yangi": "T4_4P06e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_5M01",
+"k": 1,
+"xato": "ν/λ",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_6P09",
+"k": 0,
+"xato": "ν*μ1/μ2",
+"eski": "a_ildiz",
+"yangi": "T4_6P09e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_6M02",
+"k": 1,
+"xato": "2*L*n",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_7M01",
+"k": 1,
+"xato": "2*v*t",
+"eski": "teskari",
+"yangi": "a_koef",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T4_8P03",
+"k": 1,
+"xato": "2*π*m/k",
+"eski": "a_ildiz",
+"yangi": "T4_8P03e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_8P06",
+"k": 1,
+"xato": "ν/n",
+"eski": "a_ildiz",
+"yangi": "T4_8P06e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_8M01",
+"k": 1,
+"xato": "2*π*l/g",
+"eski": "a_ildiz",
+"yangi": "T4_8M01e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T4_8M03",
+"k": 1,
+"xato": "ν/l",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_1P09",
+"k": 1,
+"xato": "m*NA*t/M",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_1P10",
+"k": 1,
+"xato": "m*NA*V/M",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_1P11",
+"k": 1,
+"xato": "ρ*S/h",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_2P07",
+"k": 1,
+"xato": "m*NA*V/M",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_2P09",
+"k": 1,
+"xato": "m*NA*S/M",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_2M03",
+"k": 1,
+"xato": "ν/M",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_3P03",
+"k": 0,
+"xato": "n*T/k",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_3P06",
+"k": 0,
+"xato": "v1*T2/T1",
+"eski": "a_ildiz",
+"yangi": "T5_3P06e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T5_3P10",
+"k": 1,
+"xato": "p*V*k*T",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_3M03",
+"k": 1,
+"xato": "n*k/T",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T5_8P07",
+"k": 1,
+"xato": "(3*m/(4*π*ρ))^(1/2)",
+"eski": "a_ildiz",
+"yangi": "T5_8P07e1",
+"yangi_i": null,
+"matn": {
+"uz": "ildiz darajasi noto‘g‘ri: hajmdan radiusni topish uchun kvadrat ildiz emas, kub ildiz olinadi.",
+"ru": "неверная степень корня: чтобы найти радиус по объёму, извлекают не квадратный, а кубический корень.",
+"en": "the wrong root is taken: to get the radius from a volume, take the cube root, not the square root."
+}
+},
+{
+"id": "T6_3P01",
+"k": 0,
+"xato": "Q1/η",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T6_4P01",
+"k": 1,
+"xato": "Q*m/c",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T6_4P02",
+"k": 1,
+"xato": "Q*m/ΔT",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T6_4P03",
+"k": 0,
+"xato": "L/m",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T6_4P12",
+"k": 1,
+"xato": "P*t*m/ΔT",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T6_4M02",
+"k": 0,
+"xato": "q/m",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T6_4M06",
+"k": 1,
+"xato": "P*(t2-t1)*m",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_1P02",
+"k": 0,
+"xato": "F0*ε",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_1P03",
+"k": 0,
+"xato": "N/e",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_1P07",
+"k": 0,
+"xato": "r*m*g/ke",
+"eski": "a_ildiz",
+"yangi": "T7_1P07e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T7_1P09",
+"k": 1,
+"xato": "r/(1+q2/q1)",
+"eski": "a_ildiz",
+"yangi": "T7_1P09e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T7_1M02",
+"k": 0,
+"xato": "q*e",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_1M06",
+"k": 0,
+"xato": "r*F/ke",
+"eski": "a_ildiz",
+"yangi": "T7_1M06e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T7_2P02",
+"k": 0,
+"xato": "F*q",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_2P04",
+"k": 1,
+"xato": "ke*q*ε/r^2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_2P07",
+"k": 1,
+"xato": "d/(1+q2/q1)",
+"eski": "a_ildiz",
+"yangi": "T7_2P07e1",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T7_2M02",
+"k": 0,
+"xato": "E/q",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_3P02",
+"k": 0,
+"xato": "σ/S",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_3P05",
+"k": 1,
+"xato": "E/(2*ε0)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_3M02",
+"k": 1,
+"xato": "q*S",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_3M05",
+"k": 1,
+"xato": "σ*ε0",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P01",
+"k": 0,
+"xato": "U/q",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P01",
+"k": 1,
+"xato": "q/U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P02",
+"k": 0,
+"xato": "A*q",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P03",
+"k": 1,
+"xato": "φ/(ke*r)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P06",
+"k": 0,
+"xato": "U/(q*P)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P06",
+"k": 1,
+"xato": "q*U*P",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P09",
+"k": 0,
+"xato": "φ*R/E",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4P11",
+"k": 1,
+"xato": "U*E",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4M01",
+"k": 0,
+"xato": "q*E/d",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_4M02",
+"k": 1,
+"xato": "(φ1-φ2)/q",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_5P01",
+"k": 0,
+"xato": "E/d",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_5P02",
+"k": 1,
+"xato": "U*E",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_5P03",
+"k": 0,
+"xato": "U/e",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_5P05",
+"k": 0,
+"xato": "e*U*d/m",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_5M01",
+"k": 0,
+"xato": "U*d",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_5M02",
+"k": 0,
+"xato": "q*U*d",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6P01",
+"k": 0,
+"xato": "q*U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6P02",
+"k": 1,
+"xato": "(C1+C2)/U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6P03",
+"k": 1,
+"xato": "ke*R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6P11",
+"k": 0,
+"xato": "I*t*U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6M01",
+"k": 0,
+"xato": "C/U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6M01",
+"k": 1,
+"xato": "U/C",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_6M03",
+"k": 1,
+"xato": "ε0*S*C",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_7P03",
+"k": 0,
+"xato": "W*t",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T7_7M02",
+"k": 1,
+"xato": "q/U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_1P03",
+"k": 0,
+"xato": "I*j",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_1P11",
+"k": 1,
+"xato": "2*I*ρ*l*U",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_1M01",
+"k": 0,
+"xato": "I*S",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_1M02",
+"k": 1,
+"xato": "l/(ρ*S)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_1M04",
+"k": 1,
+"xato": "4*I*π*d^2",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_1M05",
+"k": 1,
+"xato": "R0/(1+α*ΔT)",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_2P01",
+"k": 0,
+"xato": "q/ε",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_2P01",
+"k": 1,
+"xato": "ε/q",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_2P05",
+"k": 1,
+"xato": "r/R",
+"eski": "teskari",
+"yangi": "T8_2P05e1",
+"yangi_i": null,
+"matn": {
+"uz": "FIK — tashqi qarshilikning to‘la qarshilikdagi ulushi: R ni R + r ga bo‘ling.",
+"ru": "КПД — это доля внешнего сопротивления в полном: разделите R на R + r.",
+"en": "the efficiency is the share of the external resistance in the total: divide R by R + r."
+}
+},
+{
+"id": "T8_2M04",
+"k": 0,
+"xato": "ε*r",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_3P01",
+"k": 1,
+"xato": "I^2*t/r",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_3P04",
+"k": 0,
+"xato": "q/ε",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_3P05",
+"k": 0,
+"xato": "ε/(P/R)-R",
+"eski": "a_ildiz",
+"yangi": "T8_3P05e0",
+"yangi_i": null,
+"matn": {
+"uz": "kvadrat ildiz tushib qolgan. Formulaning qaysi qismi ildiz ostida turishini tekshiring.",
+"ru": "пропущен квадратный корень. Проверьте, какая часть формулы стоит под корнем.",
+"en": "the square root is missing. Check which part of the formula stands under the root."
+}
+},
+{
+"id": "T8_3P08",
+"k": 0,
+"xato": "η1*R1/R2",
+"eski": "teskari",
+"yangi": "T8_3P08e0",
+"yangi_i": null,
+"matn": {
+"uz": "FIK qarshilikka teskari proporsional emas. Avval r ni toping, so‘ng η = R/(R + r) ni yangi R uchun yozing.",
+"ru": "КПД не обратно пропорционален сопротивлению. Сначала найдите r, затем запишите η = R/(R + r) для нового R.",
+"en": "the efficiency is not inversely proportional to the resistance. Find r first, then write η = R/(R + r) for the new R."
+}
+},
+{
+"id": "T8_3M01",
+"k": 0,
+"xato": "ε/I",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_3M01",
+"k": 1,
+"xato": "I/ε",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T8_3M02",
+"k": 1,
+"xato": "I^2/R",
+"eski": "teskari",
+"yangi": "a_daraja",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T1_4P11",
+"k": 1,
+"xato": "l-v0*sqrt(h/g)",
+"eski": "a_koef",
+"yangi": "a_koef",
+"yangi_i": "v0*sqrt(h/g)-l",
+"matn": null
+},
+{
+"id": "T1_5P02",
+"k": 1,
+"xato": "v0*sin(α)*t/2",
+"eski": "a_koef",
+"yangi": "a_koef",
+"yangi_i": "v0*cos(α)*t/2",
+"matn": null
+},
+{
+"id": "T1_6P09",
+"k": 2,
+"xato": "1-μ",
+"eski": "tasodif",
+"yangi": "T1_6P09e2",
+"yangi_i": null,
+"matn": {
+"uz": "FIK 1 − μ ga teng emas. Foydali ishni to‘liq ishga bo‘ling: η = sin α/(sin α + μ·cos α).",
+"ru": "КПД не равен 1 − μ. Разделите полезную работу на полную: η = sin α/(sin α + μ·cos α).",
+"en": "the efficiency is not 1 − μ. Divide the useful work by the total work: η = sin α/(sin α + μ·cos α)."
+}
+},
+{
+"id": "T1_2P05",
+"k": 0,
+"xato": "(F*cos(α)-μ*m*g)/m",
+"eski": "reaksiya",
+"yangi": "T1_2P05e0",
+"yangi_i": null,
+"matn": {
+"uz": "reaksiya kuchi og‘irlik kuchiga teng deb olingan. Arqon yashikni qisman ko‘taradi, shuning uchun reaksiya kichikroq.",
+"ru": "сила реакции принята равной силе тяжести. Верёвка частично приподнимает ящик, поэтому реакция меньше.",
+"en": "the reaction force was taken equal to the weight. The rope partly lifts the crate, so the reaction is smaller."
+}
+},
+{
+"id": "T1_3P08",
+"k": 0,
+"xato": "(F*cos(α)-m*a)/(m*g)",
+"eski": "reaksiya",
+"yangi": "T1_3P08e0",
+"yangi_i": null,
+"matn": {
+"uz": "reaksiya kuchi og‘irlik kuchiga teng deb olingan. Arqon yashikni qisman ko‘taradi, shuning uchun reaksiya kichikroq.",
+"ru": "сила реакции принята равной силе тяжести. Верёвка частично приподнимает ящик, поэтому реакция меньше.",
+"en": "the reaction force was taken equal to the weight. The rope partly lifts the crate, so the reaction is smaller."
+}
+},
+{
+"id": "T2_2M02",
+"k": 2,
+"xato": "ω^2*R",
+"eski": "massa_kuch",
+"yangi": "T2_2M02e2",
+"yangi_i": null,
+"matn": {
+"uz": "Bu tezlanish. Kuch uchun massaga ko‘paytiring.",
+"ru": "Это ускорение. Чтобы получить силу, умножьте на массу.",
+"en": "This is the acceleration. Multiply by the mass to get the force."
+}
+},
+{
+"id": "T2_3P08",
+"k": 0,
+"xato": "a/(4*π*G*R)",
+"eski": "a_koef",
+"yangi": "T2_3P08e0",
+"yangi_i": null,
+"matn": {
+"uz": "Shar hajmi V = 4πR³/3: 3 ko‘paytuvchi tushib qolgan.",
+"ru": "Объём шара V = 4πR³/3: потерян множитель 3.",
+"en": "The volume of a sphere is V = 4πR³/3: the factor 3 is missing."
+}
+},
+{
+"id": "T2_4M04",
+"k": 2,
+"xato": "v*(r1/r2)^2",
+"eski": "a_daraja",
+"yangi": "T2_4M04e2",
+"yangi_i": null,
+"matn": {
+"uz": "Nisbat birinchi darajada: v₂ = v₁r₁/r₂.",
+"ru": "Отношение в первой степени: v₂ = v₁r₁/r₂.",
+"en": "The ratio is to the first power: v₂ = v₁r₁/r₂."
+}
+},
+{
+"id": "T2_5M01",
+"k": 2,
+"xato": "sqrt(F*R)",
+"eski": "massa_kuch",
+"yangi": "a_tushib",
+"yangi_i": null,
+"matn": null
+},
+{
+"id": "T2_5M05",
+"k": 1,
+"xato": "sqrt(g*R)/(n+1)",
+"eski": "a_daraja",
+"yangi": "T2_5M05e1",
+"yangi_i": null,
+"matn": {
+"uz": "(n + 1) ham ildiz ostida turadi: v = √(gR/(n + 1)).",
+"ru": "(n + 1) тоже под корнем: v = √(gR/(n + 1)).",
+"en": "(n + 1) is under the root too: v = √(gR/(n + 1))."
+}
+},
+{
+"id": "T2_5P05",
+"k": 1,
+"xato": "g/(2*π*ν^2)",
+"eski": "a_koef",
+"yangi": "T2_5P05e1",
+"yangi_i": null,
+"matn": {
+"uz": "2π ham kvadratga oshiriladi: ω² = 4π²ν².",
+"ru": "2π тоже возводят в квадрат: ω² = 4π²ν².",
+"en": "2π is squared too: ω² = 4π²ν²."
+}
+},
+{
+"id": "T1_6P09",
+"k": 2,
+"xato": "1-μ",
+"eski": "T1_6P09e2",
+"yangi": "T1_6P09e2",
+"yangi_i": null,
+"matn": {
+"uz": "FIK 1 − μ ga teng emas. Foydali ishni to‘liq ishga bo‘ling: η = sin α/(sin α + μ·cos α).",
+"ru": "КПД не равен 1 − μ. Разделите полезную работу на полную: η = sin α/(sin α + μ·cos α).",
+"en": "the efficiency is not 1 − μ. Divide the useful work by the total work: η = sin α/(sin α + μ·cos α)."
+}
+},
+{
+"id": "T1_2P05",
+"k": 0,
+"xato": "(F*cos(α)-μ*m*g)/m",
+"eski": "T1_2P05e0",
+"yangi": "T1_2P05e0",
+"yangi_i": null,
+"matn": {
+"uz": "reaksiya kuchi og‘irlik kuchiga teng deb olingan. Arqon yashikni qisman ko‘taradi, shuning uchun reaksiya kichikroq.",
+"ru": "сила реакции принята равной силе тяжести. Верёвка частично приподнимает ящик, поэтому реакция меньше.",
+"en": "the reaction force was taken equal to the weight. The rope partly lifts the crate, so the reaction is smaller."
+}
+},
+{
+"id": "T1_3P08",
+"k": 0,
+"xato": "(F*cos(α)-m*a)/(m*g)",
+"eski": "T1_3P08e0",
+"yangi": "T1_3P08e0",
+"yangi_i": null,
+"matn": {
+"uz": "reaksiya kuchi og‘irlik kuchiga teng deb olingan. Arqon yashikni qisman ko‘taradi, shuning uchun reaksiya kichikroq.",
+"ru": "сила реакции принята равной силе тяжести. Верёвка частично приподнимает ящик, поэтому реакция меньше.",
+"en": "the reaction force was taken equal to the weight. The rope partly lifts the crate, so the reaction is smaller."
+}
+},
+{
+"id": "T2_2M02",
+"k": 2,
+"xato": "ω^2*R",
+"eski": "T2_2M02e2",
+"yangi": "T2_2M02e2",
+"yangi_i": null,
+"matn": {
+"uz": "Bu tezlanish. Kuch uchun massaga ko‘paytiring.",
+"ru": "Это ускорение. Чтобы получить силу, умножьте на массу.",
+"en": "This is the acceleration. Multiply by the mass to get the force."
+}
+},
+{
+"id": "T2_3P08",
+"k": 0,
+"xato": "a/(4*π*G*R)",
+"eski": "T2_3P08e0",
+"yangi": "T2_3P08e0",
+"yangi_i": null,
+"matn": {
+"uz": "Shar hajmi V = 4πR³/3: 3 ko‘paytuvchi tushib qolgan.",
+"ru": "Объём шара V = 4πR³/3: потерян множитель 3.",
+"en": "The volume of a sphere is V = 4πR³/3: the factor 3 is missing."
+}
+},
+{
+"id": "T2_4M04",
+"k": 2,
+"xato": "v*(r1/r2)^2",
+"eski": "T2_4M04e2",
+"yangi": "T2_4M04e2",
+"yangi_i": null,
+"matn": {
+"uz": "Nisbat birinchi darajada: v₂ = v₁r₁/r₂.",
+"ru": "Отношение в первой степени: v₂ = v₁r₁/r₂.",
+"en": "The ratio is to the first power: v₂ = v₁r₁/r₂."
+}
+},
+{
+"id": "T2_5M05",
+"k": 1,
+"xato": "sqrt(g*R)/(n+1)",
+"eski": "T2_5M05e1",
+"yangi": "T2_5M05e1",
+"yangi_i": null,
+"matn": {
+"uz": "(n + 1) ham ildiz ostida turadi: v = √(gR/(n + 1)).",
+"ru": "(n + 1) тоже под корнем: v = √(gR/(n + 1)).",
+"en": "(n + 1) is under the root too: v = √(gR/(n + 1))."
+}
+},
+{
+"id": "T2_5P05",
+"k": 1,
+"xato": "g/(2*π*ν^2)",
+"eski": "T2_5P05e1",
+"yangi": "T2_5P05e1",
+"yangi_i": null,
+"matn": {
+"uz": "2π ham kvadratga oshiriladi: ω² = 4π²ν².",
+"ru": "2π тоже возводят в квадрат: ω² = 4π²ν².",
+"en": "2π is squared too: ω² = 4π²ν²."
+}
+},
+{
+"id": "T3_2M02",
+"k": 1,
+"xato": "m*g*2",
+"eski": "a_koef",
+"yangi": "T3_2M02e0",
+"yangi_i": null,
+"matn": null
+}
+]

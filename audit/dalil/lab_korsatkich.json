@@ -1,0 +1,44 @@
+[
+[
+"lab4.js",
+"olch(i,t){let e=qd(i);return{...e,t,",
+"olch(i,t){let e=qd(i);return{...e,R:i.R,t,",
+1
+],
+[
+"lab4.js",
+"olch(i,t){return{...$i(i),t,x:",
+"olch(i,t){return{...$i(i),nu:i.nu,t,x:",
+1
+],
+[
+"lab4.js",
+"Math.round(i/e*6)",
+"(i<e?Math.min(5,Math.round(i/e*6)):6)",
+2
+],
+[
+"lab4.js",
+"s=1-Math.exp(-Math.max(0,t-1.6)*.9);",
+"s=Math.min(1,(1-Math.exp(-Math.max(0,t-1.6)*.9))/(1-Math.exp(-4.86)));",
+1
+],
+[
+"masala.js",
+"s=1-Math.exp(-Math.max(0,t-1.6)*.9);",
+"s=Math.min(1,(1-Math.exp(-Math.max(0,t-1.6)*.9))/(1-Math.exp(-4.86)));",
+1
+],
+[
+"lab4.js",
+"olch(i,t){let e=ha(i),n=i.L*on(i.al),s=i.tekis?i.L*.7*t/4:Math.min(i.L*.7,Math.abs(e.a)*t*t/2);return{...e,t,",
+"olch(i,t){let e=ha(i),n=i.L*on(i.al),s=i.tekis?i.L*.7*t/4:Math.min(i.L*.7,Math.abs(e.a)*t*t/2);return{...e,am:Math.abs(e.a),t,",
+1
+],
+[
+"l-1-6.js",
+"[\"a\",{\"uz\":\"tezlanish\"",
+"[\"am\",…",
+1
+]
+]

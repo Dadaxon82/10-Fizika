@@ -1,0 +1,23 @@
+{
+ "oldin": null,
+ "keyin": {
+  "surgich nomi": [
+   5,
+   5
+  ],
+  "kontrast .mk-id": 5.17,
+  "kontrast faol bosqich": 5.36,
+  "fokus masala sahnasi": [
+   true,
+   "solid",
+   "3px",
+   "rgba(0, 0, 0, 0.533) 0px 0px 35px 0px inset"
+  ],
+  "fokus laboratoriya": [
+   true,
+   "solid",
+   "3px",
+   "none"
+  ]
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "brauzer": "159.0.4402.78",
+ "natija": [
+  {
+   "sahifa": "mashq-7-3",
+   "til": "uz",
+   "id": "T7_3M01",
+   "yozildi": "E=ke*q/R^2",
+   "yorliqlar": [
+    "E\n@maydon",
+    "m"
+   ],
+   "klaviatura": [
+    [
+     "E@maydon",
+     "E@maydon"
+    ],
+    [
+     "q",
+     "q"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "ke",
+     "ke"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "Formulada tanilmagan belgi bor. Harflarni klaviatura panelidan tanlang."
+  },
+  {
+   "sahifa": "mashq-7-3",
+   "til": "ru",
+   "id": "T7_3M01",
+   "yozildi": "E=ke*q/R^2",
+   "yorliqlar": [
+    "E\n@maydon",
+    "m"
+   ],
+   "klaviatura": [
+    [
+     "E@maydon",
+     "E@maydon"
+    ],
+    [
+     "q",
+     "q"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "ke",
+     "ke"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "В формуле есть неизвестный символ. Выберите обозначения на панели."
+  },
+  {
+   "sahifa": "mashq-7-3",
+   "til": "en",
+   "id": "T7_3M01",
+   "yozildi": "E=ke*q/R^2",
+   "yorliqlar": [
+    "E\n@maydon",
+    "m"
+   ],
+   "klaviatura": [
+    [
+     "E@maydon",
+     "E@maydon"
+    ],
+    [
+     "q",
+     "q"
+    ],
+    [
+     "R",
+     "R"
+    ],
+    [
+     "ke",
+     "ke"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "There is an unknown symbol in the formula. Pick the letters from the keyboard panel."
+  },
+  {
+   "sahifa": "masala-5-4",
+   "til": "uz",
+   "id": "T5_4P01",
+   "yozildi": "T=p*V/(ν*R)",
+   "yorliqlar": [
+    "m",
+    "T\n@harorat"
+   ],
+   "klaviatura": [
+    [
+     "T@harorat",
+     "T@harorat"
+    ],
+    [
+     "p",
+     "p"
+    ],
+    [
+     "V",
+     "V"
+    ],
+    [
+     "ν",
+     "ν"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "Formulada tanilmagan belgi bor. Harflarni klaviatura panelidan tanlang."
+  },
+  {
+   "sahifa": "masala-5-4",
+   "til": "ru",
+   "id": "T5_4P01",
+   "yozildi": "T=p*V/(ν*R)",
+   "yorliqlar": [
+    "m",
+    "T\n@harorat"
+   ],
+   "klaviatura": [
+    [
+     "T@harorat",
+     "T@harorat"
+    ],
+    [
+     "p",
+     "p"
+    ],
+    [
+     "V",
+     "V"
+    ],
+    [
+     "ν",
+     "ν"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "В формуле есть неизвестный символ. Выберите обозначения на панели."
+  },
+  {
+   "sahifa": "masala-5-4",
+   "til": "en",
+   "id": "T5_4P01",
+   "yozildi": "T=p*V/(ν*R)",
+   "yorliqlar": [
+    "m",
+    "T\n@harorat"
+   ],
+   "klaviatura": [
+    [
+     "T@harorat",
+     "T@harorat"
+    ],
+    [
+     "p",
+     "p"
+    ],
+    [
+     "V",
+     "V"
+    ],
+    [
+     "ν",
+     "ν"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "There is an unknown symbol in the formula. Pick the letters from the keyboard panel."
+  },
+  {
+   "sahifa": "mashq-3-3",
+   "til": "uz",
+   "id": "T3_3M01",
+   "yozildi": "N2=m*g*x/L",
+   "yorliqlar": [
+    "M",
+    "N\n2@reaksiya"
+   ],
+   "klaviatura": [
+    [
+     "N2@reaksiya",
+     "N2@reaksiya"
+    ],
+    [
+     "L",
+     "L"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     "g",
+     "g"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "Formulada tanilmagan belgi bor. Harflarni klaviatura panelidan tanlang."
+  },
+  {
+   "sahifa": "mashq-3-3",
+   "til": "ru",
+   "id": "T3_3M01",
+   "yozildi": "N2=m*g*x/L",
+   "yorliqlar": [
+    "M",
+    "N\n2@reaksiya"
+   ],
+   "klaviatura": [
+    [
+     "N2@reaksiya",
+     "N2@reaksiya"
+    ],
+    [
+     "L",
+     "L"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     "g",
+     "g"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "В формуле есть неизвестный символ. Выберите обозначения на панели."
+  },
+  {
+   "sahifa": "mashq-3-3",
+   "til": "en",
+   "id": "T3_3M01",
+   "yozildi": "N2=m*g*x/L",
+   "yorliqlar": [
+    "M",
+    "N\n2@reaksiya"
+   ],
+   "klaviatura": [
+    [
+     "N2@reaksiya",
+     "N2@reaksiya"
+    ],
+    [
+     "L",
+     "L"
+    ],
+    [
+     "m",
+     "m"
+    ],
+    [
+     "x",
+     "x"
+    ],
+    [
+     "g",
+     "g"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "There is an unknown symbol in the formula. Pick the letters from the keyboard panel."
+  },
+  {
+   "sahifa": "masala-4-5",
+   "til": "uz",
+   "id": "T4_5P06",
+   "yozildi": "L=λ*ν1/ν2",
+   "yorliqlar": [
+    "L\n@toluz",
+    "n"
+   ],
+   "klaviatura": [
+    [
+     "L@toluz",
+     "L@toluz"
+    ],
+    [
+     "ν1",
+     "ν1"
+    ],
+    [
+     "λ",
+     "λ"
+    ],
+    [
+     "ν2",
+     "ν2"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "Formulada tanilmagan belgi bor. Harflarni klaviatura panelidan tanlang."
+  },
+  {
+   "sahifa": "masala-4-5",
+   "til": "ru",
+   "id": "T4_5P06",
+   "yozildi": "L=λ*ν1/ν2",
+   "yorliqlar": [
+    "L\n@toluz",
+    "n"
+   ],
+   "klaviatura": [
+    [
+     "L@toluz",
+     "L@toluz"
+    ],
+    [
+     "ν1",
+     "ν1"
+    ],
+    [
+     "λ",
+     "λ"
+    ],
+    [
+     "ν2",
+     "ν2"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "В формуле есть неизвестный символ. Выберите обозначения на панели."
+  },
+  {
+   "sahifa": "masala-4-5",
+   "til": "en",
+   "id": "T4_5P06",
+   "yozildi": "L=λ*ν1/ν2",
+   "yorliqlar": [
+    "L\n@toluz",
+    "n"
+   ],
+   "klaviatura": [
+    [
+     "L@toluz",
+     "L@toluz"
+    ],
+    [
+     "ν1",
+     "ν1"
+    ],
+    [
+     "λ",
+     "λ"
+    ],
+    [
+     "ν2",
+     "ν2"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "There is an unknown symbol in the formula. Pick the letters from the keyboard panel."
+  },
+  {
+   "sahifa": "mashq-6-1",
+   "til": "uz",
+   "id": "T6_1M01",
+   "yozildi": "U=3/2*ν*R*T",
+   "yorliqlar": [
+    "m",
+    "U\n@ichki"
+   ],
+   "klaviatura": [
+    [
+     "U@ichki",
+     "U@ichki"
+    ],
+    [
+     "ν",
+     "ν"
+    ],
+    [
+     "T",
+     "T"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "Formulada tanilmagan belgi bor. Harflarni klaviatura panelidan tanlang."
+  },
+  {
+   "sahifa": "mashq-6-1",
+   "til": "ru",
+   "id": "T6_1M01",
+   "yozildi": "U=3/2*ν*R*T",
+   "yorliqlar": [
+    "m",
+    "U\n@ichki"
+   ],
+   "klaviatura": [
+    [
+     "U@ichki",
+     "U@ichki"
+    ],
+    [
+     "ν",
+     "ν"
+    ],
+    [
+     "T",
+     "T"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "В формуле есть неизвестный символ. Выберите обозначения на панели."
+  },
+  {
+   "sahifa": "mashq-6-1",
+   "til": "en",
+   "id": "T6_1M01",
+   "yozildi": "U=3/2*ν*R*T",
+   "yorliqlar": [
+    "m",
+    "U\n@ichki"
+   ],
+   "klaviatura": [
+    [
+     "U@ichki",
+     "U@ichki"
+    ],
+    [
+     "ν",
+     "ν"
+    ],
+    [
+     "T",
+     "T"
+    ],
+    [
+     "R",
+     "R"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "There is an unknown symbol in the formula. Pick the letters from the keyboard panel."
+  },
+  {
+   "sahifa": "masala-8-3",
+   "til": "uz",
+   "id": "T8_3P01",
+   "yozildi": "Q=I^2*r*t",
+   "yorliqlar": [
+    "Q\n@issiq",
+    "R"
+   ],
+   "klaviatura": [
+    [
+     "Q@issiq",
+     "Q@issiq"
+    ],
+    [
+     "I",
+     "I"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "t",
+     "t"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "Formulada tanilmagan belgi bor. Harflarni klaviatura panelidan tanlang."
+  },
+  {
+   "sahifa": "masala-8-3",
+   "til": "ru",
+   "id": "T8_3P01",
+   "yozildi": "Q=I^2*r*t",
+   "yorliqlar": [
+    "Q\n@issiq",
+    "R"
+   ],
+   "klaviatura": [
+    [
+     "Q@issiq",
+     "Q@issiq"
+    ],
+    [
+     "I",
+     "I"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "t",
+     "t"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "В формуле есть неизвестный символ. Выберите обозначения на панели."
+  },
+  {
+   "sahifa": "masala-8-3",
+   "til": "en",
+   "id": "T8_3P01",
+   "yozildi": "Q=I^2*r*t",
+   "yorliqlar": [
+    "Q\n@issiq",
+    "R"
+   ],
+   "klaviatura": [
+    [
+     "Q@issiq",
+     "Q@issiq"
+    ],
+    [
+     "I",
+     "I"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "t",
+     "t"
+    ]
+   ],
+   "natija": "qd xato",
+   "xabar": "There is an unknown symbol in the formula. Pick the letters from the keyboard panel."
+  }
+ ]
+}

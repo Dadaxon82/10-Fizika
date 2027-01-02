@@ -1,0 +1,117 @@
+{
+ "nuqson": "F10-153",
+ "sahifa": "lab-1-1.html",
+ "qadam": "jadvalni to‘ldiring, m₃ ni bo‘sh qoldiring yoki «abc» yozing, «Jadvalni tekshirish»ni bosing",
+ "oldin": {
+  "xato": [
+   "son bo‘lmagan javob: '1-qator. m₃ ni qayta sanang: ilgich 50 g, unga osilgan yuklarni qo‘shing.1-qator. θ₃ ni qayta o‘qing: qizil ko‘rsatkich qaysi chiziqda? Bo‘linma 1°.1-qator. F ni hisoblang: Fₓ = F₁ + F₂cos α, F_y = F₂'",
+   "pageerror: ['Massa manfiy bo‘lmagan son bo‘lishi kerak']"
+  ]
+ },
+ "eski": "Math.abs(a[2]-Ut(a[0]))<=.02*Ut(s.m)",
+ "yangi": "a[0]>=0&&Math.abs(a[2]-Ut(a[0]))<=.02*Ut(s.m)",
+ "keyin": {
+  "uz": {
+   "xato": [],
+   "holat": 35,
+   "ko‘rsatkich": 249,
+   "variant": 79,
+   "katak": 170,
+   "namoyish": [
+    22,
+    22
+   ],
+   "xabarlar": [
+    [
+     "m₃: harf yozilgan",
+     "1-qator. m₃ ni qayta sanang: ilgich 50 g, unga osilgan yuklarni qo‘shing.1-qator. θ₃ ni qayta o‘qing: qizil ko‘rsatkich qaysi chiziqda? Bo‘linma 1°.1-qator. F₃ "
+    ],
+    [
+     "m₃: bo‘sh qoldirilgan",
+     "1-qator. m₃ ni qayta sanang: ilgich 50 g, unga osilgan yuklarni qo‘shing.1-qator. θ₃ ni qayta o‘qing: qizil ko‘rsatkich qaysi chiziqda? Bo‘linma 1°.1-qator. F₃ "
+    ],
+    [
+     "m₃: manfiy son",
+     "1-qator. m₃ ni qayta sanang: ilgich 50 g, unga osilgan yuklarni qo‘shing.1-qator. θ₃ ni qayta o‘qing: qizil ko‘rsatkich qaysi chiziqda? Bo‘linma 1°.1-qator. F₃ "
+    ]
+   ]
+  },
+  "ru": {
+   "xato": [],
+   "holat": 35,
+   "ko‘rsatkich": 249,
+   "variant": 76,
+   "katak": 164,
+   "namoyish": [
+    22,
+    22
+   ],
+   "xabarlar": [
+    [
+     "m₃: harf yozilgan",
+     "Строка 1. Строка Пересчитайте m₃: подвес 50 г плюс подвешенные грузы.1. Строка Прочитайте θ₃ ещё раз: на какой черте красный указатель? Деление 1°.1. Строка F₃ "
+    ],
+    [
+     "m₃: bo‘sh qoldirilgan",
+     "Строка 1. Строка Пересчитайте m₃: подвес 50 г плюс подвешенные грузы.1. Строка Прочитайте θ₃ ещё раз: на какой черте красный указатель? Деление 1°.1. Строка F₃ "
+    ],
+    [
+     "m₃: manfiy son",
+     "Строка 1. Строка Пересчитайте m₃: подвес 50 г плюс подвешенные грузы.1. Строка Прочитайте θ₃ ещё раз: на какой черте красный указатель? Деление 1°.1. Строка F₃ "
+    ]
+   ]
+  },
+  "en": {
+   "xato": [],
+   "holat": 35,
+   "ko‘rsatkich": 249,
+   "variant": 74,
+   "katak": 160,
+   "namoyish": [
+    22,
+    22
+   ],
+   "xabarlar": [
+    [
+     "m₃: harf yozilgan",
+     "Row 1. Row Count m₃ again: the 50 g hanger plus the masses on it.1. Row Read θ₃ again: which line is the red pointer on? One division is 1°.1. Row F₃ = m₃·g: co"
+    ],
+    [
+     "m₃: bo‘sh qoldirilgan",
+     "Row 1. Row Count m₃ again: the 50 g hanger plus the masses on it.1. Row Read θ₃ again: which line is the red pointer on? One division is 1°.1. Row F₃ = m₃·g: co"
+    ],
+    [
+     "m₃: manfiy son",
+     "Row 1. Row Count m₃ again: the 50 g hanger plus the masses on it.1. Row Read θ₃ again: which line is the red pointer on? One division is 1°.1. Row F₃ = m₃·g: co"
+    ]
+   ]
+  }
+ },
+ "F10-154": {
+  "fayl": "js/til.js",
+  "oldin": {
+   "ru": "Строка 1. Строка Пересчитайте m₃: подвес 50 г плюс подвешенные грузы. / 1. Строка Прочитайте θ₃ ещё раз…",
+   "en": "Row 1. Row Count m₃ again: the 50 g hanger plus the masses on it. / 1. Row Read θ₃ again…"
+  },
+  "keyin": {
+   "uz": [
+    "1-qator. m₃ ni qayta sanang: ilgich 50 g, unga osilgan yuklarni qo‘shing.",
+    "1-qator. θ₃ ni qayta o‘qing: qizil ko‘rsatkich qaysi chiziqda? Bo‘linma 1°.",
+    "1-qator. F₃ = m₃·g: massani kilogrammga o‘tkazing va 9,8 ga ko‘paytiring.",
+    "1-qator. F ni hisoblang: Fₓ = F₁ + F₂cos α, F_y = F₂sin α, F = √(Fₓ² + F_y²)."
+   ],
+   "ru": [
+    "Строка 1. Пересчитайте m₃: подвес 50 г плюс подвешенные грузы.",
+    "Строка 1. Прочитайте θ₃ ещё раз: на какой черте красный указатель? Деление 1°.",
+    "Строка 1. F₃ = m₃·g: переведите массу в килограммы и умножьте на 9,8.",
+    "Строка 1. Рассчитайте F: Fₓ = F₁ + F₂cos α, F_y = F₂sin α, F = √(Fₓ² + F_y²)."
+   ],
+   "en": [
+    "Row 1. Count m₃ again: the 50 g hanger plus the masses on it.",
+    "Row 1. Read θ₃ again: which line is the red pointer on? One division is 1°.",
+    "Row 1. F₃ = m₃·g: convert the mass to kilograms and multiply by 9.8.",
+    "Row 1. Calculate F: Fₓ = F₁ + F₂cos α, F_y = F₂sin α, F = √(Fₓ² + F_y²)."
+   ]
+  }
+ }
+}

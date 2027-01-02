@@ -1,0 +1,1195 @@
+[
+{
+"id": "T2_2P12",
+"belgi": "d",
+"eski": {
+"uz": "uzunlik",
+"ru": "длина",
+"en": "length"
+},
+"yangi": {
+"uz": "rels oralig‘i",
+"ru": "ширина колеи",
+"en": "track gauge"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T2_5P06",
+"belgi": "η",
+"eski": {
+"uz": "son",
+"ru": "число",
+"en": "number"
+},
+"yangi": {
+"uz": "ulush",
+"ru": "доля",
+"en": "share"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T2_6P05",
+"belgi": "η",
+"eski": {
+"uz": "son",
+"ru": "число",
+"en": "number"
+},
+"yangi": {
+"uz": "ulush",
+"ru": "доля",
+"en": "share"
+},
+"html": []
+},
+{
+"id": "T2_6P11",
+"belgi": "η",
+"eski": {
+"uz": "son",
+"ru": "число",
+"en": "number"
+},
+"yangi": {
+"uz": "ulush",
+"ru": "доля",
+"en": "share"
+},
+"html": []
+},
+{
+"id": "T3_2P07",
+"belgi": "h",
+"eski": {
+"uz": "uzunlik",
+"ru": "длина",
+"en": "length"
+},
+"yangi": {
+"uz": "vint qadami",
+"ru": "шаг винта",
+"en": "screw pitch"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_2M05",
+"belgi": "h",
+"eski": {
+"uz": "uzunlik",
+"ru": "длина",
+"en": "length"
+},
+"yangi": {
+"uz": "vint qadami",
+"ru": "шаг винта",
+"en": "screw pitch"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_3P07",
+"belgi": "n",
+"eski": {
+"uz": "son",
+"ru": "число",
+"en": "number"
+},
+"yangi": {
+"uz": "ulush",
+"ru": "доля",
+"en": "share"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4P10",
+"belgi": "h",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4P11",
+"belgi": "h",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4P11",
+"belgi": "n",
+"eski": {
+"uz": "son",
+"ru": "число",
+"en": "number"
+},
+"yangi": {
+"uz": "ulush",
+"ru": "доля",
+"en": "share"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4M03",
+"belgi": "h1",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4M03",
+"belgi": "h2",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4M06",
+"belgi": "h1",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_4M06",
+"belgi": "h2",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_5P02",
+"belgi": "p",
+"eski": {
+"uz": "impuls",
+"ru": "импульс",
+"en": "momentum"
+},
+"yangi": {
+"uz": "dinamik bosim",
+"ru": "динамическое давление",
+"en": "dynamic pressure"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_5P07",
+"belgi": "H",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_5M05",
+"belgi": "p",
+"eski": {
+"uz": "impuls",
+"ru": "импульс",
+"en": "momentum"
+},
+"yangi": {
+"uz": "bosim farqi",
+"ru": "разность давлений",
+"en": "pressure difference"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_6P03",
+"belgi": "h",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_6P12",
+"belgi": "d",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "qatlam qalinligi",
+"ru": "толщина слоя",
+"en": "layer depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_6P12",
+"belgi": "h",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T3_6M03",
+"belgi": "p",
+"eski": {
+"uz": "impuls",
+"ru": "импульс",
+"en": "momentum"
+},
+"yangi": {
+"uz": "bosim farqi",
+"ru": "разность давлений",
+"en": "pressure difference"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_5P08",
+"belgi": "A",
+"eski": {
+"uz": "ish",
+"ru": "работа",
+"en": "work"
+},
+"yangi": {
+"uz": "amplituda",
+"ru": "амплитуда",
+"en": "amplitude"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_5M05",
+"belgi": "A",
+"eski": {
+"uz": "ish",
+"ru": "работа",
+"en": "work"
+},
+"yangi": {
+"uz": "amplituda",
+"ru": "амплитуда",
+"en": "amplitude"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_5M06",
+"belgi": "A",
+"eski": {
+"uz": "ish",
+"ru": "работа",
+"en": "work"
+},
+"yangi": {
+"uz": "amplituda",
+"ru": "амплитуда",
+"en": "amplitude"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_8P12",
+"belgi": "ε",
+"eski": {
+"uz": "o‘lchov xatoligi",
+"ru": "погрешность",
+"en": "uncertainty"
+},
+"yangi": {
+"uz": "nisbiy uzayish",
+"ru": "относительное удлинение",
+"en": "relative extension"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_1P07",
+"belgi": "h",
+"eski": {
+"uz": "uzunlik",
+"ru": "длина",
+"en": "length"
+},
+"yangi": {
+"uz": "qalinlik",
+"ru": "толщина",
+"en": "thickness"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_1P11",
+"belgi": "h",
+"eski": {
+"uz": "uzunlik",
+"ru": "длина",
+"en": "length"
+},
+"yangi": {
+"uz": "qalinlik",
+"ru": "толщина",
+"en": "thickness"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_2M06",
+"belgi": "h",
+"eski": {
+"uz": "uzunlik",
+"ru": "длина",
+"en": "length"
+},
+"yangi": {
+"uz": "qalinlik",
+"ru": "толщина",
+"en": "thickness"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_5M05",
+"belgi": "h",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_7P11",
+"belgi": "H",
+"eski": {
+"uz": "chuqur",
+"ru": "глубина",
+"en": "depth"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_9P05",
+"belgi": "Δl1",
+"eski": {
+"uz": "siljish",
+"ru": "смещение",
+"en": "displacement"
+},
+"yangi": {
+"uz": "uzayish",
+"ru": "удлинение",
+"en": "extension"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_9P12",
+"belgi": "Δl",
+"eski": {
+"uz": "siljish",
+"ru": "смещение",
+"en": "displacement"
+},
+"yangi": {
+"uz": "uzayish",
+"ru": "удлинение",
+"en": "extension"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_9M02",
+"belgi": "Δl",
+"eski": {
+"uz": "siljish",
+"ru": "смещение",
+"en": "displacement"
+},
+"yangi": {
+"uz": "uzayish",
+"ru": "удлинение",
+"en": "extension"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_2P11",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_2M06",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_3P08",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_4P02",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_4P05",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_4P11",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_4P12",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_4M04",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_4M05",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_1M05",
+"belgi": "ΔT",
+"eski": {
+"uz": "mutlaq harorat",
+"ru": "абсолютная температура",
+"en": "absolute temperature"
+},
+"yangi": {
+"uz": "harorat o‘zgarishi",
+"ru": "изменение температуры",
+"en": "temperature change"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_2P04",
+"belgi": "N",
+"eski": {
+"uz": "zarralar soni",
+"ru": "число частиц",
+"en": "number of particles"
+},
+"yangi": {
+"uz": "manbalar soni",
+"ru": "число источников",
+"en": "number of cells"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_4P01",
+"belgi": "N",
+"eski": {
+"uz": "zarralar soni",
+"ru": "число частиц",
+"en": "number of particles"
+},
+"yangi": {
+"uz": "bo‘linmalar soni",
+"ru": "число делений",
+"en": "number of divisions"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_4P01",
+"belgi": "n",
+"eski": {
+"uz": "zarralar soni",
+"ru": "число частиц",
+"en": "number of particles"
+},
+"yangi": {
+"uz": "strelka turgan bo‘linma",
+"ru": "деление под стрелкой",
+"en": "division under the pointer"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "LAB 3-2",
+"belgi": "m1",
+"eski": {
+"uz": "massa",
+"ru": "масса",
+"en": "mass"
+},
+"yangi": {
+"uz": "chap yuk m₁",
+"ru": "левый груз m₁",
+"en": "left load m₁"
+}
+},
+{
+"id": "LAB 3-2",
+"belgi": "l1",
+"eski": {
+"uz": "kuch yelkasi",
+"ru": "плечо силы",
+"en": "lever arm"
+},
+"yangi": {
+"uz": "chap yelka l₁",
+"ru": "левое плечо l₁",
+"en": "left arm l₁"
+}
+},
+{
+"id": "LAB 3-2",
+"belgi": "m2",
+"eski": {
+"uz": "massa",
+"ru": "масса",
+"en": "mass"
+},
+"yangi": {
+"uz": "o‘ng yuk m₂",
+"ru": "правый груз m₂",
+"en": "right load m₂"
+}
+},
+{
+"id": "LAB 3-2",
+"belgi": "l2",
+"eski": {
+"uz": "kuch yelkasi",
+"ru": "плечо силы",
+"en": "lever arm"
+},
+"yangi": {
+"uz": "o‘ng yelka l₂",
+"ru": "правое плечо l₂",
+"en": "right arm l₂"
+}
+},
+{
+"id": "LAB 3-6",
+"belgi": "H",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "suv sathi H (teshikdan)",
+"ru": "уровень воды H (над отверстием)",
+"en": "water level H (above the hole)"
+}
+},
+{
+"id": "LAB 3-6",
+"belgi": "h",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "teshik balandligi h",
+"ru": "высота отверстия h",
+"en": "hole height h"
+}
+},
+{
+"id": "T4_3P12",
+"belgi": "r",
+"eski": {
+"uz": "masofa",
+"ru": "расстояние",
+"en": "distance"
+},
+"yangi": {
+"uz": "radius",
+"ru": "радиус",
+"en": "radius"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_3M03",
+"belgi": "r",
+"eski": {
+"uz": "masofa",
+"ru": "расстояние",
+"en": "distance"
+},
+"yangi": {
+"uz": "radius",
+"ru": "радиус",
+"en": "radius"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_5P10",
+"belgi": "d",
+"eski": {
+"uz": "masofa",
+"ru": "расстояние",
+"en": "distance"
+},
+"yangi": {
+"uz": "generator eni",
+"ru": "ширина генератора",
+"en": "generator width"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T4_7P01",
+"belgi": "h",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": []
+},
+{
+"id": "T4_7P07",
+"belgi": "h",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "chuqurlik",
+"ru": "глубина",
+"en": "depth"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_1P05",
+"belgi": "h",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "yo‘l",
+"ru": "ход",
+"en": "stroke"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_1P11",
+"belgi": "h",
+"eski": {
+"uz": "balandlik",
+"ru": "высота",
+"en": "height"
+},
+"yangi": {
+"uz": "yo‘l",
+"ru": "ход",
+"en": "stroke"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T6_2P01",
+"belgi": "ΔU",
+"eski": {
+"uz": "ichki energiya",
+"ru": "внутренняя энергия",
+"en": "internal energy"
+},
+"yangi": {
+"uz": "ichki energiya o‘zgarishi",
+"ru": "изменение внутренней энергии",
+"en": "change in internal energy"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_4P07",
+"belgi": "ΔU",
+"eski": {
+"uz": "kuchlanish",
+"ru": "напряжение",
+"en": "voltage"
+},
+"yangi": {
+"uz": "ichki energiya o‘zgarishi",
+"ru": "изменение внутренней энергии",
+"en": "change in internal energy"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T5_7P03",
+"belgi": "ΔS",
+"eski": {
+"uz": "yuza",
+"ru": "площадь",
+"en": "area"
+},
+"yangi": {
+"uz": "yuza kamayishi",
+"ru": "уменьшение площади",
+"en": "decrease in area"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_4P02",
+"belgi": "ΔI",
+"eski": {
+"uz": "tok kuchi",
+"ru": "сила тока",
+"en": "current"
+},
+"yangi": {
+"uz": "o‘lchov xatoligi",
+"ru": "погрешность",
+"en": "uncertainty"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_4P07",
+"belgi": "ΔU",
+"eski": {
+"uz": "ichki energiya o‘zgarishi",
+"ru": "изменение внутренней энергии",
+"en": "change in internal energy"
+},
+"yangi": {
+"uz": "o‘lchov xatoligi",
+"ru": "погрешность",
+"en": "uncertainty"
+},
+"html": [
+1,
+1,
+1
+]
+},
+{
+"id": "T8_4P07",
+"belgi": "ΔI",
+"eski": {
+"uz": "tok kuchi",
+"ru": "сила тока",
+"en": "current"
+},
+"yangi": {
+"uz": "o‘lchov xatoligi",
+"ru": "погрешность",
+"en": "uncertainty"
+},
+"html": [
+1,
+1,
+1
+]
+}
+]

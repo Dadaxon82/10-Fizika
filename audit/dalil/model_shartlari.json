@@ -1,0 +1,614 @@
+[
+[
+"lab-1-2.html",
+"yashik ag‘darilmaydi, ishqalanish koeffitsiyenti tezlikka bog‘liq emas, havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-1-2.html",
+"ящик не опрокидывается, коэффициент трения не зависит от скорости, сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-1-2.html",
+"the crate does not tip over, the coefficient of friction does not depend on speed, air resistance is ignored, g = 9.8 m/s²"
+],
+[
+"lab-1-3.html",
+"ip vaznsiz va cho‘zilmas, blok vaznsiz, blokda ishqalanish yo‘q, havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-1-3.html",
+"нить невесома и нерастяжима, блок невесом, трения в блоке нет, сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-1-3.html",
+"the string is massless and does not stretch, the pulley is massless and frictionless, air resistance is ignored, g = 9.8 m/s²"
+],
+[
+"lab-1-4.html",
+"shar nuqta deb olinadi, havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-1-4.html",
+"шарик считаем точкой, сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-1-4.html",
+"the ball is treated as a point, air resistance is ignored, g = 9.8 m/s²"
+],
+[
+"lab-1-5.html",
+"shar uchish joyi bilan bir sathga tushadi, havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-1-5.html",
+"шарик падает на тот же уровень, с которого вылетел, сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-1-5.html",
+"the ball lands at the same level it was launched from, air resistance is ignored, g = 9.8 m/s²"
+],
+[
+"lab-1-6.html",
+"brusok aylanmasdan sirg‘anadi, tinchlikdagi va sirpanishdagi ishqalanish koeffitsiyentlari teng, havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-1-6.html",
+"брусок скользит без вращения, коэффициенты трения покоя и скольжения равны, сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-1-6.html",
+"the block slides without turning, the static and sliding coefficients of friction are equal, air resistance is ignored, g = 9.8 m/s²"
+],
+[
+"lab-1-7.html",
+"brusok o‘zgarmas tezlikda tortiladi, kuch qiya tekislikka parallel, ishqalanish koeffitsiyenti o‘zgarmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-1-7.html",
+"брусок тянут с постоянной скоростью, сила параллельна наклонной плоскости, коэффициент трения постоянен, g = 9,8 м/с²"
+],
+[
+"en-lab-1-7.html",
+"the block is pulled at constant speed, the force is parallel to the slope, the coefficient of friction is constant, g = 9.8 m/s²"
+],
+[
+"lab-2-1.html",
+"odam nuqta deb olinadi, maydoncha o‘zgarmas davr bilan tekis aylanadi"
+],
+[
+"ru-lab-2-1.html",
+"человека считаем точкой, площадка вращается равномерно, с постоянным периодом"
+],
+[
+"en-lab-2-1.html",
+"the person is treated as a point, and the platform turns uniformly with a constant period"
+],
+[
+"lab-2-2.html",
+"shar nuqta deb olinadi, ip vaznsiz va cho‘zilmas, havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-2-2.html",
+"шарик считаем точкой, нить невесома и нерастяжима, сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-2-2.html",
+"the ball is treated as a point, the string is massless and does not stretch, air resistance is ignored, g = 9.8 m/s²"
+],
+[
+"lab-2-3.html",
+"sharlar bir jinsli, masofa markazdan markazgacha olinadi, atrofdagi jismlarning tortishi hisobga olinmaydi"
+],
+[
+"ru-lab-2-3.html",
+"шары однородны, расстояние берём между центрами, притяжение окружающих тел не учитываем"
+],
+[
+"en-lab-2-3.html",
+"the balls are uniform, the distance is taken between their centres, and the attraction of surrounding bodies is ignored"
+],
+[
+"lab-2-4.html",
+"sayyora radiusi 6370 km bo‘lgan bir jinsli shar, orbita aylana, atmosfera qarshiligi va boshqa jismlarning tortishi hisobga olinmaydi"
+],
+[
+"ru-lab-2-4.html",
+"планета — однородный шар радиусом 6370 км, орбита круговая, сопротивление атмосферы и притяжение других тел не учитываем"
+],
+[
+"en-lab-2-4.html",
+"the planet is a uniform sphere with a radius of 6370 km, the orbit is circular, atmospheric drag and the attraction of other bodies are ignored"
+],
+[
+"lab-2-5.html",
+"avtomobil nuqta deb olinadi va o‘zgarmas tezlikda yuradi, ko‘prik radiusi 50 m, reaksiya kuchi eng yuqori nuqta uchun hisoblanadi, g = 9,8 m/s²"
+],
+[
+"ru-lab-2-5.html",
+"автомобиль считаем точкой, его скорость постоянна, радиус моста 50 м, сила реакции вычислена для верхней точки, g = 9,8 м/с²"
+],
+[
+"en-lab-2-5.html",
+"the car is treated as a point moving at constant speed, the bridge radius is 50 m, the reaction force is calculated for the top of the bridge, g = 9.8 m/s²"
+],
+[
+"lab-2-6.html",
+"yo‘lak gorizontal, ishqalanish va havo qarshiligi yo‘q, to‘qnashuv bir zumda bo‘ladi, aravachalar yopishib qoladi"
+],
+[
+"ru-lab-2-6.html",
+"дорожка горизонтальна, трения и сопротивления воздуха нет, удар мгновенный, после него тележки сцеплены"
+],
+[
+"en-lab-2-6.html",
+"the track is level, there is no friction or air resistance, the collision is instantaneous and the carts stick together"
+],
+[
+"lab-3-1.html",
+"quti bir jinsli va qattiq, massa markazi o‘rtasida, u taxtada sirpanmaydi"
+],
+[
+"ru-lab-3-1.html",
+"коробка однородная и твёрдая, центр масс находится в середине, по доске она не скользит"
+],
+[
+"en-lab-3-1.html",
+"the box is uniform and rigid, its centre of mass is in the middle, and it does not slide on the board"
+],
+[
+"lab-3-2.html",
+"chizg‘ich o‘rtasidan osilgan, shuning uchun o‘z og‘irligining momenti nolga teng, o‘qda ishqalanish yo‘q, g = 9,8 m/s²"
+],
+[
+"ru-lab-3-2.html",
+"линейка подвешена за середину, поэтому момент её собственного веса равен нулю, трения в оси нет, g = 9,8 м/с²"
+],
+[
+"en-lab-3-2.html",
+"the ruler hangs from its middle, so its own weight has zero moment, the pivot is frictionless, g = 9.8 m/s²"
+],
+[
+"lab-3-3.html",
+"ko‘prik bir jinsli va egilmaydi, mashina tinch turgan nuqtaviy yuk deb olinadi, g = 9,8 m/s²"
+],
+[
+"ru-lab-3-3.html",
+"мост однородный и не прогибается, автомобиль считаем неподвижным точечным грузом, g = 9,8 м/с²"
+],
+[
+"en-lab-3-3.html",
+"the bridge is uniform and does not bend, the car is treated as a point load at rest, g = 9.8 m/s²"
+],
+[
+"lab-3-4.html",
+"suv siqilmaydi, quvurni to‘ldirib barqaror oqadi, bitta kesimning hamma nuqtasida tezlik bir xil"
+],
+[
+"ru-lab-3-4.html",
+"вода несжимаема, заполняет трубу и течёт установившимся потоком, скорость во всех точках одного сечения одинакова"
+],
+[
+"en-lab-3-4.html",
+"the water is incompressible, fills the pipe and flows steadily, and the speed is the same at every point of a cross-section"
+],
+[
+"lab-3-5.html",
+"suv siqilmaydi, qovushqoqligi hisobga olinmaydi, oqim barqaror, quvur gorizontal, suv zichligi 1000 kg/m³, g = 9,8 m/s²"
+],
+[
+"ru-lab-3-5.html",
+"вода несжимаема, вязкость не учитываем, течение установившееся, труба горизонтальна, плотность воды 1000 кг/м³, g = 9,8 м/с²"
+],
+[
+"en-lab-3-5.html",
+"the water is incompressible, viscosity is ignored, the flow is steady, the pipe is horizontal, the density of water is 1000 kg/m³, g = 9.8 m/s²"
+],
+[
+"lab-3-6.html",
+"teshik kichik, bakdagi suv sathi doim bir xil, qovushqoqlik va havo qarshiligi hisobga olinmaydi, g = 9,8 m/s²"
+],
+[
+"ru-lab-3-6.html",
+"отверстие мало, уровень воды в баке не меняется, вязкость и сопротивление воздуха не учитываем, g = 9,8 м/с²"
+],
+[
+"en-lab-3-6.html",
+"the hole is small, the water level in the tank does not change, viscosity and air resistance are ignored, g = 9.8 m/s²"
+],
+[
+"lab-4-1.html",
+"ishqalanish yo‘q, prujina vaznsiz va Guk qonuniga bo‘ysunadi, shuning uchun tebranish so‘nmaydi"
+],
+[
+"ru-lab-4-1.html",
+"трения нет, пружина невесома и подчиняется закону Гука, поэтому колебания не затухают"
+],
+[
+"en-lab-4-1.html",
+"there is no friction, the spring is massless and obeys Hooke’s law, so the oscillations do not die out"
+],
+[
+"lab-4-2.html",
+"prujina vaznsiz va Guk qonuniga bo‘ysunadi, havo qarshiligi yo‘q, shuning uchun tebranish so‘nmaydi"
+],
+[
+"ru-lab-4-2.html",
+"пружина невесома и подчиняется закону Гука, сопротивления воздуха нет, поэтому колебания не затухают"
+],
+[
+"en-lab-4-2.html",
+"the spring is massless and obeys Hooke’s law, there is no air resistance, so the oscillations do not die out"
+],
+[
+"lab-4-3.html",
+"sharcha nuqta deb olinadi, ip vaznsiz va cho‘zilmas, havo qarshiligi yo‘q, davr kichik burchaklar formulasi bilan hisoblanadi"
+],
+[
+"ru-lab-4-3.html",
+"шарик считаем точкой, нить невесома и нерастяжима, сопротивления воздуха нет, период вычислен по формуле для малых углов"
+],
+[
+"en-lab-4-3.html",
+"the ball is treated as a point, the string is massless and does not stretch, there is no air resistance, and the period is calculated with the small-angle formula"
+],
+[
+"lab-4-4.html",
+"prujina vaznsiz, qarshilik kichik va tezlikka proporsional, panelda barqaror tebranish amplitudasi ko‘rsatiladi"
+],
+[
+"ru-lab-4-4.html",
+"пружина невесома, сопротивление мало и пропорционально скорости, на панели показана амплитуда установившихся колебаний"
+],
+[
+"en-lab-4-4.html",
+"the spring is massless, the resistance is small and proportional to speed, and the panel shows the amplitude of the steady oscillations"
+],
+[
+"lab-4-5.html",
+"to‘lqin arqon bo‘ylab so‘nmasdan yuguradi va uchidan qaytmaydi, uning tezligi amplitudaga bog‘liq emas"
+],
+[
+"ru-lab-4-5.html",
+"волна бежит по верёвке без затухания и не отражается от конца, её скорость не зависит от амплитуды"
+],
+[
+"en-lab-4-5.html",
+"the wave runs along the rope without fading and is not reflected at the end, and its speed does not depend on the amplitude"
+],
+[
+"lab-4-6.html",
+"tor ingichka va egiluvchan, ikki uchi mahkam, tarangligi o‘zgarmaydi, bir metrining massasi 5 g"
+],
+[
+"ru-lab-4-6.html",
+"струна тонкая и гибкая, оба конца закреплены, натяжение постоянно, масса одного метра струны 5 г"
+],
+[
+"en-lab-4-6.html",
+"the string is thin and flexible, both ends are fixed, the tension is constant, and one metre of it has a mass of 5 g"
+],
+[
+"lab-4-7.html",
+"havo tinch, tovush tezligi 340 m/s, mashina to‘g‘ri chiziq bo‘ylab o‘zgarmas tezlikda yuradi, ikki kuzatuvchi shu chiziqda tinch turadi"
+],
+[
+"ru-lab-4-7.html",
+"воздух неподвижен, скорость звука 340 м/с, машина едет по прямой с постоянной скоростью, два наблюдателя неподвижно стоят на этой прямой"
+],
+[
+"en-lab-4-7.html",
+"the air is still, the speed of sound is 340 m/s, the car moves in a straight line at constant speed, and the two observers stand still on that line"
+],
+[
+"lab-4-8.html",
+"bino maketi bitta xususiy chastotaga ega, qarshilik kichik, panelda barqaror tebranish amplitudasi ko‘rsatiladi"
+],
+[
+"ru-lab-4-8.html",
+"макет здания имеет одну собственную частоту, сопротивление мало, на панели показана амплитуда установившихся колебаний"
+],
+[
+"en-lab-4-8.html",
+"the model tower has one natural frequency, the resistance is small, and the panel shows the amplitude of the steady oscillations"
+],
+[
+"lab-5-1.html",
+"yog‘ suv yuzida qalinligi bir molekulaga teng tekis doira bo‘lib yoyiladi, tomchidagi hamma yog‘ pardada qoladi"
+],
+[
+"ru-lab-5-1.html",
+"масло растекается по воде ровным кругом толщиной в одну молекулу, всё масло капли остаётся в плёнке"
+],
+[
+"en-lab-5-1.html",
+"the oil spreads on the water as an even circle one molecule thick, and all the oil of the drop stays in the film"
+],
+[
+"lab-5-2.html",
+"modda toza, tarozi idish massasini ayirib tashlagan"
+],
+[
+"ru-lab-5-2.html",
+"вещество чистое, массу сосуда весы уже вычли"
+],
+[
+"en-lab-5-2.html",
+"the substance is pure, and the scale has already subtracted the mass of the container"
+],
+[
+"lab-5-3.html",
+"gaz ideal deb olinadi, panelda o‘rtacha kvadratik tezlik ko‘rsatiladi, sharchalarning soni va o‘lchami shartli"
+],
+[
+"ru-lab-5-3.html",
+"газ считаем идеальным, на панели показана средняя квадратичная скорость, число и размер шариков условны"
+],
+[
+"en-lab-5-3.html",
+"the gas is treated as ideal, the panel shows the root-mean-square speed, and the number and size of the balls are not to scale"
+],
+[
+"lab-5-4.html",
+"havo ideal gaz deb olinadi, porshen ishqalanishsiz siljiydi va gazni chiqarmaydi"
+],
+[
+"ru-lab-5-4.html",
+"воздух считаем идеальным газом, поршень движется без трения и не пропускает газ"
+],
+[
+"en-lab-5-4.html",
+"the air is treated as an ideal gas, and the piston moves without friction and does not leak"
+],
+[
+"lab-5-5.html",
+"havo ideal gaz deb olinadi, porshen sekin siljiydi, shuning uchun harorat o‘zgarmaydi, gaz chiqib ketmaydi"
+],
+[
+"ru-lab-5-5.html",
+"воздух считаем идеальным газом, поршень движется медленно, поэтому температура постоянна, газ не выходит"
+],
+[
+"en-lab-5-5.html",
+"the air is treated as an ideal gas, the piston moves slowly, so the temperature stays constant, and no gas escapes"
+],
+[
+"lab-5-6.html",
+"gaz ideal deb olinadi, porshen ishqalanishsiz erkin siljiydi, shuning uchun bosim o‘zgarmaydi, gaz chiqib ketmaydi"
+],
+[
+"ru-lab-5-6.html",
+"газ считаем идеальным, поршень свободно движется без трения, поэтому давление постоянно, газ не выходит"
+],
+[
+"en-lab-5-6.html",
+"the gas is treated as ideal, the piston moves freely without friction, so the pressure stays constant, and no gas escapes"
+],
+[
+"lab-5-7.html",
+"suyuqlik naycha devorini to‘la ho‘llaydi (chegaraviy burchak 0°), zichligi 1000 kg/m³, naycha ingichka, g = 9,8 m/s²"
+],
+[
+"ru-lab-5-7.html",
+"жидкость полностью смачивает стенки трубки (краевой угол 0°), её плотность 1000 кг/м³, трубка тонкая, g = 9,8 м/с²"
+],
+[
+"en-lab-5-7.html",
+"the liquid wets the tube walls completely (contact angle 0°), its density is 1000 kg/m³, the tube is narrow, g = 9.8 m/s²"
+],
+[
+"lab-5-8.html",
+"tomchi uzilayotganda bo‘ynining radiusi naycha uchining radiusiga teng, hamma tomchi bir xil, g = 9,8 m/s²"
+],
+[
+"ru-lab-5-8.html",
+"в момент отрыва радиус шейки капли равен радиусу кончика трубки, все капли одинаковы, g = 9,8 м/с²"
+],
+[
+"en-lab-5-8.html",
+"when a drop breaks off, the radius of its neck equals the radius of the tube tip, all drops are the same, g = 9.8 m/s²"
+],
+[
+"lab-5-9.html",
+"sim Guk qonuniga bo‘ysunadi, kesim yuzi o‘zgarmaydi, simning o‘z og‘irligi hisobga olinmaydi"
+],
+[
+"ru-lab-5-9.html",
+"проволока подчиняется закону Гука, площадь её сечения не меняется, собственный вес проволоки не учитываем"
+],
+[
+"en-lab-5-9.html",
+"the wire obeys Hooke’s law, its cross-section does not change, and its own weight is ignored"
+],
+[
+"lab-6-1.html",
+"geliy ideal gaz deb olinadi, porshen ishqalanishsiz siljiydi, bosim o‘zgarmaydi"
+],
+[
+"ru-lab-6-1.html",
+"гелий считаем идеальным газом, поршень движется без трения, давление постоянно"
+],
+[
+"en-lab-6-1.html",
+"helium is treated as an ideal gas, the piston moves without friction, and the pressure is constant"
+],
+[
+"lab-6-2.html",
+"geliy ideal bir atomli gaz deb olinadi, silindr issiqlik o‘tkazmaydi, porshen ishqalanishsiz siljiydi"
+],
+[
+"ru-lab-6-2.html",
+"гелий считаем идеальным одноатомным газом, цилиндр не пропускает тепло, поршень движется без трения"
+],
+[
+"en-lab-6-2.html",
+"helium is treated as an ideal monatomic gas, the cylinder does not let heat through, and the piston moves without friction"
+],
+[
+"lab-6-3.html",
+"nasosning isitish koeffitsiyenti ideal (Karno) nasosnikining 45 % ini tashkil qiladi, ko‘cha va suv harorati ish davomida o‘zgarmaydi"
+],
+[
+"ru-lab-6-3.html",
+"отопительный коэффициент насоса составляет 45 % от коэффициента идеального насоса (Карно), температуры улицы и воды во время работы не меняются"
+],
+[
+"en-lab-6-3.html",
+"the pump’s heating coefficient is 45% of that of an ideal (Carnot) pump, and the outdoor and water temperatures do not change while it runs"
+],
+[
+"lab-6-4.html",
+"idish issiqlik o‘tkazmaydi va o‘zi isimaydi, suv bug‘lanmaydi, uning solishtirma issiqlik sig‘imi 4200 J/(kg·K)"
+],
+[
+"ru-lab-6-4.html",
+"сосуд не пропускает тепло и сам не нагревается, вода не испаряется, её удельная теплоёмкость 4200 Дж/(кг·К)"
+],
+[
+"en-lab-6-4.html",
+"the vessel does not let heat through and does not warm up itself, the water does not evaporate, and its specific heat capacity is 4200 J/(kg·K)"
+],
+[
+"lab-7-1.html",
+"sharchalar nuqtaviy zaryad deb olinadi, havo uchun ε = 1"
+],
+[
+"ru-lab-7-1.html",
+"шарики считаем точечными зарядами, для воздуха ε = 1"
+],
+[
+"en-lab-7-1.html",
+"the balls are treated as point charges, ε = 1 for air"
+],
+[
+"lab-7-2.html",
+"zaryadlar nuqtaviy va qo‘zg‘almas, havo uchun ε = 1, o‘lchagich maydonni o‘zgartirmaydi"
+],
+[
+"ru-lab-7-2.html",
+"заряды точечные и неподвижные, для воздуха ε = 1, датчик не искажает поле"
+],
+[
+"en-lab-7-2.html",
+"the charges are point-like and fixed, ε = 1 for air, and the sensor does not disturb the field"
+],
+[
+"lab-7-3.html",
+"shar boshqa jismlardan uzoqda, zaryad sirtda tekis taqsimlangan, havo uchun ε = 1"
+],
+[
+"ru-lab-7-3.html",
+"шар удалён от других тел, заряд распределён по поверхности равномерно, для воздуха ε = 1"
+],
+[
+"en-lab-7-3.html",
+"the sphere is far from other bodies, the charge is spread evenly over its surface, ε = 1 for air"
+],
+[
+"lab-7-4.html",
+"zaryad nuqtaviy va qo‘zg‘almas, cheksizlikda potensial nolga teng, havo uchun ε = 1"
+],
+[
+"ru-lab-7-4.html",
+"заряд точечный и неподвижный, на бесконечности потенциал равен нулю, для воздуха ε = 1"
+],
+[
+"en-lab-7-4.html",
+"the charge is point-like and fixed, the potential is zero at infinity, ε = 1 for air"
+],
+[
+"lab-7-5.html",
+"maydon faqat plastinalar orasida va bir jinsli, elektron vakuumda uchadi, og‘irlik kuchi hisobga olinmaydi"
+],
+[
+"ru-lab-7-5.html",
+"поле есть только между пластинами и однородно, электрон летит в вакууме, силу тяжести не учитываем"
+],
+[
+"en-lab-7-5.html",
+"the field exists only between the plates and is uniform, the electron moves in a vacuum, and gravity is ignored"
+],
+[
+"lab-7-6.html",
+"plastinalar orasidagi maydon bir jinsli, chetlaridagi maydon va simlarning sig‘imi hisobga olinmaydi"
+],
+[
+"ru-lab-7-6.html",
+"поле между пластинами однородно, поле у краёв и ёмкость проводов не учитываем"
+],
+[
+"en-lab-7-6.html",
+"the field between the plates is uniform; the field at the edges and the capacitance of the wires are ignored"
+],
+[
+"lab-7-7.html",
+"plastinalar orasidagi maydon bir jinsli, dielektrik tok o‘tkazmaydi, simlarning sig‘imi hisobga olinmaydi"
+],
+[
+"ru-lab-7-7.html",
+"поле между пластинами однородно, диэлектрик не проводит ток, ёмкость проводов не учитываем"
+],
+[
+"en-lab-7-7.html",
+"the field between the plates is uniform, the dielectric does not conduct, and the capacitance of the wires is ignored"
+],
+[
+"lab-8-1.html",
+"qarshilik haroratga chiziqli bog‘liq, simning hamma joyida harorat bir xil, ulovchi simlar qarshiligi nolga teng, asboblar ideal"
+],
+[
+"ru-lab-8-1.html",
+"сопротивление линейно зависит от температуры, температура проволоки всюду одинакова, сопротивление соединительных проводов равно нулю, приборы идеальные"
+],
+[
+"en-lab-8-1.html",
+"the resistance depends linearly on temperature, the wire has the same temperature everywhere, the connecting wires have no resistance, and the meters are ideal"
+],
+[
+"lab-8-2.html",
+"batareyaning EYuKi va ichki qarshiligi o‘zgarmaydi, ulovchi simlar qarshiligi nolga teng, ampermetr va voltmetr ideal"
+],
+[
+"ru-lab-8-2.html",
+"ЭДС и внутреннее сопротивление батареи постоянны, сопротивление соединительных проводов равно нулю, амперметр и вольтметр идеальные"
+],
+[
+"en-lab-8-2.html",
+"the EMF and internal resistance of the battery are constant, the connecting wires have no resistance, and the ammeter and voltmeter are ideal"
+],
+[
+"lab-8-3.html",
+"batareyaning EYuKi va ichki qarshiligi o‘zgarmaydi, ulovchi simlar qarshiligi nolga teng, ampermetr va voltmetr ideal"
+],
+[
+"ru-lab-8-3.html",
+"ЭДС и внутреннее сопротивление батареи постоянны, сопротивление соединительных проводов равно нулю, амперметр и вольтметр идеальные"
+],
+[
+"en-lab-8-3.html",
+"the EMF and internal resistance of the battery are constant, the connecting wires have no resistance, and the ammeter and voltmeter are ideal"
+],
+[
+"lab-8-4.html",
+"batareyaning EYuKi va ichki qarshiligi o‘zgarmaydi, ulovchi simlar qarshiligi nolga teng, ampermetr va voltmetr ideal"
+],
+[
+"ru-lab-8-4.html",
+"ЭДС и внутреннее сопротивление батареи постоянны, сопротивление соединительных проводов равно нулю, амперметр и вольтметр идеальные"
+],
+[
+"en-lab-8-4.html",
+"the EMF and internal resistance of the battery are constant, the connecting wires have no resistance, and the ammeter and voltmeter are ideal"
+],
+[
+"lab-1-1.html",
+"iplar va halqa vaznsiz, iplar cho‘zilmaydi, blok va stoldagi ishqalanish 0,02 N dan oshmaydi, g = 9,8 N/kg"
+],
+[
+"ru-lab-1-1.html",
+"нити и кольцо невесомы, нити нерастяжимы, трение в блоках и о стол не больше 0,02 Н, g = 9,8 Н/кг"
+],
+[
+"en-lab-1-1.html",
+"the strings and the ring are massless, the strings do not stretch, friction in the pulleys and on the table does not exceed 0.02 N, g = 9.8 N/kg"
+]
+]

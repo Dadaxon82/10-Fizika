@@ -1,0 +1,17 @@
+[
+[
+"js/masala.js",
+"let e=Math.min(.1,(t-this.oldin)/1e3)",
+"let e=Math.min(.1,Math.max(0,(t-this.oldin)/1e3))"
+],
+[
+"js/lab4.js",
+"let e=Math.min(.1,(t-this.oldin)/1e3)",
+"let e=Math.min(.1,Math.max(0,(t-this.oldin)/1e3))"
+],
+[
+"js/p-7-1-masala.js",
+"T7_1P08 boshq r a:5",
+"a:7"
+]
+]

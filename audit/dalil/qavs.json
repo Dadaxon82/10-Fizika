@@ -1,0 +1,682 @@
+[
+[
+"l-2-2.js",
+"htiring: sin 50° = 0,77, F/mg esa 1,19.\",",
+"F/(mg)"
+],
+[
+"l-2-2.js",
+"я 50°: sin 50° = 0,77, а F/mg = 1,19.\",\"e",
+"F/(mg)"
+],
+[
+"l-2-2.js",
+" 50°: sin 50° = 0.77 but F/mg = 1.19.\"},{",
+"F/(mg)"
+],
+[
+"p-1-6-mashq.js",
+"\":{\"T1_6M04e0\":{\"uz\":\"Bu F/mg nisbati. Is",
+"F/(mg)"
+],
+[
+"p-1-6-mashq.js",
+"ng.\",\"ru\":\"Это отношение F/mg. Коэффициен",
+"F/(mg)"
+],
+[
+"p-1-6-mashq.js",
+"авен F/N.\",\"en\":\"That is F/mg. The fricti",
+"F/(mg)"
+],
+[
+"p-2-6-mashq.js",
+"T2_6M02 u₂ = 2m₁v/(m₁ + m₂).",
+"u = 2m₁v/(m₁ + m₂)."
+],
+[
+"p-4-2-masala.js",
+"\"a\":2,\"x\":[{\"uz\":\"l = gT²/4π².\",\"ru\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"= gT²/4π².\",\"ru\":\"l = gT²/4π².\",\"en\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"= gT²/4π².\",\"en\":\"l = gT²/4π².\"},{\"uz\":\"F",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"},\"yor\":[{\"uz\":\"m₀ = kT₁²/4π², m₀ + m = k",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"= kT₁²/4π², m₀ + m = kT₂²/4π².\",\"ru\":\"m₀ ",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"T₂²/4π².\",\"ru\":\"m₀ = kT₁²/4π², m₀ + m = k",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"= kT₁²/4π², m₀ + m = kT₂²/4π².\",\"en\":\"m₀ ",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"T₂²/4π².\",\"en\":\"m₀ = kT₁²/4π², m₀ + m = k",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"= kT₁²/4π², m₀ + m = kT₂²/4π².\"},{\"uz\":\"A",
+"/(4π²)"
+],
+[
+"p-4-2-masala.js",
+"gs add.\"},{\"uz\":\"T = 2π√(m/4k).\",\"ru\":\"T ",
+"m/(4k)"
+],
+[
+"p-4-2-masala.js",
+"π√(m/4k).\",\"ru\":\"T = 2π√(m/4k).\",\"en\":\"T ",
+"m/(4k)"
+],
+[
+"p-4-2-masala.js",
+"π√(m/4k).\",\"en\":\"T = 2π√(m/4k).\"},{\"uz\":\"",
+"m/(4k)"
+],
+[
+"p-4-2-masala.js",
+"T4_2P09 T₂/T₁ = √(l₂/l₁).",
+"T/T₁ = √(l₂/l₁)."
+],
+[
+"p-4-3-masala.js",
+"not 1 s.\"},{\"uz\":\"l = gT²/4π².\",\"ru\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"= gT²/4π².\",\"ru\":\"l = gT²/4π².\",\"en\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"= gT²/4π².\",\"en\":\"l = gT²/4π².\"}]}},\"x\":{",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"T = t/N.\"},{\"uz\":\"l = gT²/4π².\",\"ru\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"= gT²/4π².\",\"ru\":\"l = gT²/4π².\",\"en\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"= gT²/4π².\",\"en\":\"l = gT²/4π².\"},{\"uz\":\"E",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"\"yor\":[{\"uz\":\"l = g(t/N)²/4π².\",\"ru\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"²/4π².\",\"ru\":\"l = g(t/N)²/4π².\",\"en\":\"l =",
+"/(4π²)"
+],
+[
+"p-4-3-masala.js",
+"²/4π².\",\"en\":\"l = g(t/N)²/4π².\"},{\"uz\":\"H",
+"/(4π²)"
+],
+[
+"p-4-3-mashq.js",
+"T4_3M04 l₂ = l₁(T₂/T₁)².",
+"l = l₁(T₂/T₁)²."
+],
+[
+"p-4-4-masala.js",
+"T4_4P06 v₂ = v₁√(m₁/m₂).",
+"v = v₁√(m₁/m₂)."
+],
+[
+"p-4-4-masala.js",
+"T4_4P09 1 − ν₁²/ν₀² = ν₂²/ν₀² − 1.",
+"1 − ν₁²/ν² = ν₂²/ν² − 1."
+],
+[
+"p-4-4-masala.js",
+"T4_4P09 ν₀² = (ν₁² + ν₂²)/2.",
+"ν² = (ν₁² + ν₂²)/2."
+],
+[
+"p-4-4-mashq.js",
+" ν₀.\"},{\"uz\":\"ν₀ = √(k/m)/2π.\",\"ru\":\"ν₀ ",
+"/(2π)"
+],
+[
+"p-4-4-mashq.js",
+"m)/2π.\",\"ru\":\"ν₀ = √(k/m)/2π.\",\"en\":\"ν₀ ",
+"/(2π)"
+],
+[
+"p-4-4-mashq.js",
+"m)/2π.\",\"en\":\"ν₀ = √(k/m)/2π.\"},{\"uz\":\"E",
+"/(2π)"
+],
+[
+"p-4-6-masala.js",
+"er.\"}},\"yor\":[{\"uz\":\"ν = v/2L, v = const.",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"L, v = const.\",\"ru\":\"ν = v/2L, v = const.",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"L, v = const.\",\"en\":\"ν = v/2L, v = const.",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"Nay L = 50 cm, demak ν = v/2L». Lekin nay",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"а L = 50 см, значит, ν = v/2L». Но один к",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"ipe is L = 50 cm, so ν = v/2L”. But one e",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"\":2,\"x\":[{\"uz\":\"v/4L dan v/2L ga.\",\"ru\":\"",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"/2L ga.\",\"ru\":\"От v/4L к v/2L.\",\"en\":\"Fro",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"/2L.\",\"en\":\"From v/4L to v/2L.\"},{\"uz\":\"C",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+",\"T4_6P08e1\":{\"uz\":\"Farq v/2L ga teng.\",\"",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"g.\",\"ru\":\"Разность равна v/2L.\",\"en\":\"The",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+",\"en\":\"The difference is v/2L.\"}},\"yor\":[",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"yor\":[{\"uz\":\"νₙ₊₁ − νₙ = v/2L.\",\"ru\":\"νₙ₊",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"v/2L.\",\"ru\":\"νₙ₊₁ − νₙ = v/2L.\",\"en\":\"νₙ₊",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"v/2L.\",\"en\":\"νₙ₊₁ − νₙ = v/2L.\"},{\"uz\":\"v",
+"v/(2L)"
+],
+[
+"p-4-6-masala.js",
+"ave\"}],\"a\":2,\"x\":[{\"uz\":\"v/4L dan v/(2L) ",
+"v/(4L)"
+],
+[
+"p-4-6-masala.js",
+"dan v/(2L) ga.\",\"ru\":\"От v/4L к v/(2L).\",",
+"v/(4L)"
+],
+[
+"p-4-6-masala.js",
+"4L к v/(2L).\",\"en\":\"From v/4L to v/(2L).\"",
+"v/(4L)"
+],
+[
+"p-4-6-masala.js",
+" holds λ/4.\"},{\"uz\":\"ν = v/4L.\",\"ru\":\"ν =",
+"v/(4L)"
+],
+[
+"p-4-6-masala.js",
+"z\":\"ν = v/4L.\",\"ru\":\"ν = v/4L.\",\"en\":\"ν =",
+"v/(4L)"
+],
+[
+"p-4-6-masala.js",
+"u\":\"ν = v/4L.\",\"en\":\"ν = v/4L.\"},{\"uz\":\"E",
+"v/(4L)"
+],
+[
+"p-4-6-masala.js",
+"e.\"}},\"yor\":[{\"uz\":\"L₁ = v/2ν, L₂ = v/4ν.",
+"v/(2ν)"
+],
+[
+"p-4-6-masala.js",
+", L₂ = v/4ν.\",\"ru\":\"L₁ = v/2ν, L₂ = v/4ν.",
+"v/(2ν)"
+],
+[
+"p-4-6-masala.js",
+", L₂ = v/4ν.\",\"en\":\"L₁ = v/2ν, L₂ = v/4ν.",
+"v/(2ν)"
+],
+[
+"p-4-6-masala.js",
+"{\"uz\":\"L₁ = v/(2ν), L₂ = v/4ν.\",\"ru\":\"L₁ ",
+"v/(4ν)"
+],
+[
+"p-4-6-masala.js",
+",\"ru\":\"L₁ = v/(2ν), L₂ = v/4ν.\",\"en\":\"L₁ ",
+"v/(4ν)"
+],
+[
+"p-4-6-masala.js",
+",\"en\":\"L₁ = v/(2ν), L₂ = v/4ν.\"},{\"uz\":\"F",
+"v/(4ν)"
+],
+[
+"p-5-1-masala.js",
+"T5_1P01 m₀ = M/N_A.",
+"m = M/N_A."
+],
+[
+"p-5-1-mashq.js",
+"T5_1M02 m₀ = M/N_A.",
+"m = M/N_A."
+],
+[
+"p-7-4-masala.js",
+"T7_4P09 E = φ/R.",
+"E₁ = φ/R, n = E₁/E."
+],
+[
+"p-7-4-masala.js",
+"Avval E = φ/R ni toping.",
+"Avval E₁ = φ/R ni toping."
+],
+[
+"p-7-4-masala.js",
+"Сначала найдите E = φ/R.",
+"Сначала найдите E₁ = φ/R."
+],
+[
+"p-7-4-masala.js",
+"First find E = φ/R.",
+"First find E₁ = φ/R."
+],
+[
+"p-7-7-masala.js",
+":{\"uz\":\"q o‘zgarmas: W = q²/2C.\",\"ru\":\"q п",
+"q²/(2C)"
+],
+[
+"p-7-7-masala.js",
+"\",\"ru\":\"q постоянен: W = q²/2C.\",\"en\":\"q i",
+"q²/(2C)"
+],
+[
+"p-7-7-masala.js",
+"\"en\":\"q is constant: W = q²/2C.\"}},\"yor\":[",
+"q²/(2C)"
+],
+[
+"p-7-7-mashq.js",
+"ce.\"}},\"yor\":[{\"uz\":\"W = q²/2C ~ d.\",\"ru\":",
+"q²/(2C)"
+],
+[
+"p-7-7-mashq.js",
+" = q²/2C ~ d.\",\"ru\":\"W = q²/2C ~ d.\",\"en\":",
+"q²/(2C)"
+],
+[
+"p-7-7-mashq.js",
+" = q²/2C ~ d.\",\"en\":\"W = q²/2C ~ d.\"},{\"uz",
+"q²/(2C)"
+],
+[
+"p-8-3-mashq.js",
+"T8_3M01 P₀ = εI.",
+"P = εI."
+],
+[
+"en-masala-4-6.html",
+"ipe is L = 50 cm, so ν = v/2L”. But one e",
+"v/(2L)"
+],
+[
+"en-mashq-4-1.html",
+"value=\"1\"> <span>B) ω = ν/2π</span></lab",
+"/(2π)"
+],
+[
+"en-mashq-7-7.html",
+"ct answer: <b>B</b>. W = q²/2C.</p></div><",
+"q²/(2C)"
+],
+[
+"en-mavzu-2-2.html",
+" with α = 45°. The ratio F/mg is:</p><lab",
+"F/(mg)"
+],
+[
+"en-mavzu-2-5.html",
+"+ 4 · 9.8 · 10 = 539 and N/mg = 1 + 539 ÷",
+"N/(mg)"
+],
+[
+"en-mavzu-4-6.html",
+"de the string by \\(\\nu = v/2L\\): pressed ",
+"v/(2L)"
+],
+[
+"en-mavzu-4-6.html",
+"></tr><tr><td>“Using ν = v/2L for a close",
+"v/(2L)"
+],
+[
+"en-mavzu-4-6.html",
+"ct answer: <b>D</b>. ν = v/2L.</p></div><",
+"v/(2L)"
+],
+[
+"en-mavzu-4-6.html",
+"answer: <b>A</b>. v/4L < v/2L.</p></div><",
+"v/(2L)"
+],
+[
+"en-mavzu-4-6.html",
+"ngth hardly changes: ν = v/2L falls.</p><",
+"v/(2L)"
+],
+[
+"en-mavzu-4-6.html",
+"; closed pipe: \\(\\nu_1 = v/4L\\)</div></se",
+"v/(4L)"
+],
+[
+"en-mavzu-4-6.html",
+"It holds a quarter wave: v/4L.</td></tr><",
+"v/(4L)"
+],
+[
+"en-mavzu-4-6.html",
+"orrect answer: <b>A</b>. v/4L < v/(2L).</",
+"v/(4L)"
+],
+[
+"en-mavzu-4-6.html",
+"<p>A good answer has L = v/4ν (≈ 32.4; 25",
+"v/(4ν)"
+],
+[
+"en-mavzu-5-4.html",
+" value=\"0\"> <span>A) p = n/kT</span></lab",
+"n/(kT)"
+],
+[
+"en-mavzu-7-7.html",
+"f disconnected it grows: q²/2C.</td></tr><",
+"q²/(2C)"
+],
+[
+"en-mavzu-7-7.html",
+"ct answer: <b>A</b>. W = q²/2C, C ~ 1/d.</",
+"q²/(2C)"
+],
+[
+"en-oqituvchi.html",
+"ngth hardly changes: ν = v/2L falls.</td>",
+"v/(2L)"
+],
+[
+"en-oqituvchi.html",
+"td>A good answer has L = v/4ν (≈ 32.4; 25",
+"v/(4ν)"
+],
+[
+"en-oqituvchi.html",
+"+ 4 · 9.8 · 10 = 539 and N/mg = 1 + 539 ÷",
+"N/(mg)"
+],
+[
+"masala-4-6.html",
+"Nay L = 50 cm, demak ν = v/2L». Lekin nay",
+"v/(2L)"
+],
+[
+"mashq-4-1.html",
+"value=\"1\"> <span>B) ω = ν/2π</span></lab",
+"/(2π)"
+],
+[
+"mashq-7-7.html",
+"‘ri javob: <b>B</b>. W = q²/2C.</p></div><",
+"q²/(2C)"
+],
+[
+"mavzu-2-2.html",
+"imon mayatnikda α = 45°. F/mg nisbati:</p",
+"F/(mg)"
+],
+[
+"mavzu-2-5.html",
+"47 + 4 · 9,8 · 10 = 539, N/mg = 1 + 539 :",
+"N/(mg)"
+],
+[
+"mavzu-4-6.html",
+"i tor uzunligini \\(\\nu = v/2L\\) bo‘yicha ",
+"v/(2L)"
+],
+[
+"mavzu-4-6.html",
+"<tr><td>«Yopiq nayga ν = v/2L ni qo‘llash",
+"v/(2L)"
+],
+[
+"mavzu-4-6.html",
+"‘ri javob: <b>D</b>. ν = v/2L.</p></div><",
+"v/(2L)"
+],
+[
+"mavzu-4-6.html",
+" javob: <b>A</b>. v/4L < v/2L.</p></div><",
+"v/(2L)"
+],
+[
+"mavzu-4-6.html",
+"deyarli o‘zgarmaydi: ν = v/2L kamayadi.</",
+"v/(2L)"
+],
+[
+"mavzu-4-6.html",
+"\\); yopiq nay: \\(\\nu_1 = v/4L\\)</div></se",
+"v/(4L)"
+],
+[
+"mavzu-4-6.html",
+"<td>Unda chorak to‘lqin: v/4L.</td></tr><",
+"v/(4L)"
+],
+[
+"mavzu-4-6.html",
+"To‘g‘ri javob: <b>A</b>. v/4L < v/(2L).</",
+"v/(4L)"
+],
+[
+"mavzu-4-6.html",
+"ry><p>Yaxshi javobda L = v/4ν hisoblangan",
+"v/(4ν)"
+],
+[
+"mavzu-5-4.html",
+" value=\"0\"> <span>A) p = n/kT</span></lab",
+"n/(kT)"
+],
+[
+"mavzu-7-7.html",
+">Uzilgan bo‘lsa, oshadi: q²/2C.</td></tr><",
+"q²/(2C)"
+],
+[
+"mavzu-7-7.html",
+"‘ri javob: <b>A</b>. W = q²/2C, C ~ 1/d.</",
+"q²/(2C)"
+],
+[
+"oqituvchi.html",
+"deyarli o‘zgarmaydi: ν = v/2L kamayadi.</",
+"v/(2L)"
+],
+[
+"oqituvchi.html",
+"d><td>Yaxshi javobda L = v/4ν hisoblangan",
+"v/(4ν)"
+],
+[
+"oqituvchi.html",
+"47 + 4 · 9,8 · 10 = 539, N/mg = 1 + 539 :",
+"N/(mg)"
+],
+[
+"ru-masala-4-6.html",
+"а L = 50 см, значит, ν = v/2L». Но один к",
+"v/(2L)"
+],
+[
+"ru-mashq-4-1.html",
+"value=\"1\"> <span>B) ω = ν/2π</span></lab",
+"/(2π)"
+],
+[
+"ru-mashq-7-7.html",
+"ный ответ: <b>B</b>. W = q²/2C.</p></div><",
+"q²/(2C)"
+],
+[
+"ru-mavzu-2-2.html",
+"тник, α = 45°. Отношение F/mg:</p><label>",
+"F/(mg)"
+],
+[
+"ru-mavzu-2-5.html",
+"47 + 4 · 9,8 · 10 = 539, N/mg = 1 + 539 :",
+"N/(mg)"
+],
+[
+"ru-mavzu-4-6.html",
+"струну по закону \\(\\nu = v/2L\\): если при",
+"v/(2L)"
+],
+[
+"ru-mavzu-4-6.html",
+"></tr><tr><td>«Брать ν = v/2L для закрыто",
+"v/(2L)"
+],
+[
+"ru-mavzu-4-6.html",
+"ный ответ: <b>D</b>. ν = v/2L.</p></div><",
+"v/(2L)"
+],
+[
+"ru-mavzu-4-6.html",
+" ответ: <b>A</b>. v/4L < v/2L.</p></div><",
+"v/(2L)"
+],
+[
+"ru-mavzu-4-6.html",
+" флейты почти та же: ν = v/2L уменьшается",
+"v/(2L)"
+],
+[
+"ru-mavzu-4-6.html",
+"акрытая труба: \\(\\nu_1 = v/4L\\)</div></se",
+"v/(4L)"
+],
+[
+"ru-mavzu-4-6.html",
+"td>В ней четверть волны: v/4L.</td></tr><",
+"v/(4L)"
+],
+[
+"ru-mavzu-4-6.html",
+"вильный ответ: <b>A</b>. v/4L < v/(2L).</",
+"v/(4L)"
+],
+[
+"ru-mavzu-4-6.html",
+"><p>В хорошем ответе L = v/4ν (≈ 32,4; 25",
+"v/(4ν)"
+],
+[
+"ru-mavzu-5-4.html",
+" value=\"0\"> <span>A) p = n/kT</span></lab",
+"n/(kT)"
+],
+[
+"ru-mavzu-7-7.html",
+"d>У отключённого растёт: q²/2C.</td></tr><",
+"q²/(2C)"
+],
+[
+"ru-mavzu-7-7.html",
+"ный ответ: <b>A</b>. W = q²/2C, C ~ 1/d.</",
+"q²/(2C)"
+],
+[
+"ru-oqituvchi.html",
+" флейты почти та же: ν = v/2L уменьшается",
+"v/(2L)"
+],
+[
+"ru-oqituvchi.html",
+"<td>В хорошем ответе L = v/4ν (≈ 32,4; 25",
+"v/(4ν)"
+],
+[
+"ru-oqituvchi.html",
+"47 + 4 · 9,8 · 10 = 539, N/mg = 1 + 539 :",
+"N/(mg)"
+]
+]
