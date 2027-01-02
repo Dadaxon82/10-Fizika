@@ -1,0 +1,336 @@
+[
+{
+"holat": "oldin",
+"sahifa": "mashq-7-3",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"tugma": [
+40,
+144,
+44,
+44,
+false,
+"CANVAS."
+],
+"yopish": "Locator.click: Timeout 3000ms exceeded.",
+"yopildi": false,
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "mashq-7-3",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"tugma": [
+713,
+75,
+44,
+44,
+false,
+"CANVAS."
+],
+"yopish": "Locator.click: Timeout 3000ms exceeded.",
+"yopildi": false,
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "masala-7-3",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"tugma": [
+40,
+144,
+44,
+44,
+false,
+"CANVAS."
+],
+"yopish": "Locator.click: Timeout 3000ms exceeded.",
+"yopildi": false,
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "masala-7-3",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"tugma": [
+713,
+75,
+44,
+44,
+false,
+"CANVAS."
+],
+"yopish": "Locator.click: Timeout 3000ms exceeded.",
+"yopildi": false,
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "mavzu-7-3",
+"ekran": "390x844",
+"ochildi": [
+false,
+27,
+50,
+335.203125,
+744.71875
+],
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "mavzu-7-3",
+"ekran": "1366x768",
+"ochildi": [
+false,
+395,
+53,
+851.21875,
+662.46875
+],
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "mavzu-1-1",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "mavzu-1-1",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "lab-7-3",
+"ekran": "390x844",
+"tugma_korinadi": true,
+"bosilganda": "o‘zgarish yo‘q",
+"log": {}
+},
+{
+"holat": "oldin",
+"sahifa": "lab-7-3",
+"ekran": "1366x768",
+"tugma_korinadi": true,
+"bosilganda": "o‘zgardi",
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "mashq-7-3",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"tugma": [
+334,
+12,
+44,
+44,
+true,
+"BUTTON.s3-t"
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "mashq-7-3",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"tugma": [
+1310,
+12,
+44,
+44,
+true,
+"BUTTON.s3-t"
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "masala-7-3",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"tugma": [
+334,
+12,
+44,
+44,
+true,
+"BUTTON.s3-t"
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "masala-7-3",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"tugma": [
+1310,
+12,
+44,
+44,
+true,
+"BUTTON.s3-t"
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "mavzu-7-3",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "mavzu-7-3",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "mavzu-1-1",
+"ekran": "390x844",
+"ochildi": [
+true,
+0,
+0,
+390,
+844
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "mavzu-1-1",
+"ekran": "1366x768",
+"ochildi": [
+true,
+0,
+0,
+1366,
+768
+],
+"yopildi": true,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "lab-7-3",
+"ekran": "390x844",
+"tugma_korinadi": false,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "lab-7-3",
+"ekran": "1366x768",
+"tugma_korinadi": false,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "lab-1-1",
+"ekran": "390x844",
+"tugma_korinadi": false,
+"log": {}
+},
+{
+"holat": "keyin",
+"sahifa": "lab-1-1",
+"ekran": "1366x768",
+"tugma_korinadi": false,
+"log": {}
+}
+]

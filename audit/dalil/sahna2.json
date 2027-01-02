@@ -1,0 +1,18 @@
+[
+{
+"eski": "Vo=(i,t=0)=>{let e=2*cn*i.r*.001*i.sig*.001/(i.gp??af)*1e6,n=Math.floor(t/.8);",
+"yangi": "F10N=t=>t<4?t/.8:Math.min(50,5+(t-4)*5.625),Vo=(i,t=0)=>{let e=2*cn*i.r*.001*i.sig*.001/(i.gp??af)*1e6,n=Math.floor(F10N(t)+1e-9);"
+},
+{
+"eski": "yur(y,M){let v=M/.8%1,_=p(y)",
+"yangi": "yur(y,M){let v=F10N(M)%1,_=p(y)"
+},
+{
+"eski": "w=Math.min(.055,.004+Vo(y,M).N*.0014)",
+"yangi": "w=Math.min(.055,.004+Vo(y,M).N*.001)"
+},
+{
+"eski": "Rt(G.p,G.p<100?1:0)",
+"yangi": "Rt(G.p,G.p<1e3?1:0)"
+}
+]

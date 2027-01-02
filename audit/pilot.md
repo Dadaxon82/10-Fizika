@@ -1,17 +1,19 @@
 # 1.1-mavzu: uch tildagi ovozli bayon namunasi
 
-**Tasdiq holati: KUTILMOQDA.** Qolgan 50 mavzuga hech narsa tatbiq etilmagan. Git’ga commit yoki push qilinmagan.
+**Tasdiq holati: TASDIQLANGAN.** Foydalanuvchi 2026-12-26 da «Tasdiqlayman» deb javob berdi, shundan keyin namuna qolgan 50 mavzuga tatbiq etildi.
 
-Sana: 2026-12-26. Boshlang‘ich versiya: `e8efe69`, tarmoq `10-Fizika-yagi`, uning ustidagi commit qilinmagan yangi nusxa.
+1–9-bo‘limlar tasdiqlashdan oldingi holatni ko‘rsatadi. Yakuniy versiyadagi qayta tekshirish 10-bo‘limda, hamma mavzular bo‘yicha natija [summary.md](summary.md) da.
+
+Namuna sanasi: 2026-12-26. Boshlang‘ich versiya: `e8efe69`, tarmoq `10-Fizika-yagi`, uning ustidagi commit qilinmagan yangi nusxa.
 
 ## 1. Qanday ochiladi
 
 **Eng oson yo‘l:** faylni ikki marta bosing: [mavzu-1-1.html](../mavzu-1-1.html), [ru-mavzu-1-1.html](../ru-mavzu-1-1.html), [en-mavzu-1-1.html](../en-mavzu-1-1.html).
 
-**Nashrdagi kabi:** PowerShell’da shu buyruqni bering, oynani ochiq qoldiring:
+**Nashrdagi kabi:** `10-Fizika` papkasi turgan joyda PowerShell’ni oching, shu buyruqni bering va oynani ochiq qoldiring:
 
 ```powershell
-python -m http.server 8010 --directory "S:\Git-loixa"
+python -m http.server 8010
 ```
 
 - <http://localhost:8010/10-Fizika/mavzu-1-1.html>
@@ -52,7 +54,7 @@ Ovoz sun’iy (Microsoft Edge matnni o‘qish xizmati), MP3, 48 kbit/s. Mavjud m
 | 18 | Blits-so‘rov | [0:22](../ovoz/b/1-1/uz-blits-v1.mp3) | [0:24](../ovoz/b/1-1/ru-blits-v1.mp3) | [0:20](../ovoz/b/1-1/en-blits-v1.mp3) |
 | 19 | Refleksiya | [0:36](../ovoz/b/1-1/uz-refleksiya-v1.mp3) | [0:41](../ovoz/b/1-1/ru-refleksiya-v1.mp3) | [0:33](../ovoz/b/1-1/en-refleksiya-v1.mp3) |
 
-Har bir bo‘lakning vaqti, matni va sinov natijasi: [audio.csv](audio.csv), 351 qator.
+Har bir bo‘lakning vaqti, matni va sinov natijasi: [audio.csv](1-bosqich/audio.csv), 351 qator.
 
 **O‘qiladi:** maqsad, nazariya, formulalar, SI birliklari, misollar, xatolar tahlili, savollar va xulosa. **O‘qilmaydi:** test va masalalar (javobni oshkor qilmaslik uchun), yashirin yechimlar, adabiyotlar, rasm mualliflari, tugma va menyu yozuvlari.
 
@@ -127,7 +129,7 @@ Dastlabki holatdan farq faqat matnda: RU va EN mashq daftari hamda laboratoriyas
 
 ## 7. O‘zgargan fayllar
 
-Yangi 63 ta: 57 ta MP3, 3 ta manifest, `js/bayon.js`, `css/bayon.css`, `js/til.js`. O‘zgargan 11 ta, o‘chirilgan 0 ta. To‘liq ro‘yxat va nazorat yig‘indilari: [fayllar.csv](fayllar.csv). `audit/` papkasi faqat hisobot uchun, saytga ulanmagan.
+Yangi 63 ta: 57 ta MP3, 3 ta manifest, `js/bayon.js`, `css/bayon.css`, `js/til.js`. O‘zgargan 11 ta, o‘chirilgan 0 ta. To‘liq ro‘yxat va nazorat yig‘indilari: [fayllar.csv](1-bosqich/fayllar.csv). `audit/` papkasi faqat hisobot uchun, saytga ulanmagan.
 
 | Fayl | Nima o‘zgardi |
 |---|---|
@@ -136,18 +138,20 @@ Yangi 63 ta: 57 ta MP3, 3 ta manifest, `js/bayon.js`, `css/bayon.css`, `js/til.j
 | `ru-mashq-1-1.html`, `en-mashq-1-1.html` | `til.js`, o‘zbekcha ibora va rasmdagi son |
 | `ru-lab-1-1.html`, `en-lab-1-1.html` | `til.js` |
 | `js/lab.js` | Bitta ifoda. Faqat 1.1 laboratoriyalarida ishlatiladi |
-| `js/f10.js`, `js/vektor2d.js`, `js/til-ru.js` | Bittadan ifoda. Umumiy fayllar, boshqa mavzularga ta’siri yo‘q: 36 nazorat sahifasi, [nazorat.csv](nazorat.csv) |
+| `js/f10.js`, `js/vektor2d.js`, `js/til-ru.js` | Bittadan ifoda. Umumiy fayllar, boshqa mavzularga ta’siri yo‘q: 36 nazorat sahifasi, [nazorat.csv](1-bosqich/nazorat.csv) |
 
 Asl nusxalar: [asl-fayllar.zip](asl-fayllar.zip). Namuna ma’qul kelmasa, shu fayllarni qaytarish kifoya.
 
-## 8. Ochiq masalalar
+## 8. Namunadan keyin ochiq qolgan masalalar
 
-Hammasi [issues.md](issues.md) da. Eng muhimlari:
+| Masala | Hozirgi holat |
+|---|---|
+| F10-101: qolgan mavzularning RU va EN sahifalarida tekshiruv natijalari o‘zbekcha | 2-bosqichda tuzatildi |
+| F10-102: 7 ta masalada javob tekshirilmasdi (4.4 va 7.1–7.5) | 2-bosqichda tuzatildi |
+| Yozuvlarni odam tinglashi | NOT_RUN |
+| Hajm: 51 mavzu uchun taxminan 400 MB kutilgan edi | bayon ovozlari 418 MB, butun sayt 806 MB (chegara 1 GB) |
 
-- **F10-101:** qolgan mavzularning RU va EN sahifalarida tekshiruv natijalari o‘zbekcha chiqadi.
-- **F10-102:** 7 ta masalada javob tekshirilmaydi (4.4 va 7.1–7.5).
-- **Tinglash:** NOT_RUN.
-- **Hajm:** 51 mavzu uchun taxminan 400 MB ovoz qo‘shiladi.
+Barcha muammolar: [issues.md](issues.md).
 
 ## 9. Muhit va qayta sinash
 
@@ -156,7 +160,7 @@ Windows 11, Microsoft Edge 159.0.4402.78 (Playwright, ko‘rinmas rejim), Python
 Sinov skriptlari `audit/vosita` papkasida:
 
 ```powershell
-cd "S:\Git-loixa\10-Fizika\audit\vosita"
+cd 10-Fizika\audit\vosita
 python sinov12.py            # 12 holat va skrinshotlar
 python har_bolak.py 1366 768 # 351 bo‘lak: pauza, davom, belgi
 python chekka.py             # klaviatura, xato va boshqa vaziyatlar
@@ -176,4 +180,29 @@ Vaqt o‘lchaydigan sinovlarni bittadan, kompyuter bo‘sh paytda ishga tushirin
 
 `har_bolak.py` da o‘tmagan bo‘lak: inglizcha sahifaning birinchi bo‘lagi, «Davom ettirish»dan keyin 5 s ichida ovoz siljimagan. Shu ketma-ketlik 123 marta takrorlandi (`poyga.py`): tiqilib qolish 0. Brauzer endi ochilgan bo‘lsa, uning ovoz tizimi 1,6–2,5 s, aks holda ko‘pi bilan 0,8 s kech ishga tushdi.
 
-Barcha o‘lchovlarning xom natijalari, birinchi muvaffaqiyatsiz urinishlar bilan birga: [xom-natijalar.zip](xom-natijalar.zip).
+Barcha o‘lchovlarning xom natijalari, birinchi muvaffaqiyatsiz urinishlar bilan birga: [xom-natijalar.zip](1-bosqich/xom-natijalar.zip).
+
+## 10. 2-bosqichdan keyin qayta tekshirish (2027-01-02)
+
+| Sinov | Qamrov | Natija |
+|---|---|---|
+| Bayon: 2 ekran × 2 rang × 3 til | 12 holat | 12/12 |
+| Klaviatura, tez bosish, sekin yuklanish, yo‘q fayl, uzilgan aloqa, qayta urinish, til almashtirish | 36 vaziyat | 36/36 |
+| 1.1 ning qo‘shni sahifalari | 9 sahifa | 9/9 |
+| Bayon pleyeri | 6 sahifa × ekran, 99 tekshiruv | 99/99 |
+| Bayon bo‘laklari navbati va matndagi belgi | 6 sahifa × ekran, 702 bo‘lak | 702/702, xato 0 |
+| Pauza va davom ettirish har bir bo‘lakda | bayon 351, laboratoriya namoyishi 66, masala sharti 162 bo‘lak | 579/579 |
+| Boshidan tinglash | bayonning 57 bo‘limi, 3 laboratoriya namoyishi, 54 masala sharti | 114/114 |
+| 3D ochilmaydigan qurilma: xabar, ovoz va pauza | 9 sahifa | 9/9 |
+| Sekin yuklanish, yo‘q fayl, uzilgan aloqa, tez yoki erta bosish: bayon, mashq, masala va laboratoriya | 12 sahifa, 183 vaziyat | 183/183 |
+| Tasodifiy tez bosishlar: bayon, mashq, masala va laboratoriya | 12 sahifa, 96 turkum, 1230 bosish | 96/96 |
+| Mashq va masalalar | 6 sahifa, 54 masala, 2133 yuborish | 54/54 |
+| Laboratoriya: ekran soni ↔ mustaqil hisob, 8/8 tajriba | 3 sahifa, 105 holat, 747 ko‘rsatkich | 3/3 |
+| Masala kartalarining 3D sahnasi, 1366 × 768 | 18 karta, har birida surgichning chekka qiymatlari | 18/18 |
+| Masala kartalarining 3D sahnasi, 390 × 844 | 18 karta, har birida surgichning chekka qiymatlari | 18/18 |
+
+**Ovoz o‘zgarmagan.** 60 ta fayl (57 MP3 va 3 manifest) nazorat yig‘indisi bo‘yicha namunadagi bilan bir xil. 74 fayldan 64 tasi o‘sha holicha, 10 tasi barcha mavzularga tegishli tuzatishlar bilan o‘zgargan: `en-lab-1-1.html`, `en-mashq-1-1.html`, `en-mavzu-1-1.html`, `js/bayon.js`, `js/f10.js`, `js/lab.js`, `js/til.js`, `ru-lab-1-1.html`, `ru-mashq-1-1.html`, `ru-mavzu-1-1.html`.
+
+1.1-mavzuda 2-bosqichda tuzatilganlar: laboratoriya — F10-129, F10-133, F10-135, F10-137, F10-153, F10-154, F10-160, F10-162, F10-171, F10-180, F10-182; masalalar — F10-127, F10-129, F10-134, F10-135, F10-136, F10-139, F10-142, F10-148, F10-155, F10-174, F10-175, F10-176, F10-179, F10-180, F10-181, F10-183, F10-184, F10-185, F10-195; mashq daftari — F10-104, F10-127, F10-129, F10-134, F10-135, F10-136, F10-142, F10-148, F10-155, F10-174, F10-175, F10-179, F10-180, F10-181, F10-183, F10-184, F10-195; mavzu — F10-104, F10-136, F10-148.
+
+Odam tinglashi: NOT_RUN.

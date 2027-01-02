@@ -1,1 +1,1 @@
-/* en-GB-RyanNeural: sun'iy ovoz */(window.F10_OVOZ??=[]).push({"src":"ovoz/q/1-6-en.mp3","t":{"T1_6M01-y1":[0.0,2.54],"x-T1_6P09e2":[2.74,11.17],"T1_6M06-y1":[14.11,3.86],"T1_6P07-y1":[18.17,6.82]}})
+/* en-GB-RyanNeural: sun'iy ovoz */(window.F10_OVOZ??=[]).push({"src":"ovoz/q/1-6-en.mp3","t":{"T1_6M01-y1":[0.0,2.54],"x-T1_6P09e2":[2.74,11.17],"T1_6M06-y1":[14.11,3.86],"T1_6P07-y1":[18.17,6.82],"T1_6P06-y1":[25.19,6.92]}})

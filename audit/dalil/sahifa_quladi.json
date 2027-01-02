@@ -1,0 +1,28 @@
+[
+ {
+  "id": "SAHIFA",
+  "mavzu": "7-7",
+  "sahifa": "masala",
+  "til": "uz",
+  "xato": [
+   "Error('Page.goto: Page crashed\\nCall log:\\n  - navigating to \"http://127.0.0.1:54760/10-Fizika/masala-7-7.html\", waiting until \"load\"\\n')"
+  ]
+ },
+ {
+  "id": "SUDRASH",
+  "mavzu": "7-7",
+  "sahifa": "masala",
+  "til": "uz",
+  "ok": false,
+  "xato": [
+   "Error('Page.evaluate: Target crashed ')"
+  ]
+ },
+ {
+  "id": "VAQT",
+  "mavzu": "7-7",
+  "sahifa": "masala",
+  "til": "uz",
+  "s": 3.2
+ }
+]

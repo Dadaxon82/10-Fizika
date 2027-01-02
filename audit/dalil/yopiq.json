@@ -1,0 +1,597 @@
+[
+[
+"js/masala.js",
+"w[0].yoz(yt?\"? kPa\":",
+"w[0].yoz(yt&&yt<3?\"? kPa\":"
+],
+[
+"js/masala.js",
+"w[2].yoz(`${Ct(q.V,",
+"w[2].yoz(yt===3?\"? l\":`${Ct(q.V,"
+],
+[
+"js/masala.js",
+"M.textAlign=\"center\",M.fillText(b>=1e3?`${Ct(b/1e3",
+"M.textAlign=\"center\",M.fillText(e.yopiq&&m?\"? g\":b>=1e3?`${Ct(b/1e3"
+],
+[
+"js/masala.js",
+"l.yoz(`${Ct(lh(f).nu,",
+"l.yoz(f.yopiq?\"? Hz\":`${Ct(lh(f).nu,"
+],
+[
+"js/masala.js",
+"g.ch([]),p.yoz(`${Ct(w.E,",
+"g.ch([]),p.yoz(A.yopiq?\"? kV/m\":`${Ct(w.E,"
+],
+[
+"js/masala.js",
+"g.yoz(H.I<.1&&D?",
+"g.yoz(I.yopiq===2?\"? A\":H.I<.1&&D?"
+],
+[
+"js/masala.js",
+"b.yoz(`${Ct(H.U,2)} V`)",
+"b.yoz(I.yopiq===1||I.yopiq===3&&!D?\"? V\":`${Ct(H.U,2)} V`)"
+],
+[
+"js/masala.js",
+"h.yoz(`${Ct(g.T1,0)} K`)",
+"h.yoz(g.yopiq?\"? K\":`${Ct(g.T1,0)} K`)"
+],
+[
+"js/masala.js",
+"e.value=e.defaultValue,e.parentElement.querySelector(\"output\").textContent=e.defaultValue}",
+"e.value=e.defaultValue;let n=\"yop\"in e.dataset;n&&e.setAttribute(\"aria-valuetext\",\"?\"),e.parentElement.querySelector(\"output\").textContent=n?\"?\":e.defaultValue}"
+],
+[
+"js/masala.js",
+"let s=n.dataset.s,a=+n.value;n.parentElement.querySelector(\"output\")",
+"let s=n.dataset.s,a=+n.value;n.removeAttribute(\"aria-valuetext\"),n.parentElement.querySelector(\"output\")"
+],
+[
+"js/p-5-4-mashq.js",
+"T5_4M01",
+"yopiq 1"
+],
+[
+"js/p-5-6-masala.js",
+"T5_6P01",
+"yopiq 1"
+],
+[
+"js/p-5-3-masala.js",
+"T5_3P07",
+"yopiq 1"
+],
+[
+"js/p-5-3-mashq.js",
+"T5_3M03",
+"yopiq 1"
+],
+[
+"js/p-5-9-mashq.js",
+"T5_9M03",
+"yopiq 1"
+],
+[
+"js/p-5-9-masala.js",
+"T5_9P05",
+"yopiq 1"
+],
+[
+"js/p-5-9-masala.js",
+"T5_9P06",
+"yopiq 1"
+],
+[
+"js/p-2-1-mashq.js",
+"T2_1M01",
+"yopiq 1"
+],
+[
+"js/p-2-1-masala.js",
+"T2_1P06",
+"yopiq 1"
+],
+[
+"js/p-5-2-mashq.js",
+"T5_2M03",
+"yopiq 1"
+],
+[
+"js/p-5-2-masala.js",
+"T5_2P11",
+"yopiq 1"
+],
+[
+"js/p-4-6-masala.js",
+"T4_6P06",
+"yopiq 1"
+],
+[
+"js/p-7-5-mashq.js",
+"T7_5M06",
+"yopiq 1"
+],
+[
+"js/p-8-2-masala.js",
+"T8_2P02",
+"yopiq 1"
+],
+[
+"js/p-2-6-mashq.js",
+"T2_6M06",
+"yopiq 1"
+],
+[
+"js/p-2-6-masala.js",
+"T2_6P09",
+"yopiq 1"
+],
+[
+"js/p-6-3-masala.js",
+"T6_3P04",
+"yopiq 1"
+],
+[
+"js/p-5-3-masala.js",
+"T5_3P01",
+"yopiq 2"
+],
+[
+"js/p-5-3-masala.js",
+"T5_3P04",
+"yopiq 2"
+],
+[
+"js/p-5-5-masala.js",
+"T5_5P03",
+"yopiq 2"
+],
+[
+"js/p-6-1-masala.js",
+"T6_1P09",
+"yopiq 2"
+],
+[
+"js/p-6-2-masala.js",
+"T6_2P04",
+"yopiq 2"
+],
+[
+"js/p-5-5-mashq.js",
+"T5_5M06",
+"yopiq 2"
+],
+[
+"js/p-5-5-masala.js",
+"T5_5P11",
+"yopiq 2"
+],
+[
+"js/p-8-2-masala.js",
+"T8_2P04",
+"yopiq 2"
+],
+[
+"js/p-5-6-masala.js",
+"T5_6P02",
+"yopiq 3"
+],
+[
+"js/p-8-2-mashq.js",
+"T8_2M06",
+"yopiq 3"
+],
+[
+"js/p-8-4-mashq.js",
+"T8_4M03",
+"yopiq 3"
+],
+[
+"mashq-1-4.html",
+"T1_4M04",
+"surgich v: 2,8 -> ?"
+],
+[
+"ru-mashq-1-4.html",
+"T1_4M04",
+"surgich v: 2,8 -> ?"
+],
+[
+"en-mashq-1-4.html",
+"T1_4M04",
+"surgich v: 2.8 -> ?"
+],
+[
+"masala-1-4.html",
+"T1_4P10",
+"surgich v: 7,4 -> ?"
+],
+[
+"ru-masala-1-4.html",
+"T1_4P10",
+"surgich v: 7,4 -> ?"
+],
+[
+"en-masala-1-4.html",
+"T1_4P10",
+"surgich v: 7.4 -> ?"
+],
+[
+"masala-1-4.html",
+"T1_4P12",
+"surgich h: 2,857 -> ?"
+],
+[
+"ru-masala-1-4.html",
+"T1_4P12",
+"surgich h: 2,857 -> ?"
+],
+[
+"en-masala-1-4.html",
+"T1_4P12",
+"surgich h: 2.857 -> ?"
+],
+[
+"mashq-1-5.html",
+"T1_5M05",
+"surgich v: 10,6 -> ?"
+],
+[
+"ru-mashq-1-5.html",
+"T1_5M05",
+"surgich v: 10,6 -> ?"
+],
+[
+"en-mashq-1-5.html",
+"T1_5M05",
+"surgich v: 10.6 -> ?"
+],
+[
+"masala-1-5.html",
+"T1_5P05",
+"surgich v: 10,5 -> ?"
+],
+[
+"ru-masala-1-5.html",
+"T1_5P05",
+"surgich v: 10,5 -> ?"
+],
+[
+"en-masala-1-5.html",
+"T1_5P05",
+"surgich v: 10.5 -> ?"
+],
+[
+"masala-1-5.html",
+"T1_5P09",
+"surgich al: 23,65 -> ?"
+],
+[
+"ru-masala-1-5.html",
+"T1_5P09",
+"surgich al: 23,65 -> ?"
+],
+[
+"en-masala-1-5.html",
+"T1_5P09",
+"surgich al: 23.65 -> ?"
+],
+[
+"masala-1-5.html",
+"T1_5P10",
+"surgich v: 18,8 -> ?"
+],
+[
+"ru-masala-1-5.html",
+"T1_5P10",
+"surgich v: 18,8 -> ?"
+],
+[
+"en-masala-1-5.html",
+"T1_5P10",
+"surgich v: 18.8 -> ?"
+],
+[
+"masala-1-5.html",
+"T1_5P12",
+"surgich v: 7,26 -> ?"
+],
+[
+"ru-masala-1-5.html",
+"T1_5P12",
+"surgich v: 7,26 -> ?"
+],
+[
+"en-masala-1-5.html",
+"T1_5P12",
+"surgich v: 7.26 -> ?"
+],
+[
+"mashq-1-6.html",
+"T1_6M05",
+"surgich F: 342 -> ?"
+],
+[
+"ru-mashq-1-6.html",
+"T1_6M05",
+"surgich F: 342 -> ?"
+],
+[
+"en-mashq-1-6.html",
+"T1_6M05",
+"surgich F: 342 -> ?"
+],
+[
+"masala-1-7.html",
+"T1_7P09",
+"surgich al: 31 -> ?"
+],
+[
+"ru-masala-1-7.html",
+"T1_7P09",
+"surgich al: 31 -> ?"
+],
+[
+"en-masala-1-7.html",
+"T1_7P09",
+"surgich al: 31 -> ?"
+],
+[
+"mashq-2-1.html",
+"T2_1M05",
+"surgich R: 1,5 -> ?"
+],
+[
+"ru-mashq-2-1.html",
+"T2_1M05",
+"surgich R: 1,5 -> ?"
+],
+[
+"en-mashq-2-1.html",
+"T2_1M05",
+"surgich R: 1.5 -> ?"
+],
+[
+"masala-2-1.html",
+"T2_1P06",
+"surgich T: 4,443 -> ?"
+],
+[
+"ru-masala-2-1.html",
+"T2_1P06",
+"surgich T: 4,443 -> ?"
+],
+[
+"en-masala-2-1.html",
+"T2_1P06",
+"surgich T: 4.443 -> ?"
+],
+[
+"masala-2-2.html",
+"T2_2P04",
+"surgich v: 16,3 -> ?"
+],
+[
+"ru-masala-2-2.html",
+"T2_2P04",
+"surgich v: 16,3 -> ?"
+],
+[
+"en-masala-2-2.html",
+"T2_2P04",
+"surgich v: 16.3 -> ?"
+],
+[
+"mashq-2-5.html",
+"T2_5M01",
+"surgich v: 20 -> ?"
+],
+[
+"ru-mashq-2-5.html",
+"T2_5M01",
+"surgich v: 20 -> ?"
+],
+[
+"en-mashq-2-5.html",
+"T2_5M01",
+"surgich v: 20 -> ?"
+],
+[
+"mashq-5-2.html",
+"T5_2M03",
+"surgich m: 171 -> ?"
+],
+[
+"ru-mashq-5-2.html",
+"T5_2M03",
+"surgich m: 171 -> ?"
+],
+[
+"en-mashq-5-2.html",
+"T5_2M03",
+"surgich m: 171 -> ?"
+],
+[
+"masala-5-3.html",
+"T5_3P01",
+"surgich T: 400 -> ?"
+],
+[
+"ru-masala-5-3.html",
+"T5_3P01",
+"surgich T: 400 -> ?"
+],
+[
+"en-masala-5-3.html",
+"T5_3P01",
+"surgich T: 400 -> ?"
+],
+[
+"masala-5-3.html",
+"T5_3P04",
+"surgich T: 273 -> ?"
+],
+[
+"ru-masala-5-3.html",
+"T5_3P04",
+"surgich T: 273 -> ?"
+],
+[
+"en-masala-5-3.html",
+"T5_3P04",
+"surgich T: 273 -> ?"
+],
+[
+"masala-5-6.html",
+"T5_6P02",
+"surgich V2: 15 -> ?"
+],
+[
+"ru-masala-5-6.html",
+"T5_6P02",
+"surgich V2: 15 -> ?"
+],
+[
+"en-masala-5-6.html",
+"T5_6P02",
+"surgich V2: 15 -> ?"
+],
+[
+"masala-6-1.html",
+"T6_1P09",
+"surgich T: 375 -> ?"
+],
+[
+"ru-masala-6-1.html",
+"T6_1P09",
+"surgich T: 375 -> ?"
+],
+[
+"en-masala-6-1.html",
+"T6_1P09",
+"surgich T: 375 -> ?"
+],
+[
+"masala-6-2.html",
+"T6_2P04",
+"surgich T2: 385 -> ?"
+],
+[
+"ru-masala-6-2.html",
+"T6_2P04",
+"surgich T2: 385 -> ?"
+],
+[
+"en-masala-6-2.html",
+"T6_2P04",
+"surgich T2: 385 -> ?"
+],
+[
+"masala-7-2.html",
+"T7_2P07",
+"surgich x: 16 -> ?"
+],
+[
+"ru-masala-7-2.html",
+"T7_2P07",
+"surgich x: 16 -> ?"
+],
+[
+"en-masala-7-2.html",
+"T7_2P07",
+"surgich x: 16 -> ?"
+],
+[
+"mashq-8-4.html",
+"T8_4M02",
+"surgich R: 12 -> ?"
+],
+[
+"ru-mashq-8-4.html",
+"T8_4M02",
+"surgich R: 12 -> ?"
+],
+[
+"en-mashq-8-4.html",
+"T8_4M02",
+"surgich R: 12 -> ?"
+],
+[
+"mashq-1-3.html",
+"T1_3M03",
+"surgich F: 90 -> ?"
+],
+[
+"ru-mashq-1-3.html",
+"T1_3M03",
+"surgich F: 90 -> ?"
+],
+[
+"en-mashq-1-3.html",
+"T1_3M03",
+"surgich F: 90 -> ?"
+],
+[
+"masala-2-2.html",
+"T2_2P03",
+"surgich v: 3 -> ?"
+],
+[
+"ru-masala-2-2.html",
+"T2_2P03",
+"surgich v: 3 -> ?"
+],
+[
+"en-masala-2-2.html",
+"T2_2P03",
+"surgich v: 3 -> ?"
+],
+[
+"mashq-5-5.html",
+"T5_5M06",
+"surgich T2: 380 -> ?"
+],
+[
+"ru-mashq-5-5.html",
+"T5_5M06",
+"surgich T2: 380 -> ?"
+],
+[
+"en-mashq-5-5.html",
+"T5_5M06",
+"surgich T2: 380 -> ?"
+],
+[
+"masala-5-5.html",
+"T5_5P11",
+"surgich T2: 360 -> ?"
+],
+[
+"ru-masala-5-5.html",
+"T5_5P11",
+"surgich T2: 360 -> ?"
+],
+[
+"en-masala-5-5.html",
+"T5_5P11",
+"surgich T2: 360 -> ?"
+],
+[
+"masala-7-1.html",
+"T7_1P08",
+"min 5 -> 7"
+],
+[
+"ru-masala-7-1.html",
+"T7_1P08",
+"min 5 -> 7"
+],
+[
+"en-masala-7-1.html",
+"T7_1P08",
+"min 5 -> 7"
+]
+]

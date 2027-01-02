@@ -1,0 +1,102 @@
+[
+ {
+  "fayl": "css/masala.css",
+  "eski": "eng { position:fixed; inset:0; z-index:90; aspect-ratio:auto; border-radius:0; } .s3:fullscreen { aspect-ratio:auto; border-radius:0; }\n.s3-bar { display:flex; ",
+  "yangi": "eng { position:fixed; inset:0; z-index:90; aspect-ratio:auto; border-radius:0; }\n.s3.keng + .s3-bar .s3-t { position:fixed; top:12px; right:12px; z-index:91; } .s3:fullscreen { aspect-ratio:auto; border-radius:0; }\n.s3-bar { display:flex; "
+ },
+ {
+  "fayl": "en-natijalarim.html",
+  "eski": "ываю силы по двум осям\",\"en\":\"I write forces along two axes\"},[\"T1_2M02\",\"T1_2P05\",\"T1_2P09\"]],[{\"uz\":\"Ishqalanish bilan tezlanishni topaman\",\"ru\":\"Нахожу ускорение с трением\",\"en\":\"I find acceleration with friction\"},[\"T1_2M01\",\"T1_2M03\",\"T1_2P08\",\"T1_2P12\"]],[{\"uz\":\"Blok va lift tenglamalarini tuzaman\",\"ru\":\"Составляю уравнения для блока и лифта\",\"en\":\"I set up pulley and lift equations\"},[\"T1_2M05\",\"T1_2P03\",\"T1_2P04\",\"T1_2P06\",\"T1_2P10\"]],[{\"uz\":\"O‘lchovdan xulosa chiqaraman\",\"ru\":\"Делаю вывод по измерениям\",\"en\":\"I draw conclusions from measurements\"},[\"T1_2M04\",\"T1_2M06\",\"T1_2P07\",\"T1_2P11\"]]]},{\"n\":\"1.3\",\"nom\":\"Problems: net force, mass and acceleration\",\"mv\":[[\"F10-B01-M03-T01\",1],[\"F10-B01-M03-T02\",1],[\"F10-B01-M03-T03\",1],[\"F10-B01-M03-T04\",1],[\"F10-B01-M03-T05\",1],[\"F10-B01-M03-T06\",1],[\"F10-B01-M03-T07\",2]],\"r\":[\"F10-B01-M03-R1\"],\"q\":\"F10-B01-M03\",\"lab\":\"1.3\",\"P\":[{\"id\":\"T1_3M01\",\"nom\":\"A crate on ice\",\"dar\":\"A\",\"tur\":\"Real life\"},{\"id\":\"T1_3M02\",\"nom\":\"A short pull\",\"dar\":\"A\",\"tur\":\"Real life\"},{\"id\":\"T1_3M03\",\"nom\":\"The force needed\",\"dar\":\"B\",\"tur\":\"Real life\"},{\"id\":\"T1_3M04\",\"nom\":\"From the heavy side\",\"dar\":\"B\",\"tur\":\"Experimental\"},{\"id\":\"T1_3M05\",\"nom\":\"A lift speeding up\",\"dar\":\"D\",\"tur\":\"Technology\"},{\"id\":\"T1_3M06\",\"nom\":\"Mass from a table\",\"dar\":\"D\",\"tur\":\"With a table\"},{\"id\":\"T1_3P01\",\"nom\":\"How large is friction?\",\"dar\":\"A\",\"tur\":\"Real life\"},{\"id\":\"T1_3P02\",\"nom\":\"Scale reading\",\"dar\":\"A\",\"tur\":\"Technology\"},{\"id\":\"T1_3P03\",\"nom\":\"The force speedin",
+  "yangi": "ываю силы по двум осям\",\"en\":\"I write forces along two axes\"},[\"T1_2M02\",\"T1_2P01\",\"T1_2P05\",\"T1_2P09\"]],[{\"uz\":\"Ishqalanish bilan tezlanishni topaman\",\"ru\":\"Нахожу ускорение с трением\",\"en\":\"I find acceleration with friction\"},[\"T1_2M01\",\"T1_2M03\",\"T1_2P02\",\"T1_2P08\",\"T1_2P12\"]],[{\"uz\":\"Blok va lift tenglamalarini tuzaman\",\"ru\":\"Составляю уравнения для блока и лифта\",\"en\":\"I set up pulley and lift equations\"},[\"T1_2M05\",\"T1_2P03\",\"T1_2P04\",\"T1_2P06\",\"T1_2P10\"]],[{\"uz\":\"O‘lchovdan xulosa chiqaraman\",\"ru\":\"Делаю вывод по измерениям\",\"en\":\"I draw conclusions from measurements\"},[\"T1_2M04\",\"T1_2M06\",\"T1_2P07\",\"T1_2P11\"]]]},{\"n\":\"1.3\",\"nom\":\"Problems: net force, mass and acceleration\",\"mv\":[[\"F10-B01-M03-T01\",1],[\"F10-B01-M03-T02\",1],[\"F10-B01-M03-T03\",1],[\"F10-B01-M03-T04\",1],[\"F10-B01-M03-T05\",1],[\"F10-B01-M03-T06\",1],[\"F10-B01-M03-T07\",2]],\"r\":[\"F10-B01-M03-R1\"],\"q\":\"F10-B01-M03\",\"lab\":\"1.3\",\"P\":[{\"id\":\"T1_3M01\",\"nom\":\"A crate on ice\",\"dar\":\"A\",\"tur\":\"Real life\"},{\"id\":\"T1_3M02\",\"nom\":\"A short pull\",\"dar\":\"A\",\"tur\":\"Real life\"},{\"id\":\"T1_3M03\",\"nom\":\"The force needed\",\"dar\":\"B\",\"tur\":\"Real life\"},{\"id\":\"T1_3M04\",\"nom\":\"From the heavy side\",\"dar\":\"B\",\"tur\":\"Experimental\"},{\"id\":\"T1_3M05\",\"nom\":\"A lift speeding up\",\"dar\":\"D\",\"tur\":\"Technology\"},{\"id\":\"T1_3M06\",\"nom\":\"Mass from a table\",\"dar\":\"D\",\"tur\":\"With a table\"},{\"id\":\"T1_3P01\",\"nom\":\"How large is friction?\",\"dar\":\"A\",\"tur\":\"Real life\"},{\"id\":\"T1_3P02\",\"nom\":\"Scale reading\",\"dar\":\"A\",\"tur\":\"Technology\"},{\"id\":\"T1_3P03\",\"nom"
+ },
+ {
+  "fayl": "natijalarim.html",
+  "eski": "ываю силы по двум осям\",\"en\":\"I write forces along two axes\"},[\"T1_2M02\",\"T1_2P05\",\"T1_2P09\"]],[{\"uz\":\"Ishqalanish bilan tezlanishni topaman\",\"ru\":\"Нахожу ускорение с трением\",\"en\":\"I find acceleration with friction\"},[\"T1_2M01\",\"T1_2M03\",\"T1_2P08\",\"T1_2P12\"]],[{\"uz\":\"Blok va lift tenglamalarini tuzaman\",\"ru\":\"Составляю уравнения для блока и лифта\",\"en\":\"I set up pulley and lift equations\"},[\"T1_2M05\",\"T1_2P03\",\"T1_2P04\",\"T1_2P06\",\"T1_2P10\"]],[{\"uz\":\"O‘lchovdan xulosa chiqaraman\",\"ru\":\"Делаю вывод по измерениям\",\"en\":\"I draw conclusions from measurements\"},[\"T1_2M04\",\"T1_2M06\",\"T1_2P07\",\"T1_2P11\"]]]},{\"n\":\"1.3\",\"nom\":\"Masalalar: natijaviy kuch, massa va tezlanish\",\"mv\":[[\"F10-B01-M03-T01\",1],[\"F10-B01-M03-T02\",1],[\"F10-B01-M03-T03\",1],[\"F10-B01-M03-T04\",1],[\"F10-B01-M03-T05\",1],[\"F10-B01-M03-T06\",1],[\"F10-B01-M03-T07\",2]],\"r\":[\"F10-B01-M03-R1\"],\"q\":\"F10-B01-M03\",\"lab\":\"1.3\",\"P\":[{\"id\":\"T1_3M01\",\"nom\":\"Muz ustidagi yashik\",\"dar\":\"A\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3M02\",\"nom\":\"Bir yarim soniyali tortish\",\"dar\":\"A\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3M03\",\"nom\":\"Kerakli kuch\",\"dar\":\"B\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3M04\",\"nom\":\"Og‘ir yuk tomoni\",\"dar\":\"B\",\"tur\":\"Tajribaviy\"},{\"id\":\"T1_3M05\",\"nom\":\"Liftning tezlanishi\",\"dar\":\"D\",\"tur\":\"Texnika\"},{\"id\":\"T1_3M06\",\"nom\":\"Jadvaldan massa\",\"dar\":\"D\",\"tur\":\"Jadval bilan\"},{\"id\":\"T1_3P01\",\"nom\":\"Ishqalanish qancha?\",\"dar\":\"A\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3P02\",\"nom\":\"Tarozi ko‘rsatkichi\",\"dar\":\"A\",\"tur\":\"Texnika\"},{\"id\":\"T1_3P03\",\"nom\":\"Yukni tezlatuvch",
+  "yangi": "ываю силы по двум осям\",\"en\":\"I write forces along two axes\"},[\"T1_2M02\",\"T1_2P01\",\"T1_2P05\",\"T1_2P09\"]],[{\"uz\":\"Ishqalanish bilan tezlanishni topaman\",\"ru\":\"Нахожу ускорение с трением\",\"en\":\"I find acceleration with friction\"},[\"T1_2M01\",\"T1_2M03\",\"T1_2P02\",\"T1_2P08\",\"T1_2P12\"]],[{\"uz\":\"Blok va lift tenglamalarini tuzaman\",\"ru\":\"Составляю уравнения для блока и лифта\",\"en\":\"I set up pulley and lift equations\"},[\"T1_2M05\",\"T1_2P03\",\"T1_2P04\",\"T1_2P06\",\"T1_2P10\"]],[{\"uz\":\"O‘lchovdan xulosa chiqaraman\",\"ru\":\"Делаю вывод по измерениям\",\"en\":\"I draw conclusions from measurements\"},[\"T1_2M04\",\"T1_2M06\",\"T1_2P07\",\"T1_2P11\"]]]},{\"n\":\"1.3\",\"nom\":\"Masalalar: natijaviy kuch, massa va tezlanish\",\"mv\":[[\"F10-B01-M03-T01\",1],[\"F10-B01-M03-T02\",1],[\"F10-B01-M03-T03\",1],[\"F10-B01-M03-T04\",1],[\"F10-B01-M03-T05\",1],[\"F10-B01-M03-T06\",1],[\"F10-B01-M03-T07\",2]],\"r\":[\"F10-B01-M03-R1\"],\"q\":\"F10-B01-M03\",\"lab\":\"1.3\",\"P\":[{\"id\":\"T1_3M01\",\"nom\":\"Muz ustidagi yashik\",\"dar\":\"A\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3M02\",\"nom\":\"Bir yarim soniyali tortish\",\"dar\":\"A\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3M03\",\"nom\":\"Kerakli kuch\",\"dar\":\"B\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3M04\",\"nom\":\"Og‘ir yuk tomoni\",\"dar\":\"B\",\"tur\":\"Tajribaviy\"},{\"id\":\"T1_3M05\",\"nom\":\"Liftning tezlanishi\",\"dar\":\"D\",\"tur\":\"Texnika\"},{\"id\":\"T1_3M06\",\"nom\":\"Jadvaldan massa\",\"dar\":\"D\",\"tur\":\"Jadval bilan\"},{\"id\":\"T1_3P01\",\"nom\":\"Ishqalanish qancha?\",\"dar\":\"A\",\"tur\":\"Hayotiy\"},{\"id\":\"T1_3P02\",\"nom\":\"Tarozi ko‘rsatkichi\",\"dar\":\"A\",\"tur\":\"Texnika\"},{\"id\":\"T1_3P03\",\"no"
+ },
+ {
+  "fayl": "ru-natijalarim.html",
+  "eski": "ываю силы по двум осям\",\"en\":\"I write forces along two axes\"},[\"T1_2M02\",\"T1_2P05\",\"T1_2P09\"]],[{\"uz\":\"Ishqalanish bilan tezlanishni topaman\",\"ru\":\"Нахожу ускорение с трением\",\"en\":\"I find acceleration with friction\"},[\"T1_2M01\",\"T1_2M03\",\"T1_2P08\",\"T1_2P12\"]],[{\"uz\":\"Blok va lift tenglamalarini tuzaman\",\"ru\":\"Составляю уравнения для блока и лифта\",\"en\":\"I set up pulley and lift equations\"},[\"T1_2M05\",\"T1_2P03\",\"T1_2P04\",\"T1_2P06\",\"T1_2P10\"]],[{\"uz\":\"O‘lchovdan xulosa chiqaraman\",\"ru\":\"Делаю вывод по измерениям\",\"en\":\"I draw conclusions from measurements\"},[\"T1_2M04\",\"T1_2M06\",\"T1_2P07\",\"T1_2P11\"]]]},{\"n\":\"1.3\",\"nom\":\"Задачи: равнодействующая сила, масса и ускорение\",\"mv\":[[\"F10-B01-M03-T01\",1],[\"F10-B01-M03-T02\",1],[\"F10-B01-M03-T03\",1],[\"F10-B01-M03-T04\",1],[\"F10-B01-M03-T05\",1],[\"F10-B01-M03-T06\",1],[\"F10-B01-M03-T07\",2]],\"r\":[\"F10-B01-M03-R1\"],\"q\":\"F10-B01-M03\",\"lab\":\"1.3\",\"P\":[{\"id\":\"T1_3M01\",\"nom\":\"Ящик на льду\",\"dar\":\"A\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3M02\",\"nom\":\"Рывок на полторы секунды\",\"dar\":\"A\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3M03\",\"nom\":\"Нужная сила\",\"dar\":\"B\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3M04\",\"nom\":\"Со стороны тяжёлого груза\",\"dar\":\"B\",\"tur\":\"Экспериментальное\"},{\"id\":\"T1_3M05\",\"nom\":\"Разгон лифта\",\"dar\":\"D\",\"tur\":\"Техника\"},{\"id\":\"T1_3M06\",\"nom\":\"Масса по таблице\",\"dar\":\"D\",\"tur\":\"С таблицей\"},{\"id\":\"T1_3P01\",\"nom\":\"Каково трение?\",\"dar\":\"A\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3P02\",\"nom\":\"Показание весов\",\"dar\":\"A\",\"tur\":\"Техника\"},{\"id\":\"T1_3P03\",\"nom\":\"Сила, разгоняющая гр",
+  "yangi": "ываю силы по двум осям\",\"en\":\"I write forces along two axes\"},[\"T1_2M02\",\"T1_2P01\",\"T1_2P05\",\"T1_2P09\"]],[{\"uz\":\"Ishqalanish bilan tezlanishni topaman\",\"ru\":\"Нахожу ускорение с трением\",\"en\":\"I find acceleration with friction\"},[\"T1_2M01\",\"T1_2M03\",\"T1_2P02\",\"T1_2P08\",\"T1_2P12\"]],[{\"uz\":\"Blok va lift tenglamalarini tuzaman\",\"ru\":\"Составляю уравнения для блока и лифта\",\"en\":\"I set up pulley and lift equations\"},[\"T1_2M05\",\"T1_2P03\",\"T1_2P04\",\"T1_2P06\",\"T1_2P10\"]],[{\"uz\":\"O‘lchovdan xulosa chiqaraman\",\"ru\":\"Делаю вывод по измерениям\",\"en\":\"I draw conclusions from measurements\"},[\"T1_2M04\",\"T1_2M06\",\"T1_2P07\",\"T1_2P11\"]]]},{\"n\":\"1.3\",\"nom\":\"Задачи: равнодействующая сила, масса и ускорение\",\"mv\":[[\"F10-B01-M03-T01\",1],[\"F10-B01-M03-T02\",1],[\"F10-B01-M03-T03\",1],[\"F10-B01-M03-T04\",1],[\"F10-B01-M03-T05\",1],[\"F10-B01-M03-T06\",1],[\"F10-B01-M03-T07\",2]],\"r\":[\"F10-B01-M03-R1\"],\"q\":\"F10-B01-M03\",\"lab\":\"1.3\",\"P\":[{\"id\":\"T1_3M01\",\"nom\":\"Ящик на льду\",\"dar\":\"A\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3M02\",\"nom\":\"Рывок на полторы секунды\",\"dar\":\"A\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3M03\",\"nom\":\"Нужная сила\",\"dar\":\"B\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3M04\",\"nom\":\"Со стороны тяжёлого груза\",\"dar\":\"B\",\"tur\":\"Экспериментальное\"},{\"id\":\"T1_3M05\",\"nom\":\"Разгон лифта\",\"dar\":\"D\",\"tur\":\"Техника\"},{\"id\":\"T1_3M06\",\"nom\":\"Масса по таблице\",\"dar\":\"D\",\"tur\":\"С таблицей\"},{\"id\":\"T1_3P01\",\"nom\":\"Каково трение?\",\"dar\":\"A\",\"tur\":\"Из жизни\"},{\"id\":\"T1_3P02\",\"nom\":\"Показание весов\",\"dar\":\"A\",\"tur\":\"Техника\"},{\"id\":\"T1_3P03\",\"nom\":\""
+ },
+ {
+  "fayl": "en-oqituvchi.html",
+  "eski": "</td><td>T = 2π√(R/a) = 6.28 · √(3 ÷ 1.5) ≈ 8.89 s.<br>A gentle start, handles and belts, the difference between outer and inner",
+  "yangi": "</td><td>T = 2π√(R/a) = 6.28 · √(3 ÷ 1.5) ≈ 8.88 s.<br>A gentle start, handles and belts, the difference between outer and inner"
+ },
+ {
+  "fayl": "en-oqituvchi.html",
+  "eski": "<td><b>26.2 km/s</b>",
+  "yangi": "<td><b>25 km/s</b>"
+ },
+ {
+  "fayl": "en-oqituvchi.html",
+  "eski": "<tr><td>In a heat-driven cooler the material changed by 13 °C and the component by 4 °C. What percentage of the material’s temperature change is ",
+  "yangi": "<tr><td>In a heat-driven cooler the temperature of the material changed by 13 °C and that of the component by 4 °C. What percentage of the material’s temperature change is "
+ },
+ {
+  "fayl": "en-oqituvchi.html",
+  "eski": "</td><td>Field from a graph</td>",
+  "yangi": "</td><td>Charge from a graph</td>"
+ },
+ {
+  "fayl": "haqida.html",
+  "eski": "</td><td>Havodan CO₂ ni terib oladigan kristall</td>",
+  "yangi": "</td><td>CO₂ ni terib oladigan kristall</td>"
+ },
+ {
+  "fayl": "haqida.html",
+  "eski": "hlaydi. U ham bo‘lmasa, faqat subtitr ko‘rsatiladi va bu ekranda ochiq yoziladi.</li>",
+  "yangi": "hlaydi. U ham bo‘lmasa, faqat subtitr ko‘rsatiladi va bu ekranda ochiq yoziladi. Mavzu sahifalaridagi ovozli bayon ham shu ovozlarda o‘qiladi, o‘qilayotgan joy matnda belgilab boriladi. Bayon fayli ochilmasa, xabar va «Qayta urinish» tugmasi chiqadi.</li>"
+ },
+ {
+  "fayl": "oqituvchi.html",
+  "eski": "</td><td>T = 2π√(R/a) = 6,28 · √(3 : 1,5) ≈ 8,89 s.<br>Tezlanish asta oshishi, tutqich va kamar, chetdagi va ichki o‘rindiqlar f",
+  "yangi": "</td><td>T = 2π√(R/a) = 6,28 · √(3 : 1,5) ≈ 8,88 s.<br>Tezlanish asta oshishi, tutqich va kamar, chetdagi va ichki o‘rindiqlar f"
+ },
+ {
+  "fayl": "oqituvchi.html",
+  "eski": "<td><b>26,2 km/s</b>",
+  "yangi": "<td><b>25 km/s</b>"
+ },
+ {
+  "fayl": "oqituvchi.html",
+  "eski": "<b>Amaliy topshiriq.</b> 1 kg suvni 40 cm tayoqning uchiga osing va ikki uchidan ip bilan tuting. Yuk chap ipdan 10 cm da bo‘lsa, o‘ng ip qancha ku",
+  "yangi": "<b>Amaliy topshiriq.</b> 1 kg suvni 40 cm li tayoqqa osing, tayoqni ikki uchidan ip bilan tuting. Yuk chap ipdan 10 cm da bo‘lsa, o‘ng ip qancha ku"
+ },
+ {
+  "fayl": "oqituvchi.html",
+  "eski": "<tr><td>Issiqlik bilan ishlaydigan sovitkichda material 13 °C ga, ulangan qism 4 °C ga o‘zgardi. Bu material harorati o‘zgarishining necha foizi?</td>",
+  "yangi": "<tr><td>Issiqlik bilan ishlaydigan sovitkichda material harorati 13 °C ga, ulangan qism harorati 4 °C ga o‘zgardi. Bu material harorati o‘zgarishining necha foizi?</td>"
+ },
+ {
+  "fayl": "oqituvchi.html",
+  "eski": "</td><td>Grafikdan maydon</td>",
+  "yangi": "</td><td>Grafikdan zaryad</td>"
+ },
+ {
+  "fayl": "ru-haqida.html",
+  "eski": "</td><td>Испытание крыла CATNLF, НASA, 23.06.2026. <a href=\"https://www.nasa.gov/centers-and-facilities/armstrong/",
+  "yangi": "</td><td>Испытание крыла CATNLF, NASA, 23.06.2026. <a href=\"https://www.nasa.gov/centers-and-facilities/armstrong/"
+ },
+ {
+  "fayl": "ru-haqida.html",
+  "eski": "ва. Если нет и его, показываются только субтитры, и на экране это прямо указано.</li>",
+  "yangi": "ва. Если нет и его, показываются только субтитры, и на экране это прямо указано. Озвученный урок на страницах тем читают те же голоса, читаемое место выделяется в тексте. Если файл урока не открывается, появляются сообщение и кнопка «Повторить попытку».</li>"
+ },
+ {
+  "fayl": "ru-oqituvchi.html",
+  "eski": "</td><td>T = 2π√(R/a) = 6,28 · √(3 : 1,5) ≈ 8,89 с.<br>Плавный разгон, поручни и ремни, разница между внешними и внутренними мес",
+  "yangi": "</td><td>T = 2π√(R/a) = 6,28 · √(3 : 1,5) ≈ 8,88 с.<br>Плавный разгон, поручни и ремни, разница между внешними и внутренними мес"
+ },
+ {
+  "fayl": "ru-oqituvchi.html",
+  "eski": "<td><b>26,2 км/с</b>",
+  "yangi": "<td><b>25 км/с</b>"
+ },
+ {
+  "fayl": "ru-oqituvchi.html",
+  "eski": "</td><td>Поле по графику</td>",
+  "yangi": "</td><td>Заряд по графику</td>"
+ }
+]

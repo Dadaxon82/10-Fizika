@@ -1,0 +1,281 @@
+{
+ "rasm": [
+  {
+   "rasm": "img/f-c970496cec9e13ee.webp",
+   "sahifa": [
+    "en-mashq-2-4.html",
+    "en-mavzu-2-4.html",
+    "mashq-2-4.html",
+    "mavzu-2-4.html",
+    "ru-mashq-2-4.html",
+    "ru-mavzu-2-4.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Kosmik kema raketa tashuvchi bilan startda",
+     "keyin": "Muzey zalida turgan kosmik kema"
+    },
+    "ru": {
+     "oldin": "Космический корабль на старте",
+     "keyin": "Космический корабль в зале музея"
+    },
+    "en": {
+     "oldin": "A spacecraft at launch",
+     "keyin": "A spacecraft on display in a museum hall"
+    }
+   },
+   "yozuv": {
+    "uz": {
+     "oldin": "<b>Start.</b> Dvigatellar kemaga taxminan",
+     "keyin": "<b>Kosmik kema.</b> Dvigatellar unga taxminan"
+    },
+    "ru": {
+     "oldin": "<b>Старт.</b> Двигатели должны разогнать корабль примерно",
+     "keyin": "<b>Космический корабль.</b> Двигатели должны разогнать его примерно"
+    },
+    "en": {
+     "oldin": "<b>Launch.</b> The engines must give the craft an",
+     "keyin": "<b>A spacecraft.</b> The engines must give it an"
+    }
+   }
+  },
+  {
+   "rasm": "img/f-396f8af3eacc06e1.webp",
+   "sahifa": [
+    "en-masala-6-1.html",
+    "en-mashq-6-1.html",
+    "en-mavzu-6-1.html",
+    "masala-6-1.html",
+    "mashq-6-1.html",
+    "mavzu-6-1.html",
+    "ru-masala-6-1.html",
+    "ru-mashq-6-1.html",
+    "ru-mavzu-6-1.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Qozondan chiqayotgan bug‘",
+     "keyin": "Odam tuxumlarni bug‘da pishirmoqda"
+    },
+    "ru": {
+     "oldin": "Пар над кастрюлей",
+     "keyin": "Человек варит яйца на пару"
+    },
+    "en": {
+     "oldin": "Steam above a pot",
+     "keyin": "A person cooking eggs in steam"
+    }
+   },
+   "yozuv": {
+    "uz": {
+     "oldin": "<b>Bug‘ qopqoqni ko‘taradi.</b> Bu ham gazning ishi.",
+     "keyin": "<b>Issiq bug‘.</b> U qozon qopqog‘ini ko‘tarsa, bu ham gazning ishi."
+    },
+    "ru": {
+     "oldin": "<b>Пар приподнимает крышку.</b> Это тоже работа газа.",
+     "keyin": "<b>Горячий пар.</b> Если он приподнимает крышку кастрюли, это тоже работа газа."
+    },
+    "en": {
+     "oldin": "<b>Steam lifts a lid.</b> That too is work done by a gas.",
+     "keyin": "<b>Hot steam.</b> If it lifts the lid of a pot, that too is work done by a gas."
+    }
+   }
+  },
+  {
+   "rasm": "img/f-039bbfdc186a0f53.webp",
+   "sahifa": [
+    "en-masala-1-4.html",
+    "en-mashq-1-4.html",
+    "en-mavzu-1-4.html",
+    "masala-1-4.html",
+    "mashq-1-4.html",
+    "mavzu-1-4.html",
+    "ru-masala-1-4.html",
+    "ru-mashq-1-4.html",
+    "ru-mavzu-1-4.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Quvurdan otilib chiqayotgan suv oqimi",
+     "keyin": "Qoyalar orasidan otilib chiqayotgan suv oqimi"
+    },
+    "ru": {
+     "oldin": "Струя воды, вытекающая из трубы",
+     "keyin": "Струя воды, бьющая из скального ущелья"
+    },
+    "en": {
+     "oldin": "A stream of water leaving a pipe",
+     "keyin": "A stream of water rushing out of a rock gorge"
+    }
+   }
+  },
+  {
+   "rasm": "img/f-1cec3ed51453576c.webp",
+   "sahifa": [
+    "en-mashq-3-5.html",
+    "en-mavzu-3-5.html",
+    "mashq-3-5.html",
+    "mavzu-3-5.html",
+    "ru-mashq-3-5.html",
+    "ru-mavzu-3-5.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Uchayotgan samolyot qanoti",
+     "keyin": "Aeroportda turgan samolyot qanoti"
+    },
+    "ru": {
+     "oldin": "Крыло летящего самолёта",
+     "keyin": "Крыло самолёта, стоящего в аэропорту"
+    },
+    "en": {
+     "oldin": "The wing of a plane in flight",
+     "keyin": "The wing of a plane standing at an airport"
+    }
+   }
+  },
+  {
+   "rasm": "img/f-8de114c9789dffda.webp",
+   "sahifa": [
+    "en-mashq-5-4.html",
+    "en-mavzu-5-4.html",
+    "mashq-5-4.html",
+    "mavzu-5-4.html",
+    "ru-mashq-5-4.html",
+    "ru-mavzu-5-4.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Suv ostidagi g‘avvos",
+     "keyin": "G‘avvosning yuzi: niqob va nafas olish asbobi"
+    },
+    "ru": {
+     "oldin": "Дайвер под водой",
+     "keyin": "Лицо дайвера: маска и дыхательный аппарат"
+    },
+    "en": {
+     "oldin": "A diver under water",
+     "keyin": "The face of a diver with a mask and a breathing regulator"
+    }
+   }
+  },
+  {
+   "rasm": "img/f-5c6b5876873bd25a.webp",
+   "sahifa": [
+    "en-masala-5-4.html",
+    "en-mashq-5-4.html",
+    "en-mavzu-5-4.html",
+    "masala-5-4.html",
+    "mashq-5-4.html",
+    "mavzu-5-4.html",
+    "ru-masala-5-4.html",
+    "ru-mashq-5-4.html",
+    "ru-mavzu-5-4.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Avtomobil shinalari",
+     "keyin": "Taxlab qo‘yilgan shinalar va mototsikl"
+    },
+    "ru": {
+     "oldin": "Автомобильные шины",
+     "keyin": "Стопка шин и мотоцикл"
+    },
+    "en": {
+     "oldin": "Car tyres",
+     "keyin": "A stack of tyres and a motorcycle"
+    }
+   }
+  },
+  {
+   "rasm": "img/f-a0405a9175efcedb.webp",
+   "sahifa": [
+    "en-masala-5-6.html",
+    "en-mashq-5-6.html",
+    "en-mavzu-5-6.html",
+    "masala-5-6.html",
+    "mashq-5-6.html",
+    "mavzu-5-6.html",
+    "ru-masala-5-6.html",
+    "ru-mashq-5-6.html",
+    "ru-mavzu-5-6.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Osmondagi sharlar",
+     "keyin": "Xona shiftidagi havo sharlari"
+    },
+    "ru": {
+     "oldin": "Шары в небе",
+     "keyin": "Воздушные шары под потолком комнаты"
+    },
+    "en": {
+     "oldin": "Balloons in the sky",
+     "keyin": "Balloons under the ceiling of a room"
+    }
+   }
+  },
+  {
+   "rasm": "img/f-5cd7fe5bbb174524.webp",
+   "sahifa": [
+    "en-masala-8-4.html",
+    "en-mashq-8-4.html",
+    "en-mavzu-8-4.html",
+    "masala-8-4.html",
+    "mashq-8-4.html",
+    "mavzu-8-4.html",
+    "ru-masala-8-4.html",
+    "ru-mashq-8-4.html",
+    "ru-mavzu-8-4.html"
+   ],
+   "muqobil_matn": {
+    "uz": {
+     "oldin": "Batareyalar",
+     "keyin": "Noutbuk batareyasi"
+    },
+    "ru": {
+     "oldin": "Батарейки",
+     "keyin": "Аккумулятор ноутбука"
+    },
+    "en": {
+     "oldin": "Batteries",
+     "keyin": "A laptop battery"
+    }
+   }
+  }
+ ],
+ "ovoz": [
+  {
+   "mavzu": "2-4",
+   "joy": "@kirish 3",
+   "uz": {
+    "oldin": "Fotosuratda raketaning starti ko‘rsatilgan. Dvigatellar kemaga taxminan",
+    "keyin": "Fotosuratda muzeydagi kosmik kema ko‘rsatilgan. Dvigatellar unga taxminan"
+   },
+   "ru": {
+    "oldin": "На фотографии старт ракеты. Двигатели должны разогнать корабль примерно",
+    "keyin": "На фотографии космический корабль в музее. Двигатели должны разогнать его примерно"
+   },
+   "en": {
+    "oldin": "The photograph shows a rocket launch. The engines must give the craft an",
+    "keyin": "The photograph shows a spacecraft in a museum. The engines must give it an"
+   }
+  },
+  {
+   "mavzu": "6-1",
+   "joy": "@n3 5",
+   "uz": {
+    "oldin": "Fotosuratda bug‘ qopqoqni ko‘tarmoqda. Bu ham gazning ishi.",
+    "keyin": "Fotosuratda issiq bug‘ ko‘rsatilgan. U qozon qopqog‘ini ko‘tarsa, bu ham gazning ishi."
+   },
+   "ru": {
+    "oldin": "На фотографии пар приподнимает крышку. Это тоже работа газа.",
+    "keyin": "На фотографии горячий пар. Если он приподнимает крышку кастрюли, это тоже работа газа."
+   },
+   "en": {
+    "oldin": "The photograph shows steam lifting a lid. That too is work done by a gas.",
+    "keyin": "The photograph shows hot steam. If it lifts the lid of a pot, that too is work done by a gas."
+   }
+  }
+ ]
+}

@@ -1,1 +1,1 @@
-/* ru-RU-SvetlanaNeural: sun'iy ovoz */(window.F10_OVOZ??=[]).push({"src":"ovoz/q/8-1-ru.mp3","t":{"T8_1M05-y0":[0.0,4.79],"T8_1P04-y0":[4.99,5.39],"x-T8_1P04e0":[10.58,4.6],"T8_1M03-1":[15.38,10.21]}})
+/* ru-RU-SvetlanaNeural: sun'iy ovoz */(window.F10_OVOZ??=[]).push({"src":"ovoz/q/8-1-ru.mp3","t":{"T8_1M05-y0":[0.0,4.79],"T8_1P04-y0":[4.99,5.39],"x-T8_1P04e0":[10.58,4.6],"T8_1M03-1":[15.38,10.21],"T8_1P06-y0":[25.79,4.89],"T8_1P11-y0":[30.88,4.53]}})

@@ -1,0 +1,12 @@
+[
+[
+"/masala.js",
+"Math.abs(i-t)<=e*Math.max(Math.abs(t),1e-12)",
+"Math.abs(i-t)<=e*(Math.abs(t)||1e-12)"
+],
+[
+"/masala.js",
+"!un(T.v*(T.u&&T.u!==\"\"?Ae[T.u].k:1),A.v*Ae[A.u].k,1e-6)",
+"!un(T.v*(T.u&&T.u!==\"\"?Ae[T.u].k:1),A.v*Ae[A.u].k,/eV$/.test(A.u)?.002:1e-6)"
+]
+]
