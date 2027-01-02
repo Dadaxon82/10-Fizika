@@ -3,7 +3,7 @@
 Yangilangan: 2027-01-02. Boshlang‘ich versiya: `e8efe69` va uning ustidagi commit qilinmagan nusxa (2026-12-29 da egasi uni oraliq holatda `b229bcf` bilan saqlagan).
 **yuqori** — o‘quvchi noto‘g‘ri ma’lumot oladi yoki funksiya ishlamaydi; **o‘rta** — ishlaydi, lekin mazmun, til yoki belgi xato; **past** — ko‘rinish yoki qulaylik.
 
-Tuzatilgan: 102 ta. Ochiq: 6 ta (hammasi past darajali). Bundan tashqari, cheklovlar bo‘limiga qarang.
+Tuzatilgan: 110 ta. Ochiq: 4 ta (hammasi past darajali). Bundan tashqari, cheklovlar bo‘limiga qarang.
 
 ## A. 1.1-mavzu (1-bosqich): tuzatildi va qayta sinaldi
 
@@ -62,7 +62,7 @@ Tuzatilgan: 102 ta. Ochiq: 6 ta (hammasi past darajali). Bundan tashqari, cheklo
 - **Manzil:** `mavzu-N-N`, `ru-mavzu-N-N`, `en-mavzu-N-N` (1.2–8.4).
 - **Takrorlash:** sahifani oching, ovoz tugmasini qidiring.
 - **Sabab:** bayon sahifalariga yozuv ham, pleyer ham ulanmagan.
-- **Tuzatish:** tasdiqlangan 1.1 namunasi tatbiq etildi: 1 875 MP3, 150 manifest, 8 196 segment.
+- **Tuzatish:** tasdiqlangan 1.1 namunasi tatbiq etildi: 1 875 MP3, 150 manifest, 8 313 bo‘lak (117 tasi F10-159 da qo‘shilgan).
 - **Oldin → keyin:** ovozli bayon 1/51 → 51/51 (har tilda).
 - **Dalil:** `audio.csv`, `natija/pley-f.jsonl`, `natija/segm-*.jsonl`.
 
@@ -71,7 +71,7 @@ Tuzatilgan: 102 ta. Ochiq: 6 ta (hammasi past darajali). Bundan tashqari, cheklo
 - **Takrorlash:** `ru-mashq-1-2.html` da testni belgilamasdan «Проверить»ni bosing → «Javob berilgan: 0/2…».
 - **Sabab:** tarjima lug‘ati bor, uni ishga tushiradigan obyekt yo‘q edi (F10-002 bilan bir xil sabab).
 - **Tuzatish:** `js/til.js` 310 ta RU va EN sahifaga ulandi.
-- **Oldin → keyin:** brauzerda ko‘ringan matnlar skaneri: 408 sahifa, 125 849 matn → o‘zbekcha qoldiq 0.
+- **Oldin → keyin:** brauzerda ko‘ringan matnlar skaneri: 408 sahifa, 126 243 matn → o‘zbekcha qoldiq 0.
 - **Dalil:** `natija/til-t1.jsonl`, yakuniy: `natija/til-f.jsonl`.
 
 ### F10-102 · yuqori · To‘g‘ri javob birligi bilan yozilsa, qabul qilinmasdi
@@ -802,6 +802,70 @@ Tuzatilgan: 102 ta. Ochiq: 6 ta (hammasi past darajali). Bundan tashqari, cheklo
 - **Oldin → keyin:** 968 sahnadagi 2 273 strelka o‘lchandi. Yo‘nalishi ko‘rinmaydigan kalta strelka: 4 → 0; nuqtasi aytilmagan karta: 9 → 0.
 - **Dalil:** `natija/tayanch-oldin.json`, `natija/tayanch-f.json`, `natija/strelka-izoh.json`.
 
+### F10-159 · past · 39 mavzuning «Amaliy topshiriq» savoli faqat o‘qituvchi sahifasida edi
+- **Manzil:** 2.5 va 3.1–8.4 mavzularining 117 bayoni, uch tilda.
+- **Takrorlash:** `mavzu-3-1.html` ning 5-bo‘limini oching: amaliy topshiriq yo‘q, `oqituvchi.html` da esa uning savoli va javobi bor.
+- **Sabab:** boshlang‘ich nusxada topshiriq faqat 12 mavzuning darsiga (1.1–2.4, 2.6) qo‘yilgan.
+- **Tuzatish:** egasining qarori bilan har bir darsning «O‘lchash noaniqligi» bo‘limiga savol, javob maydoni va yechim qo‘shildi, ko‘rinishi avvalgi 12 darsdagidek. Savol ovozda ham o‘qiladi: shu bo‘limlar qayta yozildi (117 fayl, nomi `-v2` bilan tugaydi), eski yozuvlari olib tashlandi. Yangi savolning belgisi o‘z kaliti bilan saqlanadi (`js/darslik7.js`), shuning uchun oldin yechilgan savollarning ✓ belgisi siljimaydi.
+- **Oldin → keyin:** amaliy topshirig‘i bor dars: 12/51 → 51/51 (har tilda). 39 javobning hammasi mustaqil hisobga mos. Eski nusxada yechilgan 498 savolning ✓ belgisi yangi nusxada o‘z joyida qoldi.
+- **Dalil:** `dalil/amaliy.json`, `natija/amaliy-saqlash.json`, `natija/dars-mavzu-f-1.json`, `skrin/amaliy-oldin.jpg`, `skrin/amaliy-keyin.jpg`.
+
+### F10-166 · past · «Darslik haqida» sahifasidagi buyruqlar ishlamasdi
+- **Manzil:** `haqida.html`, `ru-haqida.html`, `en-haqida.html`, 8-bo‘lim.
+- **Takrorlash:** loyiha papkasida `npm install` buyrug‘ini bering: `package.json` topilmaydi. Windows’da `python3 -m http.server 8010` ham «Python was not found» javobini beradi.
+- **Sabab:** sahifalarning manba kodlari va yig‘ish sozlamasi papkada yo‘q; Windows’da Python odatda `python` nomi bilan o‘rnatiladi, `python3` buyrug‘i bo‘lmaydi.
+- **Tuzatish:** egasining qarori bilan qayta yig‘ish qatori (`npm install`, `npm run build`, `npm test`) uch tildan olib tashlandi. Server buyrug‘i `python -m http.server 8010` ga almashtirildi, macOS va Linux uchun `python3` qavsda yozildi. 10-bo‘limdagi jadvalda dalil sifatida yozilgan `tests/…` fayllarining nomi muallifning 1.1 bo‘yicha oldingi hisobotidan qolgan, ular buyruq emas, shuning uchun tegilmadi.
+- **Oldin → keyin:** ishlamaydigan buyruqli qator: har sahifada 2 → 0. Yangi buyruq Windows’da sinaldi: sahifa va MP3 ochildi.
+- **Dalil:** `dalil/amaliy.json`, `skrin/amaliy-oldin.jpg`, `skrin/amaliy-keyin.jpg`.
+
+### F10-199 · past · 5.8 ning ruscha bayonida ovoz sahifadagi bitta so‘zni aytmasdi
+- **Manzil:** `ru-mavzu-5-8.html`, kirish bo‘limi.
+- **Takrorlash:** kirish bo‘limini tinglang: sahifada «…и… капля отрывается» yozilgan, ovozda «капля» so‘zi yo‘q.
+- **Sabab:** sahifadagi gap tahrirlangan, ovoz esa avvalgi matndan yozilgan.
+- **Tuzatish:** bo‘lim sahifadagi matn bilan qayta yozildi (`ovoz/b/5-8/ru-kirish-v2.mp3`).
+- **Oldin → keyin:** matni sahifadagidan farq qiladigan bo‘lak: 1 → 0 (8 196 bo‘lak solishtirildi).
+- **Dalil:** `dalil/amaliy.json`, `audio.csv`.
+
+### F10-200 · past · O‘qituvchi sahifasidagi 8 ta amaliy savol to‘liq yoki aniq yozilmagan
+- **Manzil:** 3.3, 3.5, 4.4, 4.6, 5.5, 5.8, 7.3, 7.6 mavzularining 16 ta yozuvi, uch tilda.
+- **Takrorlash:** `oqituvchi.html` da 3.3 ning amaliy topshirig‘ini o‘qing: tayoqning og‘irligi haqida gap yo‘q, javobda esa u hisobga olinmagan. 5.5 da C nima ekani aytilmagan.
+- **Sabab:** savollar juda qisqa yozilgan.
+- **Tuzatish:** 3.3 da tayoq yengil, 5.5 da C — aylana uzunligi, 5.8 da tomchi suvniki ekani aytildi. 4.6 ning o‘zbekchasida butilka o‘rniga tubi yopiq naycha yozildi (rus va ingliz matnidagidek). 4.4 ruschada birlik rus harflariga o‘tdi. 7.6 ga kondensator oyoqlariga tegmaslik haqida ogohlantirish qo‘shildi. 3.5 inglizcha va 7.3 o‘zbekcha gaplar ravonlashtirildi. Javoblar o‘zgarmadi.
+- **Oldin → keyin:** aniqlashtirilgan yozuv: 16. Darsdagi va o‘qituvchi sahifasidagi 117 savol matni bir xil.
+- **Dalil:** `dalil/amaliy.json`, `tahrir.csv`.
+
+### F10-201 · yuqori · 1.5 bayonidagi taxmin savolining variantlari bitta belgigacha qirqilgan
+- **Manzil:** `mavzu-1-5.html`, `ru-mavzu-1-5.html`, `en-mavzu-1-5.html`, «7 qadam» rejasining 2-qadami.
+- **Takrorlash:** «Shar 25° da 6 m ga tushdi. Xuddi shu tezlikda yana qaysi burchakda 6 m ga tushadi?» savolini oching: variantlar o‘zbekcha «6, 5, 7, 4», ruscha «5, 0, 5, 5», inglizcha «°, °, °, °».
+- **Sabab:** harflardan ko‘rinishicha, variant matni uch tilli ro‘yxat o‘rniga bitta satr bo‘lgan, sahifa yig‘ilganda undan til raqamiga mos bitta harf olingan.
+- **Tuzatish:** uch tilda 65°, 50°, 75°, 45° yozildi. Tuzatish loyiha papkasiga boshqa ish oynasidan kelgan, bu yerda tekshirilib, commitga kiritildi. Avvalgi sinovlar variantning o‘qilishini emas, to‘g‘ri deb belgilanganini tekshirgani uchun buni ko‘rsatmagan.
+- **Oldin → keyin:** to‘g‘ri javob 65° (ikki burchak yig‘indisi 90°) uch tilda o‘qiladi. Uch til sahifalari matnma-matn solishtirildi: 624 sahifa, 139 482 matn, shunday qirqilgan joy boshqa yo‘q. Hamma savolning 29 052 varianti orasida bo‘sh yoki takrorlangani ham yo‘q.
+- **Dalil:** `dalil/qirqilgan.json`, `natija/variantlar.json`, `skrin/1-5-variantlar.jpg`.
+
+### F10-202 · o‘rta · Rang o‘tishli (gradient) fondagi tugma va belgilarda matn kontrasti past
+- **Manzil:** 153 mashq sahifasidagi «Masalalar daftariga o‘tish →»; hamma sahifadagi bo‘lim raqami, «7 qadam»ning faol bosqichi, «Tekshirish», «Bajardim, tekshir», «Keyingi qadam» tugmalari va bayonning ijro paytidagi tugmasi.
+- **Takrorlash:** tungi rejimda `mashq-2-5.html` ning oxiridagi tugmani o‘qing.
+- **Sabab:** gradientning och uchi (#06b6d4, #0891b2) oq matnga yetarli to‘q emas; mashq tugmasida oq rangni `css/f10.css` dagi umumiy qoida bekor qilgan. Avvalgi sinov faqat tekis fonni o‘lchagan, mashq tugmasini boshqa ish oynasi topgan.
+- **Tuzatish:** besh qoidada gradientning och uchi #0e7490 qilindi, tugma matni oq bo‘lib qoldi (`css/styles.css`, `darslik.css`, `v3.css`, `f10.css`). Joylashuv o‘zgarmagan.
+- **Oldin → keyin:** mashq tugmasi: tungi 1,8, kunduzgi 3,2 → 5,2; faol bosqich 3,0, bo‘lim raqami 3,1, asosiy tugmalar 4,0 → 5,2 (talab 4,5). 624 sahifa ikki rejimda, 677 100 matn: yetarsizi 0.
+- **Dalil:** `dalil/kontrast.json`, `natija/kontrast2-f.jsonl`, `skrin/kontrast-tungi.jpg`.
+
+### F10-203 · yuqori · Tungi rejimda «Yordam» matnini o‘qib bo‘lmaydi
+- **Manzil:** `mashq-N-N`, `masala-N-N`, uch tilda: 306 sahifa.
+- **Takrorlash:** tungi rejimda `masala-2-5.html` ni oching, «Yordam»ni bosing: och sariq fonda och kulrang yozuv.
+- **Sabab:** `.yor` qutisining o‘z rangi bor, lekin ro‘yxat bandlariga bayonning umumiy rangi (`.doc-sec li`) tushgan.
+- **Tuzatish:** bandlar qutining o‘z rangini oladi, raqamlar chetga yopishmaydi (`css/masala.css`).
+- **Oldin → keyin:** kontrast 1,4 → 13,6 (talab 4,5). 51 mavzuning to‘rt turdagi sahifasida tugmalar bosilgandan keyingi matnlar o‘zbekcha sahifalarda ikki rejimda o‘lchandi (408 ko‘rinish, 3 977 649 o‘lchov): yetarsizi 0.
+- **Dalil:** `dalil/kontrast.json`, `natija/kontrast2-bos.jsonl`, `natija/yordam-f.json`, `skrin/kontrast-tungi.jpg`.
+
+### F10-204 · o‘rta · Kunduzgi rejimda sichqoncha ustiga kelganda test varianti ko‘rinmay qoladi
+- **Manzil:** bayon va mashqlardagi testlar, uch tilda: 306 sahifa.
+- **Takrorlash:** kunduzgi rejimda `mavzu-2-5.html` dagi test varianti ustiga sichqonchani olib boring: to‘q matn to‘q ko‘k fonda qoladi.
+- **Sabab:** `.quiz label:hover` faqat tungi rejim uchun yozilgan.
+- **Tuzatish:** kunduzgi rejim uchun och fon qo‘shildi (`css/darslik.css`).
+- **Oldin → keyin:** kontrast 1,1 → 11,9 (talab 4,5). 306 sahifadagi har bir testning birinchi savolida hamma variant ikki rejimda tekshirildi (3 372 ta): yetarsizi 0.
+- **Dalil:** `dalil/kontrast.json`, `natija/hover-test-f.jsonl`, `natija/kontrast-hover-f.json`.
+
 ## C. Ochiq
 
 | ID | Daraja | Muammo | Izoh |
@@ -810,8 +874,6 @@ Tuzatilgan: 102 ta. Ochiq: 6 ta (hammasi past darajali). Bundan tashqari, cheklo
 | F10-146 | past | 26 ta tashqi havola avtomatik tekshiruvda tasdiqlanmadi | 404 — 20 ta (19 tasi Flickr surat sahifasi, bittasi ltu.se yangiligi), 403 — 5 ta (sayt avtomatik so‘rovni rad etadi), sertifikat xatosi — 1 ta (med.stanford.edu). Ro‘yxat: `dalil/tashqi.json`. Rasmlarning o‘zi saytda bor, faqat manba havolasi. Ularni brauzerda qo‘lda ochib ko‘rish kerak |
 | F10-151 | past | Bayon testlarida javoblar ketma-ketligi 5 xil | 51 mavzuda atigi 5 xil kalit tartibi bor (A 174, B 130, C 132, D 176). Fizik xato emas; o‘zgartirilmadi, chunki talabda yo‘q |
 | F10-152 | past | Formula maydoni oraliq belgili yoki ikki tenglikli yozuvni qabul qilmaydi | Masalan maslahatda `F = mg = 98 N` ko‘rinishi bor, maydonga esa bitta ifoda yoziladi. 371 formuladan 238 tasi oraliq belgili, 105 tasi ikki tenglikli. Dastur bu haqda xabar beradi. Javob, birlik va hisob bosqichlari ishlaydi |
-| F10-159 | past | 39 mavzuning «Amaliy topshiriq» savoli faqat o‘qituvchi sahifasida bor | 2.5 va 3.1–8.4 mavzularida savol va javobi o‘qituvchi kalitida turibdi, darsning o‘zida yo‘q. Boshlang‘ich nusxada ham shunday edi. 39 ta javob mustaqil hisoblab tekshirildi, hammasi to‘g‘ri. Savollarni darsga qo‘shish yoki qo‘shmaslik muallifning qarori |
-| F10-166 | past | «Darslik haqida» sahifasidagi qayta yig‘ish buyruqlari bu papkada ishlamaydi | 8-bo‘limda `npm install`, `npm run build`, `npm test` yozilgan, papkada esa `package.json` va manba kodlari yo‘q. Tayyor sahifalarga ta’siri yo‘q. Manba kodlarini qo‘shish yoki gapni olib tashlash muallifning qarori |
 
 ## D. Cheklovlar
 
@@ -824,10 +886,10 @@ Quyidagilar nuqson emas, lekin xulosa chiqarishda hisobga olinishi kerak.
 | Boshqa brauzerlar | NOT_RUN | Hamma sinov Microsoft Edge’da (oynasiz rejimda) o‘tdi. Chrome, Firefox va Safari alohida sinalmadi |
 | Haqiqiy telefon | NOT_RUN | 390×844 — Edge’dagi mobil emulyatsiya. iPhone’da to‘liq ekran rejimi yo‘qligi shu funksiyani o‘chirib taqlid qilindi |
 | Maslahat va xabarlarni pauza qilish | — | Masala sharti, bayon va laboratoriya namoyishida pauza bor va har bir bo‘lagida sinaldi. Maslahat va javob izohi bitta qisqa gap (o‘rtacha 3–4 s, eng uzuni 14 s), ularda pauza tugmasi yo‘q. «Ovozli yordam» o‘chirilsa, darhol to‘xtaydi (306 sahifada sinaldi) |
-| Ovoz sifati | — | 1.1 yozuvlari 48 kbit/s, qolgan 50 mavzu 40 kbit/s (mono, 24 kHz). Siqish taxminan 10 kHz dan yuqori tovushlarni olib tashlaydi, nutq tushunarliligiga ta’siri odam tinglashi bilan tekshirilmagan. Sabab: sayt hajmi GitHub Pages chegarasidan (1 GB) oshmasligi kerak, hozir taxminan 0,84 GB, hisobotlar papkasi bilan 0,90 GB |
+| Ovoz sifati | — | 1.1 yozuvlari 48 kbit/s, qolgan 50 mavzu 40 kbit/s (mono, 24 kHz). Siqish taxminan 10 kHz dan yuqori tovushlarni olib tashlaydi, nutq tushunarliligiga ta’siri odam tinglashi bilan tekshirilmagan. Sabab: sayt hajmi GitHub Pages chegarasidan (1 GB) oshmasligi kerak, hozir taxminan 0,85 GB, hisobotlar papkasi bilan 0,91 GB |
 | Ovoz yaratish vositasi | — | edge-tts norasmiy vosita. Microsoft xizmatni o‘zgartirsa, yangi yozuv yaratish to‘xtashi mumkin, tayyor MP3 fayllarga ta’siri yo‘q |
 | 3D kamera masofasi | — | Surgich surilgandan keyingi sahna shu qiymat bilan yangidan ochilgan sahnaga solishtirilganda 499 kartaning 25 tasida (telefon ekranida 24 tasida) kamera 0,6 sahna birligigacha yaqinroq yoki uzoqroq turadi. Jismlar, strelkalar va burchaklar bir xil, hammasi kadr ichida |
 | 3D tezligi | NOT_RUN | Sinovlar videokartali kompyuterda o‘tdi: o‘lchangan laboratoriyada bir kadr 2 ms dan kam vaqtda chizildi. Kuchsiz telefondagi tezlik o‘lchanmagan |
-| Sinov kompyuterining yuklanishi | takrorlanmadi | Bo‘sh xotira 1–2 GB, protsessor 90 % band bo‘lganda bir necha sahifada sinov uzilib qoldi: uch marta sahifa yopildi, to‘rt marta fayl yuklanmadi (`ERR_NO_BUFFER_SPACE`), uch marta bosish 8 soniyada ulgurmadi, ikki laboratoriya namoyishida (4.4 o‘zbekcha, 8.1 inglizcha) tezlashtirilgan ovoz 6 soniya to‘xtab qoldi. Bayon pleyeri sinovida 8–14 sahifa bir vaqtda ochilganda 11 marta kutish vaqti tugadi yoki o‘lchov 1–2 soniya kechikdi (F10-105). Boshqa dastur videokarta xotirasini to‘ldirganda besh sahifada masala ovozi pauzadan keyin 4 soniya ichida yurmadi. 2027-01-02 02:25–02:45 da videokarta xotirasi yana to‘ldi (7,7/8,2 GB): brauzer 72 ta ko‘rinishda 3D ni vaqtincha to‘xtatdi, ikki sahifada sahna chizilmadi. Yana to‘rt o‘lchovda (bayonda uchta «Boshidan», namoyishda bitta bo‘lak) sahifa 0,5–1 soniya band bo‘lib, ovozning boshi kech ko‘rindi. Har biri kompyuter bo‘shaganda qaytarildi va toza o‘tdi; oxirgi yurishdagilar `resurs-xatolari.jsonl` da yozilgan |
+| Sinov kompyuterining yuklanishi | takrorlanmadi | Bo‘sh xotira 1–2 GB, protsessor 90 % band bo‘lganda bir necha sahifada sinov uzilib qoldi: uch marta sahifa yopildi, olti marta fayl yuklanmadi (`ERR_NO_BUFFER_SPACE`), uch marta bosish 8 soniyada, ikki marta aylantirish 5 soniyada ulgurmadi, ikki laboratoriya namoyishida (4.4 o‘zbekcha, 8.1 inglizcha) tezlashtirilgan ovoz 6 soniya to‘xtab qoldi. Bayon pleyeri sinovida 8–14 sahifa bir vaqtda ochilganda 11 marta kutish vaqti tugadi yoki o‘lchov 1–2 soniya kechikdi (F10-105). Boshqa dastur videokarta xotirasini to‘ldirganda besh sahifada masala ovozi pauzadan keyin 4 soniya ichida yurmadi. 2027-01-02 02:25–02:45 da videokarta xotirasi yana to‘ldi (7,7/8,2 GB): brauzer 72 ta ko‘rinishda 3D ni vaqtincha to‘xtatdi, ikki sahifada sahna chizilmadi. Yana to‘rt o‘lchovda (bayonda uchta «Boshidan», namoyishda bitta bo‘lak) sahifa 0,5–1 soniya band bo‘lib, ovozning boshi kech ko‘rindi. Shu kuni 09:15–10:15 da boshqa ish oynalarining sinovlari protsessorni 100 % band qilganda bayon pleyeri va pauza sinovining 8 qatorida sahifa 2–6 soniya javob bermay qoldi; ovoz shu paytda ham to‘g‘ri yurgan. Har biri qaytarildi va toza o‘tdi; oxirgi yurishdagilar `resurs-xatolari.jsonl` da yozilgan |
 | Bosma darslik | BLOCKED | Papkada darslikning o‘zi yo‘q, shuning uchun sahifa raqami bilan solishtirilmadi. Fizik mazmun mustaqil yechim va ochiq ilmiy manbalar bilan tekshirildi |
 | Tashqi havolalar | qisman | 219 manzildan 193 tasi 200 javobini berdi, 26 tasi tasdiqlanmadi (F10-146) |

@@ -20,6 +20,8 @@ async def korin(p,t=5000):
         if (q['mos'] and q['korinadi']) or q['ms']>t: return q
         await p.wait_for_timeout(100)
 LABH="(()=>{const w=document.querySelector('.lab-wrap iframe').contentWindow,g=k=>w.document.getElementById(k);return {tayyor:!!(w.F10LAB&&g('d-play')&&!g('d-play').disabled),nom:g('d-play')?.textContent,stop:g('d-stop')?.disabled}})()"
+# ovoz joyi sahifaning o'zida, «seeking» hodisasida yoziladi: sahifa 3D ni yuklash bilan 1–3 s band bo'lsa ham ovozning boshi ko'rinadi
+BOSH="(()=>{window.__bq=null;const a=F10B.ovoz,f=()=>{a.removeEventListener('seeking',f);window.__bq={t:a.currentTime,seg:F10B.holat().seg}};a.addEventListener('seeking',f)})()"
 async def one(br,port,t,l,w,h,th):
     N=NOM[l]; B=manifest(t,l); r={'mavzu':t,'til':l,'olcham':f'{w}x{h}','rejim':th}; X={}; ok=lambda k,v,**d: X.__setitem__(k,dict(ok=bool(v),**d)); mob=w<768; t0=time.time()
     c=await ctx(br,w,h,th); p=await c.new_page(); log=watch(p); mp3=[]; p.on('request',lambda q: mp3.append(q.url.split('/10-Fizika/')[-1]) if '/ovoz/b/' in q.url and '.mp3' in q.url else None)
@@ -31,7 +33,7 @@ async def one(br,port,t,l,w,h,th):
         await bos('.voice-btn'); await hol(p,'ijro'); o=await yur(p); y=await yorliq(p); ok('Ijro',o>.25 and y[0].endswith(': '+N['pauza']) and y[1]==N['pauza'],osish=o)
         await bos('.bayon .main'); await hol(p,'pauza'); await p.wait_for_timeout(120); o=await osish(p,300); y=await yorliq(p); ok('Pauza',o==0 and y[1]==N['davom'],osish=o)
         a=await p.evaluate('F10B.ovoz.currentTime'); await bos('.bayon .main'); await hol(p,'ijro'); o=await yur(p); ok('Davom ettirish',o>.2 and await p.evaluate('F10B.ovoz.currentTime')>a,osish=o)
-        k=list(B[0]['t'])[-1]; await p.evaluate(f"F10B.ovoz.currentTime={B[0]['t'][k][0]+.1}"); await p.wait_for_function(f"F10B.holat().seg==={k!r}",timeout=6000); await bos('.bayon [data-b=bosh]'); await p.wait_for_function('F10B.ovoz.currentTime<1.2',timeout=5000); await hol(p,'ijro'); q=await p.evaluate(H); ok('Boshidan tinglash',q['seg']==list(B[0]['t'])[0] and q['t']<1.5,t=round(q['t'],2))
+        k=list(B[0]['t'])[-1]; await p.evaluate(f"F10B.ovoz.currentTime={B[0]['t'][k][0]+.1}"); await p.wait_for_function(f"F10B.holat().seg==={k!r}",timeout=6000); await p.evaluate(BOSH); await bos('.bayon [data-b=bosh]'); await p.wait_for_function('window.__bq',timeout=15000); await hol(p,'ijro'); o=await yur(p); q=await p.evaluate('__bq'); ok('Boshidan tinglash',q['seg']==list(B[0]['t'])[0] and q['t']<.5 and o>.25,t=round(q['t'],2),osish=o)
         n=len(B)//2; b=B[n]; ks=list(b['t']); await p.locator('.bayon [data-s=bolim]').select_option(str(n)); await p.wait_for_function(f"F10B.holat().bolim==={b['bolim']!r}&&F10B.holat().h==='ijro'",timeout=20000); await p.evaluate(f"F10B.ovoz.currentTime={b['t'][ks[-1]][0]+.1}"); await p.wait_for_function(f"F10B.holat().seg==={ks[-1]!r}",timeout=6000);
         q=await korin(p); ok('Bo‘lim tanlash, belgi va ko‘rinish',q['mos'] and q['korinadi'],**q)
         if os.environ.get('RASM'): os.makedirs('s2/rasmpley',exist_ok=True); await p.screenshot(path=f's2/rasmpley/{t}-{l}-{w}-{th}.jpg',type='jpeg',quality=60)

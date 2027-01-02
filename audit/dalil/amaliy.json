@@ -1,0 +1,1990 @@
+{
+ "F10-159": {
+  "oldin": {
+   "commit": "42dfbf1",
+   "bayonida_topshiriq_yoq_sahifa": 117,
+   "mavzu": 39,
+   "sahifalar": [
+    {
+     "sahifa": "mavzu-1-1.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq. Haqiqiy asbobda muvozanatlovchi massa uch marta o‘lchandi: 245, 250 va 255 g. O‘rtacha massaga mos kuchni toping (g = 9,8 N/kg).   2,45 N"
+    },
+    {
+     "sahifa": "ru-mavzu-1-1.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание. На настоящем приборе уравновешивающую массу измерили трижды: 245, 250 и 255 г. Найдите силу, соответствующую средней массе (g = 9,8 Н/кг).   2,45 Н"
+    },
+    {
+     "sahifa": "en-mavzu-1-1.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task. On a real apparatus the balancing mass was measured three times: 245, 250 and 255 g. Find the force for the mean mass (g = 9.8 N/kg).   2.45 N"
+    },
+    {
+     "sahifa": "mavzu-1-2.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Yashik 2,00 m yo‘lni uch marta o‘tdi: 1,38 s, 1,42 s va 1,40 s. O‘rtacha vaqtga mos tezlanishni toping.   2,04 m/s²"
+    },
+    {
+     "sahifa": "ru-mavzu-1-2.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Ящик прошёл 2,00 м три раза: за 1,38 с, 1,42 с и 1,40 с. Найдите ускорение по среднему времени.   2,04 м/с²"
+    },
+    {
+     "sahifa": "en-mavzu-1-2.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  The crate covered 2.00 m three times: in 1.38 s, 1.42 s and 1.40 s. Find the acceleration from the mean time.   2.04 m/s²"
+    },
+    {
+     "sahifa": "mavzu-1-3.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Blokda 0,5 m yo‘lni o‘tish vaqti uch marta o‘lchandi: 0,70 s, 0,72 s, 0,71 s. O‘rtacha vaqtga mos tezlanishni toping.   1,98 m/s²"
+    },
+    {
+     "sahifa": "ru-mavzu-1-3.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  На блоке три раза измерили время прохождения пути 0,5 м: 0,70 с, 0,72 с, 0,71 с. Найдите ускорение по среднему времени.   1,98 м/с²"
+    },
+    {
+     "sahifa": "en-mavzu-1-3.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  On a pulley a 0.5 m path was timed three times: 0.70 s, 0.72 s, 0.71 s. Find the acceleration from the mean time.   1.98 m/s²"
+    },
+    {
+     "sahifa": "mavzu-1-4.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Shar 1,00 m balandlikdan gorizontal otildi va uch marta 1,34 m, 1,38 m, 1,36 m uzoqlikka tushdi. O‘rtacha uzoqlikdan boshlang‘ich tezlikni toping.   3,01 m/s"
+    },
+    {
+     "sahifa": "ru-mavzu-1-4.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Шарик, брошенный горизонтально с высоты 1,00 м, трижды упал на расстоянии 1,34 м, 1,38 м, 1,36 м. Найдите начальную скорость по средней дальности.   3,01 м/с"
+    },
+    {
+     "sahifa": "en-mavzu-1-4.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  A ball launched horizontally from 1.00 m landed at 1.34 m, 1.38 m and 1.36 m. Find the launch speed from the mean range.   3.01 m/s"
+    },
+    {
+     "sahifa": "mavzu-1-5.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Video kadrlari koptok 1,60 s uchganini ko‘rsatdi. U qanchagacha ko‘tarilgan (otilish va tushish balandligi bir xil)?   3,14 m"
+    },
+    {
+     "sahifa": "ru-mavzu-1-5.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  По видео мяч летел 1,60 с. На какую высоту он поднялся (уровни броска и падения одинаковы)?   3,14 м"
+    },
+    {
+     "sahifa": "en-mavzu-1-5.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  A video shows that a ball flew for 1.60 s. How high did it rise (launch and landing at the same level)?   3.14 m"
+    },
+    {
+     "sahifa": "mavzu-1-6.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  0,70 m yo‘l 1,00 s, 1,04 s va 1,02 s da o‘tildi. O‘rtacha vaqtga mos tezlanishni toping.   1,35 m/s²"
+    },
+    {
+     "sahifa": "ru-mavzu-1-6.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Путь 0,70 м пройден за 1,00 с, 1,04 с и 1,02 с. Найдите ускорение по среднему времени.   1,35 м/с²"
+    },
+    {
+     "sahifa": "en-mavzu-1-6.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  A 0.70 m path took 1.00 s, 1.04 s and 1.02 s. Find the acceleration from the mean time.   1.35 m/s²"
+    },
+    {
+     "sahifa": "mavzu-1-7.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Uch o‘lchovda FIK 61 %, 64 % va 63 % chiqdi. O‘rtacha qiymatni toping.   62,7 %"
+    },
+    {
+     "sahifa": "ru-mavzu-1-7.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  В трёх измерениях КПД получился 61 %, 64 % и 63 %. Найдите среднее.   62,7 %"
+    },
+    {
+     "sahifa": "en-mavzu-1-7.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  Three measurements of the efficiency gave 61 %, 64 % and 63 %. Find the mean.   62.7 %"
+    },
+    {
+     "sahifa": "mavzu-2-1.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Ventilyator 10 s da 85 marta aylandi. Davrini toping.   0,118 s"
+    },
+    {
+     "sahifa": "ru-mavzu-2-1.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Вентилятор сделал 85 оборотов за 10 с. Найдите период.   0,118 с"
+    },
+    {
+     "sahifa": "en-mavzu-2-1.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  A fan made 85 turns in 10 s. Find its period.   0.118 s"
+    },
+    {
+     "sahifa": "mavzu-2-2.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  100 g kalit 60 cm ipda sekundiga 1 marta aylantirildi. Ip tarangligi taxminan qancha (og‘irlik kuchini hisobga olmang)?   2,37 N"
+    },
+    {
+     "sahifa": "ru-mavzu-2-2.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Ключ 100 г вращают на нити 60 см с частотой 1 оборот в секунду. Каково примерно натяжение (без учёта силы тяжести)?   2,37 Н"
+    },
+    {
+     "sahifa": "en-mavzu-2-2.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  A 100 g key is swung on a 60 cm string once per second. What is the approximate tension (ignore gravity)?   2.37 N"
+    },
+    {
+     "sahifa": "mavzu-2-3.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Smartfon sensori g ni 9,79 m/s² ko‘rsatdi. Bino tomiga (30 m) chiqqanda g necha foiz kamayadi? (R = 6370 km)   9,42 · 10⁻⁴ %"
+    },
+    {
+     "sahifa": "ru-mavzu-2-3.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Датчик смартфона показал g = 9,79 м/с². На сколько процентов g уменьшится на крыше высотой 30 м? (R = 6370 км)   9,42 · 10⁻⁴ %"
+    },
+    {
+     "sahifa": "en-mavzu-2-3.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  A phone sensor shows g = 9.79 m/s². By what percentage does g fall on a 30 m high roof? (R = 6370 km)   9.42 · 10⁻⁴ %"
+    },
+    {
+     "sahifa": "mavzu-2-4.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Ochiq osmonda kosmik stansiyaning o‘tishini kuzating. U bir sutkada necha marta Yerni aylanadi (davri 92,4 min)?   15,6"
+    },
+    {
+     "sahifa": "ru-mavzu-2-4.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Понаблюдайте пролёт космической станции в ясном небе. Сколько витков она делает за сутки (период 92,4 мин)?   15,6"
+    },
+    {
+     "sahifa": "en-mavzu-2-4.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  Watch a space station pass in a clear sky. How many orbits does it make in a day (its period is 92.4 min)?   15.6"
+    },
+    {
+     "sahifa": "mavzu-2-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Velosipedni teskari qo‘yib g‘ildirakni aylantiring: 10 aylanish 8 s. Radiusi 33 cm. Shinaga yopishgan toshning tezlanishi qancha?   20,4 m/s²"
+    },
+    {
+     "sahifa": "ru-mavzu-2-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Переверните велосипед и раскрутите колесо: 10 оборотов за 8 с. Радиус 33 см. Каково ускорение камешка на шине?   20,4 м/с²"
+    },
+    {
+     "sahifa": "en-mavzu-2-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Turn a bicycle over and spin the wheel: 10 turns in 8 s. The radius is 33 cm. What is the acceleration of a stone on the tyre?   20.4 m/s²"
+    },
+    {
+     "sahifa": "mavzu-2-6.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  To‘pni 100 cm dan tashlang, sakrash balandligini o‘lchang. 54 cm chiqsa, tiklanish koeffitsiyenti qancha?   0,735"
+    },
+    {
+     "sahifa": "ru-mavzu-2-6.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Практическое задание.  Уроните мяч с высоты 100 см и измерьте отскок. Если он 54 см, каков коэффициент восстановления?   0,735"
+    },
+    {
+     "sahifa": "en-mavzu-2-6.html",
+     "bayonda_bor": 1,
+     "oqituvchi_sahifasida": "Practical task.  Drop a ball from 100 cm and measure the bounce. If it is 54 cm, what is the coefficient of restitution?   0.735"
+    },
+    {
+     "sahifa": "mavzu-3-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Chizg‘ichning 0 belgisiga 20 g tanga qo‘ying. Chizg‘ich (30 cm, 25 g) qaysi belgida barmoqda muvozanatda turadi?   8,33 cm"
+    },
+    {
+     "sahifa": "ru-mavzu-3-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Положите монеты 20 г на нулевую отметку линейки (30 см, 25 г). На какой отметке она уравновесится на пальце?   8,33 см"
+    },
+    {
+     "sahifa": "en-mavzu-3-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Put 20 g of coins at the zero mark of a ruler (30 cm, 25 g). At which mark does it balance on a finger?   8.33 cm"
+    },
+    {
+     "sahifa": "mavzu-3-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Yong‘oqni chaqqichning o‘qidan 3 cm ga qo‘ying, 15 cm dan siqing. Qo‘l kuchi 40 N bo‘lsa, yong‘oqqa qancha kuch tushadi?   200 N"
+    },
+    {
+     "sahifa": "ru-mavzu-3-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Орех лежит в 3 см от оси щипцов, рука сжимает в 15 см. Сила руки 40 Н. Какая сила действует на орех?   200 Н"
+    },
+    {
+     "sahifa": "en-mavzu-3-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  A nut is 3 cm from the pivot of a nutcracker and the hand squeezes at 15 cm with 40 N. What force acts on the nut?   200 N"
+    },
+    {
+     "sahifa": "mavzu-3-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  1 kg suvni 40 cm li tayoqqa osing, tayoqni ikki uchidan ip bilan tuting. Yuk chap ipdan 10 cm da bo‘lsa, o‘ng ip qancha kuch oladi (g = 9,8 N/kg)?   2,45 N"
+    },
+    {
+     "sahifa": "ru-mavzu-3-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Повесьте 1 кг воды на палку длиной 40 см, которую держат две нити на концах. Груз в 10 см от левой нити. Какова сила в правой (g = 9,8 Н/кг)?   2,45 Н"
+    },
+    {
+     "sahifa": "en-mavzu-3-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Hang 1 kg of water on a 40 cm stick held by strings at its ends, 10 cm from the left string. What is the force in the right one (g = 9.8 N/kg)?   2.45 N"
+    },
+    {
+     "sahifa": "mavzu-3-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  1,5 litrli idishni jo‘mrak ostida to‘ldiring, vaqtni o‘lchang. 12 s ketgan bo‘lsa, sarf necha l/min?   7,5 l/min"
+    },
+    {
+     "sahifa": "ru-mavzu-3-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Наполните под краном бутылку 1,5 литра и засеките время. Если ушло 12 с, каков расход в л/мин?   7,5 л/мин"
+    },
+    {
+     "sahifa": "en-mavzu-3-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Fill a 1.5 litre bottle from a tap and time it. If it took 12 s, what is the flow rate in l/min?   7.5 l/min"
+    },
+    {
+     "sahifa": "mavzu-3-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Plastik butilkaning yoniga suv sathidan 20 cm pastda teshik oching. Hisob bo‘yicha suv qanday tezlikda chiqadi? g = 10 m/s².   2 m/s"
+    },
+    {
+     "sahifa": "ru-mavzu-3-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Проколите пластиковую бутылку на 20 см ниже уровня воды. Какова расчётная скорость струи? g = 10 м/с².   2 м/с"
+    },
+    {
+     "sahifa": "en-mavzu-3-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Make a hole in a plastic bottle 20 cm below the water level. What speed do you calculate? g = 10 m/s².   2 m/s"
+    },
+    {
+     "sahifa": "mavzu-3-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Jo‘mrak tagiga stakan (0,25 l) qo‘ying. 5 s da to‘lsa, bir soatda necha litr oqadi?   180 l"
+    },
+    {
+     "sahifa": "ru-mavzu-3-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Подставьте под кран стакан (0,25 л). Если он наполнился за 5 с, сколько литров вытечет за час?   180 л"
+    },
+    {
+     "sahifa": "en-mavzu-3-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Put a 0.25 l glass under a tap. If it fills in 5 s, how many litres flow in an hour?   180 l"
+    },
+    {
+     "sahifa": "mavzu-4-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Pulsingizni 30 s sanang. 36 marta ursa, yurak urish chastotasi necha Hz?   1,2 Hz"
+    },
+    {
+     "sahifa": "ru-mavzu-4-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Сосчитайте пульс за 30 с. Если вышло 36 ударов, какова частота в Гц?   1,2 Гц"
+    },
+    {
+     "sahifa": "en-mavzu-4-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Count your pulse for 30 s. If you get 36 beats, what is the frequency in Hz?   1.2 Hz"
+    },
+    {
+     "sahifa": "mavzu-4-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  25 cm ipga kalit osing. Hisob bo‘yicha 10 ta tebranish necha soniya davom etadi? g = 9,8 m/s².   10 s"
+    },
+    {
+     "sahifa": "ru-mavzu-4-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Подвесьте ключ на нить 25 см. Сколько секунд по расчёту займут 10 колебаний? g = 9,8 м/с².   10 с"
+    },
+    {
+     "sahifa": "en-mavzu-4-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Hang a key on a 25 cm string. How many seconds should 10 swings take? g = 9.8 m/s².   10 s"
+    },
+    {
+     "sahifa": "mavzu-4-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Uyda l = 64 cm mayatnik 20 ta tebranishni 32,2 s da bajardi. g necha m/s²? π² = 9,87.   9,75 m/s²"
+    },
+    {
+     "sahifa": "ru-mavzu-4-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Дома маятник l = 64 см совершил 20 колебаний за 32,2 с. Чему равно g в м/с²? π² = 9,87.   9,75 м/с²"
+    },
+    {
+     "sahifa": "en-mavzu-4-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  At home a pendulum with l = 64 cm made 20 swings in 32.2 s. What is g in m/s²? π² = 9.87.   9.75 m/s²"
+    },
+    {
+     "sahifa": "mavzu-4-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Chelakda suv ko‘tarib borasiz. Suv 1 s davr bilan chayqaladi, qadamingiz 0,7 m. Qaysi tezlikda suv eng ko‘p to‘kiladi (m/s)? Har qadamda bitta turtki.   0,7 m/s"
+    },
+    {
+     "sahifa": "ru-mavzu-4-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Вы несёте ведро воды. Вода качается с периодом 1 с, ваш шаг 0,7 м. При какой скорости она расплёскивается сильнее всего (m/s)? Один толчок на шаг.   0,7 м/с"
+    },
+    {
+     "sahifa": "en-mavzu-4-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  You carry a bucket. The water sloshes with a period of 1 s; your step is 0.7 m. At what speed does it spill most (m/s)? One push per step.   0.7 m/s"
+    },
+    {
+     "sahifa": "mavzu-4-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  5 m arqonning uchini silkiting. To‘lqin narigi uchiga 0,8 s da yetdi. Tezligi necha m/s?   6,25 m/s"
+    },
+    {
+     "sahifa": "ru-mavzu-4-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Качните конец верёвки длиной 5 м. Волна дошла до другого конца за 0,8 с. Какова её скорость в м/с?   6,25 м/с"
+    },
+    {
+     "sahifa": "en-mavzu-4-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Flick the end of a 5 m rope. The wave reaches the far end in 0.8 s. What is its speed in m/s?   6.25 m/s"
+    },
+    {
+     "sahifa": "mavzu-4-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  34 cm chuqurlikdagi butilka og‘ziga puflang. Asosiy ton necha Hz bo‘lishi kerak? v = 340 m/s, bir uchi yopiq nay deb oling.   250 Hz"
+    },
+    {
+     "sahifa": "ru-mavzu-4-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Подуйте над трубкой глубиной 34 см, закрытой снизу. Каким должен быть основной тон в Гц? v = 340 м/с.   250 Гц"
+    },
+    {
+     "sahifa": "en-mavzu-4-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Blow across a tube 34 cm deep and closed below. What should the fundamental be in Hz? v = 340 m/s.   250 Hz"
+    },
+    {
+     "sahifa": "mavzu-4-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Maktab devoridan 51 m narida qarsak chaling. Aks sado necha sekundda qaytadi? v = 340 m/s.   0,3 s"
+    },
+    {
+     "sahifa": "ru-mavzu-4-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Хлопните в 51 м от стены школы. Через сколько секунд вернётся эхо? v = 340 м/с.   0,3 с"
+    },
+    {
+     "sahifa": "en-mavzu-4-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Clap 51 m from the school wall. After how many seconds does the echo return? v = 340 m/s.   0.3 s"
+    },
+    {
+     "sahifa": "mavzu-4-8.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Kalitni 25 cm ipga osib tebrating. Hisobga ko‘ra 10 ta tebranish necha sekund davom etadi? g = 10 m/s².   9,93 s"
+    },
+    {
+     "sahifa": "ru-mavzu-4-8.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Подвесьте ключ на нити 25 см. Сколько секунд по расчёту длятся 10 колебаний? g = 10 м/с².   9,93 с"
+    },
+    {
+     "sahifa": "en-mavzu-4-8.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Hang a key on a 25 cm thread. By calculation, how many seconds do 10 swings take? g = 10 m/s².   9.93 s"
+    },
+    {
+     "sahifa": "mavzu-5-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  40 varaq qog‘ozni taxlab, qalinligini o‘lchang: 4 mm chiqdi. Bitta varaq necha millimetr?   0,1 mm"
+    },
+    {
+     "sahifa": "ru-mavzu-5-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Сложите 40 листов бумаги и измерьте толщину: вышло 4 мм. Какова толщина листа в миллиметрах?   0,1 мм"
+    },
+    {
+     "sahifa": "en-mavzu-5-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Stack 40 sheets of paper and measure: 4 mm. How thick is one sheet in millimetres?   0.1 mm"
+    },
+    {
+     "sahifa": "mavzu-5-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  100 ta guruch donini oshxona tarozisida torting: 2,5 g chiqdi. 1 kg guruchda nechta don bor?   40 000"
+    },
+    {
+     "sahifa": "ru-mavzu-5-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Взвесьте 100 рисинок на кухонных весах: вышло 2,5 г. Сколько рисинок в 1 кг?   40 000"
+    },
+    {
+     "sahifa": "en-mavzu-5-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Weigh 100 grains of rice on a kitchen scale: 2.5 g. How many grains are in 1 kg?   40 000"
+    },
+    {
+     "sahifa": "mavzu-5-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Xona haroratini o‘lchang: 23 °C. Bu necha kelvin?   296 K"
+    },
+    {
+     "sahifa": "ru-mavzu-5-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Измерьте температуру в комнате: 23 °C. Сколько это кельвинов?   296 К"
+    },
+    {
+     "sahifa": "en-mavzu-5-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Measure the room temperature: 23 °C. How many kelvins is that?   296 K"
+    },
+    {
+     "sahifa": "mavzu-5-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Xonangizni o‘lchang: 5 m × 4 m × 2,5 m. Havo zichligi 1,2 kg/m³. Xonadagi havo necha kilogramm?   60 kg"
+    },
+    {
+     "sahifa": "ru-mavzu-5-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Измерьте комнату: 5 м × 4 м × 2,5 м. Плотность воздуха 1,2 кг/м³. Какова масса воздуха в килограммах?   60 кг"
+    },
+    {
+     "sahifa": "en-mavzu-5-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Measure your room: 5 m × 4 m × 2.5 m. Air has a density of 1.2 kg/m³. What is the mass of the air in kilograms?   60 kg"
+    },
+    {
+     "sahifa": "mavzu-5-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Aylanasi 60 cm bo‘lgan sharni sovuqqa chiqardingiz, aylana 57 cm bo‘ldi. Hajm V ~ C³. Yangi hajm avvalgisining necha foizi?   85,7 %"
+    },
+    {
+     "sahifa": "ru-mavzu-5-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Шарик с окружностью 60 см вынесли на холод, стало 57 см. Объём V ~ C³. Сколько процентов прежнего объёма осталось?   85,7 %"
+    },
+    {
+     "sahifa": "en-mavzu-5-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  A balloon 60 cm around is taken out into the cold and shrinks to 57 cm. The volume goes as C³. What percentage of the old volume is left?   85.7 %"
+    },
+    {
+     "sahifa": "mavzu-5-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Shprits bilan o‘lchandi: V = 20 ml da 100 kPa. Izotermaga ko‘ra V = 16 ml da bosim necha kPa bo‘lishi kerak?   125 kPa"
+    },
+    {
+     "sahifa": "ru-mavzu-5-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Измерения со шприцем: при V = 20 мл давление 100 кПа. Каким по изотерме оно будет в кПа при 16 мл?   125 кПа"
+    },
+    {
+     "sahifa": "en-mavzu-5-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  With a syringe the pressure is 100 kPa at 20 ml. What should it be in kPa at 16 ml on the same isotherm?   125 kPa"
+    },
+    {
+     "sahifa": "mavzu-5-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Tangaga pipetka bilan suv tomizing. 30 tomchi sig‘di, har biri 0,05 ml. Tanga ustida necha ml suv turibdi?   1,5 ml"
+    },
+    {
+     "sahifa": "ru-mavzu-5-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Капайте воду на монету. Поместилось 30 капель по 0,05 мл. Сколько мл воды на монете?   1,5 мл"
+    },
+    {
+     "sahifa": "en-mavzu-5-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Drip water onto a coin. It held 30 drops of 0.05 ml each. How many ml of water sit on the coin?   1.5 ml"
+    },
+    {
+     "sahifa": "mavzu-5-8.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Uy tomizgichidan 20 tomchi 1 ml chiqdi. Tomchi massasi necha mg?   50 mg"
+    },
+    {
+     "sahifa": "ru-mavzu-5-8.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  20 капель из домашней пипетки дали 1 мл. Сколько мг весит капля?   50 мг"
+    },
+    {
+     "sahifa": "en-mavzu-5-8.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  20 drops from a home dropper made 1 ml. What is the mass of a drop in mg?   50 mg"
+    },
+    {
+     "sahifa": "mavzu-5-9.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  20 cm rezina tasma 200 g yuk bilan 26 cm bo‘ldi. Nisbiy uzayish necha foiz?   30 %"
+    },
+    {
+     "sahifa": "ru-mavzu-5-9.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Резинка 20 см с грузом 200 г стала 26 см. Каково относительное удлинение в процентах?   30 %"
+    },
+    {
+     "sahifa": "en-mavzu-5-9.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  A 20 cm rubber band becomes 26 cm under a 200 g load. What is the strain in percent?   30 %"
+    },
+    {
+     "sahifa": "mavzu-6-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Velosiped nasosini 20 marta tez bosing: uchi 20 °C dan 45 °C gacha qizidi. Harorat necha K ga oshdi?   25 K"
+    },
+    {
+     "sahifa": "ru-mavzu-6-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Быстро качните велонасос 20 раз: его конец нагрелся с 20 °C до 45 °C. На сколько К выросла температура?   25 К"
+    },
+    {
+     "sahifa": "en-mavzu-6-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Work a bicycle pump quickly 20 times: its end warms from 20 °C to 45 °C. By how many K did the temperature rise?   25 K"
+    },
+    {
+     "sahifa": "mavzu-6-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  0,2 kg suv solingan termosni 5 daqiqa silkiting. Harorat 20,0 °C dan 20,3 °C ga oshdi, c = 4200 J/(kg·K). Ishdan necha J kirdi?   252 J"
+    },
+    {
+     "sahifa": "ru-mavzu-6-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Потрясите 5 минут термос с 0,2 кг воды. Температура выросла с 20,0 °C до 20,3 °C, c = 4200 Дж/(кг·К). Сколько Дж дала работа?   252 Дж"
+    },
+    {
+     "sahifa": "en-mavzu-6-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Shake a flask with 0.2 kg of water for 5 minutes. It warms from 20.0 °C to 20.3 °C; c = 4200 J/(kg·K). How many J came from the work?   252 J"
+    },
+    {
+     "sahifa": "mavzu-6-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Muzlatkich yorlig‘ini toping. Masalan, yiliga 220 kW·h. Bir kunda necha kW·h?   0,6 kW·h"
+    },
+    {
+     "sahifa": "ru-mavzu-6-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Найдите этикетку холодильника. Например, 220 кВт·ч в год. Сколько кВт·ч в сутки?   0,6 кВт·ч"
+    },
+    {
+     "sahifa": "en-mavzu-6-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Find the label on your fridge. Say it is 220 kW·h a year. How many kW·h is that a day?   0.6 kW·h"
+    },
+    {
+     "sahifa": "mavzu-6-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  2000 W choynakda 1 kg suvni 20 °C dan 100 °C gacha isitib, vaqtni o‘lchang. Masalan, 200 s. FIK necha foiz?   84 %"
+    },
+    {
+     "sahifa": "ru-mavzu-6-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Нагрейте 1 кг воды от 20 °C до 100 °C в чайнике 2000 Вт и засеките время. Например, 200 с. КПД в процентах?   84 %"
+    },
+    {
+     "sahifa": "en-mavzu-6-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Heat 1 kg of water from 20 °C to 100 °C in a 2000 W kettle and time it. Say it takes 200 s. What is the efficiency in percent?   84 %"
+    },
+    {
+     "sahifa": "mavzu-7-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Taroqni quruq sochga ishqab, qog‘oz parchalariga yaqinlashtiring. Masalan, 3 cm dan tortdi, 1 cm da kuch necha marta katta (nuqtaviy zaryad deb oling)?   9"
+    },
+    {
+     "sahifa": "ru-mavzu-7-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Потрите расчёску о сухие волосы и поднесите к клочкам бумаги. Например, притянула с 3 см. Во сколько раз сила больше на 1 см (считайте заряды точечными)?   9"
+    },
+    {
+     "sahifa": "en-mavzu-7-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Rub a comb on dry hair and bring it near bits of paper. Say it attracts from 3 cm. How many times larger is the force at 1 cm (treat them as point charges)?   9"
+    },
+    {
+     "sahifa": "mavzu-7-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Idishga o‘simlik moyi quying, ustiga bir chimdim manna yormasi seping va ishqalangan sharni yaqinlashtiring: donalar chiziq bo‘lib tiziladi. Masalan, 12 cm da 10 ta, 6 cm da 40 ta chiziq sanalsa, maydon necha marta kuchli?   4"
+    },
+    {
+     "sahifa": "ru-mavzu-7-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Налейте в блюдце растительное масло, посыпьте щепоткой манки и поднесите натёртый шарик: крупинки выстроятся цепочками. Например, на 12 см насчитали 10 цепочек, на 6 см — 40. Во сколько раз поле сильнее?   4"
+    },
+    {
+     "sahifa": "en-mavzu-7-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Pour some vegetable oil in a saucer, add a pinch of semolina and bring a rubbed balloon near: the grains line up in chains. Say you count 10 chains at 12 cm and 40 at 6 cm. How many times stronger is the field?   4"
+    },
+    {
+     "sahifa": "mavzu-7-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Telefoningizni qulflamasdan folgaga zich o‘rang va boshqa telefondan qo‘ng‘iroq qiling. Masalan, 5 urinishning 4 tasida jiringlamadi. Necha foiz hollarda folga to‘sdi?   80 %"
+    },
+    {
+     "sahifa": "ru-mavzu-7-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Плотно заверните телефон в фольгу и позвоните на него. Например, в 4 попытках из 5 он не зазвонил. В скольких процентах случаев фольга помешала?   80 %"
+    },
+    {
+     "sahifa": "en-mavzu-7-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Wrap your phone tightly in foil and ring it. Say it stays silent in 4 tries out of 5. In what percentage of tries did the foil block it?   80 %"
+    },
+    {
+     "sahifa": "mavzu-7-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Uydagi 5 ta batareya yoki quvvatlagich yorlig‘idan kuchlanishni yozib oling. Masalan, batareya 1,5 V, quvvatlagich 9 V. Bir xil 1 C zaryad uchun quvvatlagich ishi necha marta katta?   6"
+    },
+    {
+     "sahifa": "ru-mavzu-7-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Запишите напряжение с этикеток 5 батареек и зарядок дома. Например, батарейка 1,5 В, зарядка 9 В. Во сколько раз больше работа зарядки на 1 Кл?   6"
+    },
+    {
+     "sahifa": "en-mavzu-7-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Note the voltage on the labels of 5 batteries and chargers at home. Say a battery gives 1.5 V and a charger 9 V. How many times more work does the charger do per 1 C?   6"
+    },
+    {
+     "sahifa": "mavzu-7-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Stol chetidan tangani asta va tez turtib yuboring va polga tushgan joyini o‘lchang. Masalan, sekin 20 cm, tez 60 cm. Tez tanga necha marta uzoq uchdi?   3"
+    },
+    {
+     "sahifa": "ru-mavzu-7-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Щёлкните монету со стола медленно и быстро, измерьте, где она упала. Например, 20 см и 60 см. Во сколько раз дальше улетела быстрая?   3"
+    },
+    {
+     "sahifa": "en-mavzu-7-5.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Flick a coin off a table slowly and quickly and measure where it lands. Say 20 cm and 60 cm. How many times farther did the fast one go?   3"
+    },
+    {
+     "sahifa": "mavzu-7-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Kattalar bilan birga eski, tokka ulanmagan platadagi 5 ta kondensator yozuvini toping. Masalan, «470 μF, 16 V». Shunday kondensator 16 V da necha μC zaryad saqlaydi?   7520 μC"
+    },
+    {
+     "sahifa": "ru-mavzu-7-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Вместе со взрослым найдите надписи на 5 конденсаторах старой, отключённой платы. Например, «470 мкФ, 16 В». Какой заряд в мкКл он хранит при 16 В?   7520 мкКл"
+    },
+    {
+     "sahifa": "en-mavzu-7-6.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  With an adult find the labels of 5 capacitors on an old, unplugged board. Say “470 μF, 16 V”. What charge in μC does it hold at 16 V?   7520 μC"
+    },
+    {
+     "sahifa": "mavzu-7-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Uydagi 5 ta qurilmani yozing: qaysi birida energiya tez, qaysi birida sekin beriladi? Fotoapparat chirog‘i 9 J energiyani 1 ms da beradi. Quvvati necha kW?   9 kW"
+    },
+    {
+     "sahifa": "ru-mavzu-7-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Выпишите 5 домашних приборов: где энергия отдаётся быстро, а где медленно? Вспышка отдаёт 9 Дж за 1 мс. Какова мощность в кВт?   9 кВт"
+    },
+    {
+     "sahifa": "en-mavzu-7-7.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  List 5 devices at home: which give out energy fast and which slowly? A flash gives 9 J in 1 ms. What is its power in kW?   9 kW"
+    },
+    {
+     "sahifa": "mavzu-8-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Kattalar bilan uydagi 4 ta qurilma simining yo‘g‘onligini solishtiring (simni kesmang va ochmang). Qaysi biri yo‘g‘on va nega? 2,2 kW choynak 220 V da necha A tok oladi?   10 A"
+    },
+    {
+     "sahifa": "ru-mavzu-8-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Вместе со взрослым сравните толщину шнуров 4 домашних приборов (не режьте и не вскрывайте). Какой толще и почему? Какой ток в А берёт чайник 2,2 кВт при 220 В?   10 А"
+    },
+    {
+     "sahifa": "en-mavzu-8-1.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  With an adult compare the cords of 4 devices at home (do not cut or open them). Which is thicker and why? What current in A does a 2.2 kW kettle take at 220 V?   10 A"
+    },
+    {
+     "sahifa": "mavzu-8-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Uydagi 5 ta batareya yozuvini yozib oling: EYuK va turi. Uch dona 1,5 V li batareya ketma-ket qo‘yilsa, umumiy EYuK necha V?   4,5 V"
+    },
+    {
+     "sahifa": "ru-mavzu-8-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Выпишите надписи с 5 домашних батареек: ЭДС и тип. Чему равна в В общая ЭДС трёх последовательных батареек по 1,5 В?   4,5 В"
+    },
+    {
+     "sahifa": "en-mavzu-8-2.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Write down the labels of 5 batteries at home: EMF and type. What is the total EMF in V of three 1.5 V cells in series?   4.5 V"
+    },
+    {
+     "sahifa": "mavzu-8-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Telefon zaryadlovchisidagi «Output» yozuvini toping (masalan, 9 V, 2 A) va quvvatini hisoblang. Shu misolda necha W?   18 W"
+    },
+    {
+     "sahifa": "ru-mavzu-8-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Найдите на зарядке телефона надпись «Output» (например, 9 В, 2 А) и вычислите мощность. Сколько Вт в этом примере?   18 Вт"
+    },
+    {
+     "sahifa": "en-mavzu-8-3.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  Find “Output” on a phone charger (for example 9 V, 2 A) and work out its power. How many W in this example?   18 W"
+    },
+    {
+     "sahifa": "mavzu-8-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Amaliy topshiriq.  Sinfda yangi va eski batareyani sinang: kalit ochiq va yopiq paytdagi kuchlanishni yozing. Eskisida 1,4 V va 1,1 V, tok 0,2 A. Uning r i necha Ω?   1,5 Ω"
+    },
+    {
+     "sahifa": "ru-mavzu-8-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Практическое задание.  Испытайте в классе новую и старую батарейки: запишите напряжение при разомкнутом и замкнутом ключе. У старой 1,4 В и 1,1 В, ток 0,2 А. Чему равно её r в Ом?   1,5 Ом"
+    },
+    {
+     "sahifa": "en-mavzu-8-4.html",
+     "bayonda_bor": 0,
+     "oqituvchi_sahifasida": "Practical task.  In class test a new and an old cell: note the voltage with the switch open and closed. The old one gives 1.4 V and 1.1 V at 0.2 A. What is its r in Ω?   1.5 Ω"
+    }
+   ]
+  },
+  "keyin": {
+   "topshirig‘i_bor_sahifa": 153,
+   "yangi": [
+    {
+     "sahifa": "mavzu-2-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Velosipedni teskari qo‘yib g‘ildirakni aylantiring: 10 aylanish 8 s. Radiusi 33 cm. Shinaga yopishgan toshning tezlanishi qancha?",
+     "javob": 20.356059,
+     "birlik": "m/s²",
+     "yechim": "T = 8 : 10 = 0,8 s; a = 4π²R/T² = 39,5 · 0,33 : 0,64 ≈ 20,4 m/s².",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-2-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Переверните велосипед и раскрутите колесо: 10 оборотов за 8 с. Радиус 33 см. Каково ускорение камешка на шине?",
+     "javob": 20.356059,
+     "birlik": "m/s²",
+     "yechim": "T = 8 : 10 = 0,8 с; a = 4π²R/T² = 39,5 · 0,33 : 0,64 ≈ 20,4 м/с².",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-2-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Turn a bicycle over and spin the wheel: 10 turns in 8 s. The radius is 33 cm. What is the acceleration of a stone on the tyre?",
+     "javob": 20.356059,
+     "birlik": "m/s²",
+     "yechim": "T = 8 ÷ 10 = 0.8 s; a = 4π²R/T² = 39.5 · 0.33 ÷ 0.64 ≈ 20.4 m/s².",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-3-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Chizg‘ichning 0 belgisiga 20 g tanga qo‘ying. Chizg‘ich (30 cm, 25 g) qaysi belgida barmoqda muvozanatda turadi?",
+     "javob": 8.3333333,
+     "birlik": "cm",
+     "yechim": "Chizg‘ichning massa markazi 15 cm belgida: 20x = 25(15 − x), x = 375 : 45 ≈ 8,33 cm.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-3-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Положите монеты 20 г на нулевую отметку линейки (30 см, 25 г). На какой отметке она уравновесится на пальце?",
+     "javob": 8.3333333,
+     "birlik": "cm",
+     "yechim": "Центр масс линейки на отметке 15 см: 20x = 25(15 − x), x = 375 : 45 ≈ 8,33 см.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-3-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Put 20 g of coins at the zero mark of a ruler (30 cm, 25 g). At which mark does it balance on a finger?",
+     "javob": 8.3333333,
+     "birlik": "cm",
+     "yechim": "The centre of mass of the ruler is at the 15 cm mark: 20x = 25(15 − x), x = 375 ÷ 45 ≈ 8.33 cm.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-3-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Yong‘oqni chaqqichning o‘qidan 3 cm ga qo‘ying, 15 cm dan siqing. Qo‘l kuchi 40 N bo‘lsa, yong‘oqqa qancha kuch tushadi?",
+     "javob": 200,
+     "birlik": "N",
+     "yechim": "Momentlar teng: F · 3 = 40 · 15, F = 200 N.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-3-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Орех лежит в 3 см от оси щипцов, рука сжимает в 15 см. Сила руки 40 Н. Какая сила действует на орех?",
+     "javob": 200,
+     "birlik": "N",
+     "yechim": "Моменты равны: F · 3 = 40 · 15, F = 200 Н.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-3-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. A nut is 3 cm from the pivot of a nutcracker and the hand squeezes at 15 cm with 40 N. What force acts on the nut?",
+     "javob": 200,
+     "birlik": "N",
+     "yechim": "The moments are equal: F · 3 = 40 · 15, F = 200 N.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-3-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 1 kg suvni 40 cm li yengil tayoqqa osing, tayoqni ikki uchidan ip bilan tuting. Yuk chap ipdan 10 cm da bo‘lsa, o‘ng ip qancha kuch oladi (g = 9,8 N/kg)?",
+     "javob": 2.45,
+     "birlik": "N",
+     "yechim": "Chap ipga nisbatan momentlar: F · 40 = 1 · 9,8 · 10, F = 2,45 N.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-3-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Повесьте 1 кг воды на лёгкую палку длиной 40 см, которую держат две нити на концах. Груз в 10 см от левой нити. Какова сила в правой (g = 9,8 Н/кг)?",
+     "javob": 2.45,
+     "birlik": "N",
+     "yechim": "Моменты относительно левой нити: F · 40 = 1 · 9,8 · 10, F = 2,45 Н.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-3-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Hang 1 kg of water on a light 40 cm stick held by strings at its ends, 10 cm from the left string. What is the force in the right one (g = 9.8 N/kg)?",
+     "javob": 2.45,
+     "birlik": "N",
+     "yechim": "Moments about the left string: F · 40 = 1 · 9.8 · 10, F = 2.45 N.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-3-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 1,5 litrli idishni jo‘mrak ostida to‘ldiring, vaqtni o‘lchang. 12 s ketgan bo‘lsa, sarf necha l/min?",
+     "javob": 7.5,
+     "birlik": "l/min",
+     "yechim": "Q = 1,5 : 12 = 0,125 l/s; 0,125 · 60 = 7,5 l/min.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-3-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Наполните под краном бутылку 1,5 литра и засеките время. Если ушло 12 с, каков расход в л/мин?",
+     "javob": 7.5,
+     "birlik": "l/min",
+     "yechim": "Q = 1,5 : 12 = 0,125 л/с; 0,125 · 60 = 7,5 л/мин.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-3-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Fill a 1.5 litre bottle from a tap and time it. If it took 12 s, what is the flow rate in l/min?",
+     "javob": 7.5,
+     "birlik": "l/min",
+     "yechim": "Q = 1.5 ÷ 12 = 0.125 l/s; 0.125 · 60 = 7.5 l/min.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-3-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Plastik butilkaning yoniga suv sathidan 20 cm pastda teshik oching. Hisob bo‘yicha suv qanday tezlikda chiqadi? g = 10 m/s².",
+     "javob": 2,
+     "birlik": "m/s",
+     "yechim": "v = √(2gh) = √(2 · 10 · 0,2) = 2 m/s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-3-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Проколите пластиковую бутылку на 20 см ниже уровня воды. Какова расчётная скорость струи? g = 10 м/с².",
+     "javob": 2,
+     "birlik": "m/s",
+     "yechim": "v = √(2gh) = √(2 · 10 · 0,2) = 2 м/с.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-3-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Make a hole in a plastic bottle 20 cm below the water level. What is the calculated speed of the jet? g = 10 m/s².",
+     "javob": 2,
+     "birlik": "m/s",
+     "yechim": "v = √(2gh) = √(2 · 10 · 0.2) = 2 m/s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-3-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Jo‘mrak tagiga stakan (0,25 l) qo‘ying. 5 s da to‘lsa, bir soatda necha litr oqadi?",
+     "javob": 180,
+     "birlik": "l",
+     "yechim": "Q = 0,25 : 5 = 0,05 l/s; V = 0,05 · 3600 = 180 l.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-3-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Подставьте под кран стакан (0,25 л). Если он наполнился за 5 с, сколько литров вытечет за час?",
+     "javob": 180,
+     "birlik": "l",
+     "yechim": "Q = 0,25 : 5 = 0,05 л/с; V = 0,05 · 3600 = 180 л.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-3-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Put a 0.25 l glass under a tap. If it fills in 5 s, how many litres flow in an hour?",
+     "javob": 180,
+     "birlik": "l",
+     "yechim": "Q = 0.25 ÷ 5 = 0.05 l/s; V = 0.05 · 3600 = 180 l.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Pulsingizni 30 s sanang. 36 marta ursa, yurak urish chastotasi necha Hz?",
+     "javob": 1.2,
+     "birlik": "Hz",
+     "yechim": "ν = 36 : 30 = 1,2 Hz.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Сосчитайте пульс за 30 с. Если вышло 36 ударов, какова частота в Гц?",
+     "javob": 1.2,
+     "birlik": "Hz",
+     "yechim": "ν = 36 : 30 = 1,2 Гц.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Count your pulse for 30 s. If you get 36 beats, what is the frequency in Hz?",
+     "javob": 1.2,
+     "birlik": "Hz",
+     "yechim": "ν = 36 ÷ 30 = 1.2 Hz.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 25 cm ipga kalit osing. Hisob bo‘yicha 10 ta tebranish necha soniya davom etadi? g = 9,8 m/s².",
+     "javob": 10.03545,
+     "birlik": "s",
+     "yechim": "T = 2π√(l/g) = 6,28 · √(0,25 : 9,8) ≈ 1,0 s; 10T ≈ 10 s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Подвесьте ключ на нить 25 см. Сколько секунд по расчёту займут 10 колебаний? g = 9,8 м/с².",
+     "javob": 10.03545,
+     "birlik": "s",
+     "yechim": "T = 2π√(l/g) = 6,28 · √(0,25 : 9,8) ≈ 1,0 с; 10T ≈ 10 с.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Hang a key on a 25 cm string. How many seconds should 10 swings take? g = 9.8 m/s².",
+     "javob": 10.03545,
+     "birlik": "s",
+     "yechim": "T = 2π√(l/g) = 6.28 · √(0.25 ÷ 9.8) ≈ 1.0 s; 10T ≈ 10 s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Uyda l = 64 cm mayatnik 20 ta tebranishni 32,2 s da bajardi. g necha m/s²? π² = 9,87.",
+     "javob": 9.7477721,
+     "birlik": "m/s²",
+     "yechim": "T = 32,2 : 20 = 1,61 s; g = 4π²l/T² = 4 · 9,87 · 0,64 : 1,61² ≈ 9,75 m/s².",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Дома маятник l = 64 см совершил 20 колебаний за 32,2 с. Чему равно g в м/с²? π² = 9,87.",
+     "javob": 9.7477721,
+     "birlik": "m/s²",
+     "yechim": "T = 32,2 : 20 = 1,61 с; g = 4π²l/T² = 4 · 9,87 · 0,64 : 1,61² ≈ 9,75 м/с².",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. At home a pendulum with l = 64 cm made 20 swings in 32.2 s. What is g in m/s²? π² = 9.87.",
+     "javob": 9.7477721,
+     "birlik": "m/s²",
+     "yechim": "T = 32.2 ÷ 20 = 1.61 s; g = 4π²l/T² = 4 · 9.87 · 0.64 ÷ 1.61² ≈ 9.75 m/s².",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Chelakda suv ko‘tarib borasiz. Suv 1 s davr bilan chayqaladi, qadamingiz 0,7 m. Qaysi tezlikda suv eng ko‘p to‘kiladi (m/s)? Har qadamda bitta turtki.",
+     "javob": 0.7,
+     "birlik": "m/s",
+     "yechim": "Rezonansda bir qadam 1 s davom etadi: v = 0,7 : 1 = 0,7 m/s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Вы несёте ведро воды. Вода качается с периодом 1 с, ваш шаг 0,7 м. При какой скорости она расплёскивается сильнее всего (м/с)? Один толчок на шаг.",
+     "javob": 0.7,
+     "birlik": "m/s",
+     "yechim": "При резонансе один шаг длится 1 с: v = 0,7 : 1 = 0,7 м/с.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. You carry a bucket. The water sloshes with a period of 1 s; your step is 0.7 m. At what speed does it spill most (m/s)? One push per step.",
+     "javob": 0.7,
+     "birlik": "m/s",
+     "yechim": "At resonance one step takes 1 s: v = 0.7 ÷ 1 = 0.7 m/s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 5 m arqonning uchini silkiting. To‘lqin narigi uchiga 0,8 s da yetdi. Tezligi necha m/s?",
+     "javob": 6.25,
+     "birlik": "m/s",
+     "yechim": "v = 5 : 0,8 = 6,25 m/s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Качните конец верёвки длиной 5 м. Волна дошла до другого конца за 0,8 с. Какова её скорость в м/с?",
+     "javob": 6.25,
+     "birlik": "m/s",
+     "yechim": "v = 5 : 0,8 = 6,25 м/с.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Flick the end of a 5 m rope. The wave reaches the far end in 0.8 s. What is its speed in m/s?",
+     "javob": 6.25,
+     "birlik": "m/s",
+     "yechim": "v = 5 ÷ 0.8 = 6.25 m/s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Tubi yopiq, chuqurligi 34 cm bo‘lgan naycha og‘ziga puflang. Asosiy ton necha Hz bo‘lishi kerak? v = 340 m/s.",
+     "javob": 250,
+     "birlik": "Hz",
+     "yechim": "Bir uchi yopiq nay: ν₁ = v/(4L) = 340 : (4 · 0,34) = 250 Hz.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Подуйте над трубкой глубиной 34 см, закрытой снизу. Каким должен быть основной тон в Гц? v = 340 м/с.",
+     "javob": 250,
+     "birlik": "Hz",
+     "yechim": "Труба закрыта с одного конца: ν₁ = v/(4L) = 340 : (4 · 0,34) = 250 Гц.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Blow across a tube 34 cm deep and closed below. What should the fundamental be in Hz? v = 340 m/s.",
+     "javob": 250,
+     "birlik": "Hz",
+     "yechim": "The tube is closed at one end: ν₁ = v/(4L) = 340 ÷ (4 · 0.34) = 250 Hz.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Maktab devoridan 51 m narida qarsak chaling. Aks sado necha sekundda qaytadi? v = 340 m/s.",
+     "javob": 0.3,
+     "birlik": "s",
+     "yechim": "Tovush devorgacha borib qaytadi: t = 2 · 51 : 340 = 0,3 s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Хлопните в 51 м от стены школы. Через сколько секунд вернётся эхо? v = 340 м/с.",
+     "javob": 0.3,
+     "birlik": "s",
+     "yechim": "Звук идёт до стены и обратно: t = 2 · 51 : 340 = 0,3 с.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Clap 51 m from the school wall. After how many seconds does the echo return? v = 340 m/s.",
+     "javob": 0.3,
+     "birlik": "s",
+     "yechim": "The sound goes to the wall and back: t = 2 · 51 ÷ 340 = 0.3 s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-4-8.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Kalitni 25 cm ipga osib tebrating. Hisobga ko‘ra 10 ta tebranish necha sekund davom etadi? g = 10 m/s².",
+     "javob": 9.9345883,
+     "birlik": "s",
+     "yechim": "T = 2π√(l/g) = 6,28 · √(0,25 : 10) ≈ 0,993 s; 10T ≈ 9,93 s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-4-8.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Подвесьте ключ на нити 25 см. Сколько секунд по расчёту длятся 10 колебаний? g = 10 м/с².",
+     "javob": 9.9345883,
+     "birlik": "s",
+     "yechim": "T = 2π√(l/g) = 6,28 · √(0,25 : 10) ≈ 0,993 с; 10T ≈ 9,93 с.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-4-8.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Hang a key on a 25 cm thread. By calculation, how many seconds do 10 swings take? g = 10 m/s².",
+     "javob": 9.9345883,
+     "birlik": "s",
+     "yechim": "T = 2π√(l/g) = 6.28 · √(0.25 ÷ 10) ≈ 0.993 s; 10T ≈ 9.93 s.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 40 varaq qog‘ozni taxlab, qalinligini o‘lchang: 4 mm chiqdi. Bitta varaq necha millimetr?",
+     "javob": 0.1,
+     "birlik": "mm",
+     "yechim": "d = 4 : 40 = 0,1 mm.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Сложите 40 листов бумаги и измерьте толщину: вышло 4 мм. Какова толщина листа в миллиметрах?",
+     "javob": 0.1,
+     "birlik": "mm",
+     "yechim": "d = 4 : 40 = 0,1 мм.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Stack 40 sheets of paper and measure: 4 mm. How thick is one sheet in millimetres?",
+     "javob": 0.1,
+     "birlik": "mm",
+     "yechim": "d = 4 ÷ 40 = 0.1 mm.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 100 ta guruch donini oshxona tarozisida torting: 2,5 g chiqdi. 1 kg guruchda nechta don bor?",
+     "javob": 40000,
+     "birlik": "",
+     "yechim": "Bitta don 2,5 : 100 = 0,025 g; N = 1000 : 0,025 = 40 000.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Взвесьте 100 рисинок на кухонных весах: вышло 2,5 г. Сколько рисинок в 1 кг?",
+     "javob": 40000,
+     "birlik": "",
+     "yechim": "Одна рисинка 2,5 : 100 = 0,025 г; N = 1000 : 0,025 = 40 000.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Weigh 100 grains of rice on a kitchen scale: 2.5 g. How many grains are in 1 kg?",
+     "javob": 40000,
+     "birlik": "",
+     "yechim": "One grain is 2.5 ÷ 100 = 0.025 g; N = 1000 ÷ 0.025 = 40 000.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Xona haroratini o‘lchang: 23 °C. Bu necha kelvin?",
+     "javob": 296,
+     "birlik": "K",
+     "yechim": "T = 23 + 273 = 296 K.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Измерьте температуру в комнате: 23 °C. Сколько это кельвинов?",
+     "javob": 296,
+     "birlik": "K",
+     "yechim": "T = 23 + 273 = 296 К.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Measure the room temperature: 23 °C. How many kelvins is that?",
+     "javob": 296,
+     "birlik": "K",
+     "yechim": "T = 23 + 273 = 296 K.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Xonangizni o‘lchang: 5 m × 4 m × 2,5 m. Havo zichligi 1,2 kg/m³. Xonadagi havo necha kilogramm?",
+     "javob": 60,
+     "birlik": "kg",
+     "yechim": "V = 5 · 4 · 2,5 = 50 m³; m = ρV = 1,2 · 50 = 60 kg.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Измерьте комнату: 5 м × 4 м × 2,5 м. Плотность воздуха 1,2 кг/м³. Какова масса воздуха в килограммах?",
+     "javob": 60,
+     "birlik": "kg",
+     "yechim": "V = 5 · 4 · 2,5 = 50 м³; m = ρV = 1,2 · 50 = 60 кг.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Measure your room: 5 m × 4 m × 2.5 m. Air has a density of 1.2 kg/m³. What is the mass of the air in kilograms?",
+     "javob": 60,
+     "birlik": "kg",
+     "yechim": "V = 5 · 4 · 2.5 = 50 m³; m = ρV = 1.2 · 50 = 60 kg.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Aylanasi 60 cm bo‘lgan sharni sovuqqa chiqardingiz, aylana 57 cm bo‘ldi. Hajm aylana uzunligining kubiga proporsional: V ~ C³. Yangi hajm avvalgisining necha foizi?",
+     "javob": 85.7375,
+     "birlik": "%",
+     "yechim": "(57 : 60)³ = 0,95³ ≈ 0,857 = 85,7 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Шарик с окружностью 60 см вынесли на холод, стало 57 см. Объём пропорционален кубу длины окружности: V ~ C³. Сколько процентов прежнего объёма осталось?",
+     "javob": 85.7375,
+     "birlik": "%",
+     "yechim": "(57 : 60)³ = 0,95³ ≈ 0,857 = 85,7 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. A balloon 60 cm around is taken out into the cold and shrinks to 57 cm. The volume is proportional to the cube of the circumference: V ~ C³. What percentage of the old volume is left?",
+     "javob": 85.7375,
+     "birlik": "%",
+     "yechim": "(57 ÷ 60)³ = 0.95³ ≈ 0.857 = 85.7 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Shprits bilan o‘lchandi: V = 20 ml da 100 kPa. Izotermaga ko‘ra V = 16 ml da bosim necha kPa bo‘lishi kerak?",
+     "javob": 125,
+     "birlik": "kPa",
+     "yechim": "pV o‘zgarmaydi: p = 100 · 20 : 16 = 125 kPa.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Измерения со шприцем: при V = 20 мл давление 100 кПа. Каким по изотерме оно будет в кПа при 16 мл?",
+     "javob": 125,
+     "birlik": "kPa",
+     "yechim": "pV не меняется: p = 100 · 20 : 16 = 125 кПа.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. With a syringe the pressure is 100 kPa at 20 ml. What should it be in kPa at 16 ml on the same isotherm?",
+     "javob": 125,
+     "birlik": "kPa",
+     "yechim": "pV stays the same: p = 100 · 20 ÷ 16 = 125 kPa.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Tangaga pipetka bilan suv tomizing. 30 tomchi sig‘di, har biri 0,05 ml. Tanga ustida necha ml suv turibdi?",
+     "javob": 1.5,
+     "birlik": "ml",
+     "yechim": "V = 30 · 0,05 = 1,5 ml.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Капайте воду на монету. Поместилось 30 капель по 0,05 мл. Сколько мл воды на монете?",
+     "javob": 1.5,
+     "birlik": "ml",
+     "yechim": "V = 30 · 0,05 = 1,5 мл.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Drip water onto a coin. It held 30 drops of 0.05 ml each. How many ml of water sit on the coin?",
+     "javob": 1.5,
+     "birlik": "ml",
+     "yechim": "V = 30 · 0.05 = 1.5 ml.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-8.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Uy tomizgichidan 20 tomchi suv 1 ml chiqdi. Tomchi massasi necha mg?",
+     "javob": 50,
+     "birlik": "mg",
+     "yechim": "1 ml suvning massasi 1 g = 1000 mg; m = 1000 : 20 = 50 mg.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-8.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. 20 капель воды из домашней пипетки дали 1 мл. Какова масса капли в мг?",
+     "javob": 50,
+     "birlik": "mg",
+     "yechim": "Масса 1 мл воды 1 г = 1000 мг; m = 1000 : 20 = 50 мг.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-8.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. 20 drops of water from a home dropper made 1 ml. What is the mass of a drop in mg?",
+     "javob": 50,
+     "birlik": "mg",
+     "yechim": "1 ml of water has a mass of 1 g = 1000 mg; m = 1000 ÷ 20 = 50 mg.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-5-9.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 20 cm rezina tasma 200 g yuk bilan 26 cm bo‘ldi. Nisbiy uzayish necha foiz?",
+     "javob": 30,
+     "birlik": "%",
+     "yechim": "(26 − 20) : 20 = 0,3 = 30 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-5-9.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Резинка 20 см с грузом 200 г стала 26 см. Каково относительное удлинение в процентах?",
+     "javob": 30,
+     "birlik": "%",
+     "yechim": "(26 − 20) : 20 = 0,3 = 30 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-5-9.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. A 20 cm rubber band becomes 26 cm under a 200 g load. What is the strain in percent?",
+     "javob": 30,
+     "birlik": "%",
+     "yechim": "(26 − 20) ÷ 20 = 0.3 = 30 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-6-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Velosiped nasosini 20 marta tez bosing: uchi 20 °C dan 45 °C gacha qizidi. Harorat necha K ga oshdi?",
+     "javob": 25,
+     "birlik": "K",
+     "yechim": "45 − 20 = 25. Haroratlar farqi °C da ham, K da ham bir xil: 25 K.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-6-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Быстро качните велонасос 20 раз: его конец нагрелся с 20 °C до 45 °C. На сколько К выросла температура?",
+     "javob": 25,
+     "birlik": "K",
+     "yechim": "45 − 20 = 25. Разность температур в °C и в К одинакова: 25 К.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-6-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Work a bicycle pump quickly 20 times: its end warms from 20 °C to 45 °C. By how many K did the temperature rise?",
+     "javob": 25,
+     "birlik": "K",
+     "yechim": "45 − 20 = 25. A temperature difference is the same in °C and in K: 25 K.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-6-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 0,2 kg suv solingan termosni 5 daqiqa silkiting. Harorat 20,0 °C dan 20,3 °C ga oshdi, c = 4200 J/(kg·K). Ishdan necha J kirdi?",
+     "javob": 252,
+     "birlik": "J",
+     "yechim": "A = cmΔT = 4200 · 0,2 · 0,3 = 252 J.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-6-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Потрясите 5 минут термос с 0,2 кг воды. Температура выросла с 20,0 °C до 20,3 °C, c = 4200 Дж/(кг·К). Сколько Дж дала работа?",
+     "javob": 252,
+     "birlik": "J",
+     "yechim": "A = cmΔT = 4200 · 0,2 · 0,3 = 252 Дж.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-6-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Shake a flask with 0.2 kg of water for 5 minutes. It warms from 20.0 °C to 20.3 °C; c = 4200 J/(kg·K). How many J came from the work?",
+     "javob": 252,
+     "birlik": "J",
+     "yechim": "A = cmΔT = 4200 · 0.2 · 0.3 = 252 J.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-6-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Muzlatkich yorlig‘ini toping. Masalan, yiliga 220 kW·h. Bir kunda necha kW·h?",
+     "javob": 0.60273973,
+     "birlik": "kW·h",
+     "yechim": "220 : 365 ≈ 0,60 kW·h.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-6-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Найдите этикетку холодильника. Например, 220 кВт·ч в год. Сколько кВт·ч в сутки?",
+     "javob": 0.60273973,
+     "birlik": "kW·h",
+     "yechim": "220 : 365 ≈ 0,60 кВт·ч.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-6-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Find the label on your fridge. Say it is 220 kW·h a year. How many kW·h is that a day?",
+     "javob": 0.60273973,
+     "birlik": "kW·h",
+     "yechim": "220 ÷ 365 ≈ 0.60 kW·h.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-6-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. 2000 W choynakda 1 kg suvni 20 °C dan 100 °C gacha isitib, vaqtni o‘lchang. Masalan, 200 s. FIK necha foiz?",
+     "javob": 84,
+     "birlik": "%",
+     "yechim": "Q = cmΔT = 4200 · 1 · 80 = 336 000 J; E = Pt = 2000 · 200 = 400 000 J; η = 336 : 400 = 0,84 = 84 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-6-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Нагрейте 1 кг воды от 20 °C до 100 °C в чайнике 2000 Вт и засеките время. Например, 200 с. КПД в процентах?",
+     "javob": 84,
+     "birlik": "%",
+     "yechim": "Q = cmΔT = 4200 · 1 · 80 = 336 000 Дж; E = Pt = 2000 · 200 = 400 000 Дж; η = 336 : 400 = 0,84 = 84 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-6-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Heat 1 kg of water from 20 °C to 100 °C in a 2000 W kettle and time it. Say it takes 200 s. What is the efficiency in percent?",
+     "javob": 84,
+     "birlik": "%",
+     "yechim": "Q = cmΔT = 4200 · 1 · 80 = 336 000 J; E = Pt = 2000 · 200 = 400 000 J; η = 336 ÷ 400 = 0.84 = 84 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Taroqni quruq sochga ishqab, qog‘oz parchalariga yaqinlashtiring. Masalan, 3 cm dan tortdi, 1 cm da kuch necha marta katta (nuqtaviy zaryad deb oling)?",
+     "javob": 9,
+     "birlik": "",
+     "yechim": "F ~ 1/r²: (3 : 1)² = 9.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Потрите расчёску о сухие волосы и поднесите к клочкам бумаги. Например, притянула с 3 см. Во сколько раз сила больше на 1 см (считайте заряды точечными)?",
+     "javob": 9,
+     "birlik": "",
+     "yechim": "F ~ 1/r²: (3 : 1)² = 9.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Rub a comb on dry hair and bring it near bits of paper. Say it attracts from 3 cm. How many times larger is the force at 1 cm (treat them as point charges)?",
+     "javob": 9,
+     "birlik": "",
+     "yechim": "F ~ 1/r²: (3 ÷ 1)² = 9.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Idishga o‘simlik moyi quying, ustiga bir chimdim manna yormasi seping va ishqalangan sharni yaqinlashtiring: donalar chiziq bo‘lib tiziladi. Masalan, 12 cm da 10 ta, 6 cm da 40 ta chiziq sanalsa, maydon necha marta kuchli?",
+     "javob": 4,
+     "birlik": "",
+     "yechim": "Chiziqlar zichligi maydonga proporsional: 40 : 10 = 4.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Налейте в блюдце растительное масло, посыпьте щепоткой манки и поднесите натёртый шарик: крупинки выстроятся цепочками. Например, на 12 см насчитали 10 цепочек, на 6 см — 40. Во сколько раз поле сильнее?",
+     "javob": 4,
+     "birlik": "",
+     "yechim": "Густота линий пропорциональна полю: 40 : 10 = 4.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Pour some vegetable oil in a saucer, add a pinch of semolina and bring a rubbed balloon near: the grains line up in chains. Say you count 10 chains at 12 cm and 40 at 6 cm. How many times stronger is the field?",
+     "javob": 4,
+     "birlik": "",
+     "yechim": "The density of the lines is proportional to the field: 40 ÷ 10 = 4.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Telefoningizni folgaga zich o‘rang va boshqa telefondan qo‘ng‘iroq qiling. Masalan, 5 urinishning 4 tasida jiringlamadi. Necha foiz hollarda folga to‘sdi?",
+     "javob": 80,
+     "birlik": "%",
+     "yechim": "4 : 5 = 0,8 = 80 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Плотно заверните телефон в фольгу и позвоните на него. Например, в 4 попытках из 5 он не зазвонил. В скольких процентах случаев фольга помешала?",
+     "javob": 80,
+     "birlik": "%",
+     "yechim": "4 : 5 = 0,8 = 80 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Wrap your phone tightly in foil and ring it. Say it stays silent in 4 tries out of 5. In what percentage of tries did the foil block it?",
+     "javob": 80,
+     "birlik": "%",
+     "yechim": "4 ÷ 5 = 0.8 = 80 %.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Uydagi 5 ta batareya yoki quvvatlagich yorlig‘idan kuchlanishni yozib oling. Masalan, batareya 1,5 V, quvvatlagich 9 V. Bir xil 1 C zaryad uchun quvvatlagich ishi necha marta katta?",
+     "javob": 6,
+     "birlik": "",
+     "yechim": "A = qU, q bir xil: 9 : 1,5 = 6.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Запишите напряжение с этикеток 5 батареек и зарядок дома. Например, батарейка 1,5 В, зарядка 9 В. Во сколько раз больше работа зарядки на 1 Кл?",
+     "javob": 6,
+     "birlik": "",
+     "yechim": "A = qU, q одинаков: 9 : 1,5 = 6.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Note the voltage on the labels of 5 batteries and chargers at home. Say a battery gives 1.5 V and a charger 9 V. How many times more work does the charger do per 1 C?",
+     "javob": 6,
+     "birlik": "",
+     "yechim": "A = qU with the same q: 9 ÷ 1.5 = 6.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Stol chetidan tangani asta va tez turtib yuboring va polga tushgan joyini o‘lchang. Masalan, sekin 20 cm, tez 60 cm. Tez tanga necha marta uzoq uchdi?",
+     "javob": 3,
+     "birlik": "",
+     "yechim": "60 : 20 = 3. Uchish vaqti bir xil, demak tez tanganing tezligi ham 3 marta katta.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Щёлкните монету со стола медленно и быстро, измерьте, где она упала. Например, 20 см и 60 см. Во сколько раз дальше улетела быстрая?",
+     "javob": 3,
+     "birlik": "",
+     "yechim": "60 : 20 = 3. Время полёта одинаково, значит, и скорость быстрой монеты в 3 раза больше.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-5.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Flick a coin off a table slowly and quickly and measure where it lands. Say 20 cm and 60 cm. How many times farther did the fast one go?",
+     "javob": 3,
+     "birlik": "",
+     "yechim": "60 ÷ 20 = 3. The time of flight is the same, so the fast coin also left the table 3 times faster.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Kattalar bilan birga eski, tokka ulanmagan platadagi 5 ta kondensator yozuvini toping (oyoqlariga tegmang, zaryad qolgan bo‘lishi mumkin). Masalan, «470 μF, 16 V». Shunday kondensator 16 V da necha μC zaryad saqlaydi?",
+     "javob": 7520,
+     "birlik": "μC",
+     "yechim": "q = CU = 470 · 16 = 7520 μC.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Вместе со взрослым найдите надписи на 5 конденсаторах старой, отключённой платы (не касайтесь выводов, заряд мог сохраниться). Например, «470 мкФ, 16 В». Какой заряд в мкКл он хранит при 16 В?",
+     "javob": 7520,
+     "birlik": "μC",
+     "yechim": "q = CU = 470 · 16 = 7520 мкКл.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-6.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. With an adult find the labels of 5 capacitors on an old, unplugged board (do not touch the leads, some charge may remain). Say “470 μF, 16 V”. What charge in μC does it hold at 16 V?",
+     "javob": 7520,
+     "birlik": "μC",
+     "yechim": "q = CU = 470 · 16 = 7520 μC.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-7-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Uydagi 5 ta qurilmani yozing: qaysi birida energiya tez, qaysi birida sekin beriladi? Fotoapparat chirog‘i 9 J energiyani 1 ms da beradi. Quvvati necha kW?",
+     "javob": 9,
+     "birlik": "kW",
+     "yechim": "P = W/t = 9 : 0,001 = 9000 W = 9 kW.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-7-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Выпишите 5 домашних приборов: где энергия отдаётся быстро, а где медленно? Вспышка отдаёт 9 Дж за 1 мс. Какова мощность в кВт?",
+     "javob": 9,
+     "birlik": "kW",
+     "yechim": "P = W/t = 9 : 0,001 = 9000 Вт = 9 кВт.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-7-7.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. List 5 devices at home: which give out energy fast and which slowly? A flash gives 9 J in 1 ms. What is its power in kW?",
+     "javob": 9,
+     "birlik": "kW",
+     "yechim": "P = W/t = 9 ÷ 0.001 = 9000 W = 9 kW.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-8-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Kattalar bilan uydagi 4 ta qurilma simining yo‘g‘onligini solishtiring (simni kesmang va ochmang). Qaysi biri yo‘g‘on va nega? 2,2 kW choynak 220 V da necha A tok oladi?",
+     "javob": 10,
+     "birlik": "A",
+     "yechim": "I = P/U = 2200 : 220 = 10 A. Katta tokka yo‘g‘on sim kerak: shunda u kam qiziydi.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-8-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Вместе со взрослым сравните толщину шнуров 4 домашних приборов (не режьте и не вскрывайте). Какой толще и почему? Какой ток в А берёт чайник 2,2 кВт при 220 В?",
+     "javob": 10,
+     "birlik": "A",
+     "yechim": "I = P/U = 2200 : 220 = 10 А. Для большого тока нужен толстый провод: так он меньше греется.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-8-1.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. With an adult compare the cords of 4 devices at home (do not cut or open them). Which is thicker and why? What current in A does a 2.2 kW kettle take at 220 V?",
+     "javob": 10,
+     "birlik": "A",
+     "yechim": "I = P/U = 2200 ÷ 220 = 10 A. A large current needs a thick wire, so that it heats up less.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-8-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Uydagi 5 ta batareya yozuvini yozib oling: EYuK va turi. Uch dona 1,5 V li batareya ketma-ket qo‘yilsa, umumiy EYuK necha V?",
+     "javob": 4.5,
+     "birlik": "V",
+     "yechim": "ε = 3 · 1,5 = 4,5 V.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-8-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Выпишите надписи с 5 домашних батареек: ЭДС и тип. Чему равна в В общая ЭДС трёх последовательных батареек по 1,5 В?",
+     "javob": 4.5,
+     "birlik": "V",
+     "yechim": "ε = 3 · 1,5 = 4,5 В.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-8-2.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Write down the labels of 5 batteries at home: EMF and type. What is the total EMF in V of three 1.5 V cells in series?",
+     "javob": 4.5,
+     "birlik": "V",
+     "yechim": "ε = 3 · 1.5 = 4.5 V.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-8-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Telefon zaryadlovchisidagi «Output» yozuvini toping (masalan, 9 V, 2 A) va quvvatini hisoblang. Shu misolda necha W?",
+     "javob": 18,
+     "birlik": "W",
+     "yechim": "P = UI = 9 · 2 = 18 W.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-8-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Найдите на зарядке телефона надпись «Output» (например, 9 В, 2 А) и вычислите мощность. Сколько Вт в этом примере?",
+     "javob": 18,
+     "birlik": "W",
+     "yechim": "P = UI = 9 · 2 = 18 Вт.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-8-3.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. Find “Output” on a phone charger (for example 9 V, 2 A) and work out its power. How many W in this example?",
+     "javob": 18,
+     "birlik": "W",
+     "yechim": "P = UI = 9 · 2 = 18 W.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "mavzu-8-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Amaliy topshiriq. Sinfda yangi va eski batareyani sinang: kalit ochiq va yopiq paytdagi kuchlanishni yozing. Eskisida 1,4 V va 1,1 V, tok 0,2 A. Uning r i necha Ω?",
+     "javob": 1.5,
+     "birlik": "Ω",
+     "yechim": "r = (1,4 − 1,1) : 0,2 = 1,5 Ω.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "ru-mavzu-8-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Практическое задание. Испытайте в классе новую и старую батарейки: запишите напряжение при разомкнутом и замкнутом ключе. У старой 1,4 В и 1,1 В, ток 0,2 А. Чему равно её r в Ом?",
+     "javob": 1.5,
+     "birlik": "Ω",
+     "yechim": "r = (1,4 − 1,1) : 0,2 = 1,5 Ом.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    },
+    {
+     "sahifa": "en-mavzu-8-4.html",
+     "bolim": "noaniqlik",
+     "savol": "Practical task. In class test a new and an old cell: note the voltage with the switch open and closed. The old one gives 1.4 V and 1.1 V at 0.2 A. What is its r in Ω?",
+     "javob": 1.5,
+     "birlik": "Ω",
+     "yechim": "r = (1.4 − 1.1) ÷ 0.2 = 1.5 Ω.",
+     "oqituvchi_sahifasida_xuddi_shunday": true
+    }
+   ]
+  },
+  "saqlangan_belgilar": {
+   "usul": "eski nusxada hamma savol yechildi, saqlangan belgilar yangi nusxaga ko‘chirildi va sahifa qayta ochildi",
+   "sahifa": 153,
+   "eski_savol": 498,
+   "belgisi_yo‘qolgan": 0,
+   "yangi_topshiriq": 117
+  }
+ },
+ "F10-166": {
+  "oldin_va_keyin": {
+   "haqida.html": {
+    "oldin": [
+     "Eng oson yo‘li: papkadagi index.html faylini brauzerda ochish. Internet kerak emas.",
+     "Yoki papkada python3 -m http.server 8010 buyrug‘ini berib, localhost:8010 manzilini ochish.",
+     "Qayta yig‘ish: npm install, so‘ng npm run build va npm test."
+    ],
+    "keyin": [
+     "Eng oson yo‘li: papkadagi index.html faylini brauzerda ochish. Internet kerak emas.",
+     "Yoki papkada python -m http.server 8010 buyrug‘ini berib (macOS va Linux’da python3), localhost:8010 manzilini ochish."
+    ]
+   },
+   "ru-haqida.html": {
+    "oldin": [
+     "Самый простой способ: открыть файл index.html из папки в браузере. Интернет не нужен.",
+     "Или выполнить в папке python3 -m http.server 8010 и открыть localhost:8010.",
+     "Повторная сборка: npm install, затем npm run build и npm test."
+    ],
+    "keyin": [
+     "Самый простой способ: открыть файл index.html из папки в браузере. Интернет не нужен.",
+     "Или выполнить в папке python -m http.server 8010 (в macOS и Linux — python3) и открыть localhost:8010."
+    ]
+   },
+   "en-haqida.html": {
+    "oldin": [
+     "The easiest way: open index.html from the folder in a browser. No internet is needed.",
+     "Or run python3 -m http.server 8010 in the folder and open localhost:8010.",
+     "To rebuild: npm install, then npm run build and npm test."
+    ],
+    "keyin": [
+     "The easiest way: open index.html from the folder in a browser. No internet is needed.",
+     "Or run python -m http.server 8010 in the folder (python3 on macOS and Linux) and open localhost:8010."
+    ]
+   }
+  },
+  "papkada_package.json": false,
+  "windows_sinovi": {
+   "python3 -m http.server 8010": "ishlamadi, kod 49: Python was not found",
+   "python -m http.server 8010": "index.html, mavzu-3-1.html va MP3 200 javobi bilan ochildi"
+  }
+ },
+ "F10-199": {
+  "sahifa": "ru-mavzu-5-8.html",
+  "bolak": "b5.8-kirish-2",
+  "sahifada": "…шейка становится тоньше, и… капля отрывается.",
+  "eski_ovozda": "…шейка становится тоньше и… отрывается.",
+  "yangi_fayl": "ovoz/b/5-8/ru-kirish-v2.mp3",
+  "solishtirilgan_bo‘lak": 8196,
+  "farq": 1
+ },
+ "F10-200": [
+  {
+   "mavzu": "3.3",
+   "til": "uz",
+   "eski": "Amaliy topshiriq. 1 kg suvni 40 cm li tayoqqa osing, tayoqni ikki uchidan ip bilan tuting. Yuk chap ipdan 10 cm da bo‘lsa, o‘ng ip qancha kuch oladi (g = 9,8 N/kg)?",
+   "yangi": "Amaliy topshiriq. 1 kg suvni 40 cm li yengil tayoqqa osing, tayoqni ikki uchidan ip bilan tuting. Yuk chap ipdan 10 cm da bo‘lsa, o‘ng ip qancha kuch oladi (g = 9,8 N/kg)?"
+  },
+  {
+   "mavzu": "3.3",
+   "til": "ru",
+   "eski": "Практическое задание. Повесьте 1 кг воды на палку длиной 40 см, которую держат две нити на концах. Груз в 10 см от левой нити. Какова сила в правой (g = 9,8 Н/кг)?",
+   "yangi": "Практическое задание. Повесьте 1 кг воды на лёгкую палку длиной 40 см, которую держат две нити на концах. Груз в 10 см от левой нити. Какова сила в правой (g = 9,8 Н/кг)?"
+  },
+  {
+   "mavzu": "3.3",
+   "til": "en",
+   "eski": "Practical task. Hang 1 kg of water on a 40 cm stick held by strings at its ends, 10 cm from the left string. What is the force in the right one (g = 9.8 N/kg)?",
+   "yangi": "Practical task. Hang 1 kg of water on a light 40 cm stick held by strings at its ends, 10 cm from the left string. What is the force in the right one (g = 9.8 N/kg)?"
+  },
+  {
+   "mavzu": "3.5",
+   "til": "en",
+   "eski": "Practical task. Make a hole in a plastic bottle 20 cm below the water level. What speed do you calculate? g = 10 m/s².",
+   "yangi": "Practical task. Make a hole in a plastic bottle 20 cm below the water level. What is the calculated speed of the jet? g = 10 m/s²."
+  },
+  {
+   "mavzu": "4.4",
+   "til": "ru",
+   "eski": "Практическое задание. Вы несёте ведро воды. Вода качается с периодом 1 с, ваш шаг 0,7 м. При какой скорости она расплёскивается сильнее всего (m/s)? Один толчок на шаг.",
+   "yangi": "Практическое задание. Вы несёте ведро воды. Вода качается с периодом 1 с, ваш шаг 0,7 м. При какой скорости она расплёскивается сильнее всего (м/с)? Один толчок на шаг."
+  },
+  {
+   "mavzu": "4.6",
+   "til": "uz",
+   "eski": "Amaliy topshiriq. 34 cm chuqurlikdagi butilka og‘ziga puflang. Asosiy ton necha Hz bo‘lishi kerak? v = 340 m/s, bir uchi yopiq nay deb oling.",
+   "yangi": "Amaliy topshiriq. Tubi yopiq, chuqurligi 34 cm bo‘lgan naycha og‘ziga puflang. Asosiy ton necha Hz bo‘lishi kerak? v = 340 m/s."
+  },
+  {
+   "mavzu": "5.5",
+   "til": "uz",
+   "eski": "Amaliy topshiriq. Aylanasi 60 cm bo‘lgan sharni sovuqqa chiqardingiz, aylana 57 cm bo‘ldi. Hajm V ~ C³. Yangi hajm avvalgisining necha foizi?",
+   "yangi": "Amaliy topshiriq. Aylanasi 60 cm bo‘lgan sharni sovuqqa chiqardingiz, aylana 57 cm bo‘ldi. Hajm aylana uzunligining kubiga proporsional: V ~ C³. Yangi hajm avvalgisining necha foizi?"
+  },
+  {
+   "mavzu": "5.5",
+   "til": "ru",
+   "eski": "Практическое задание. Шарик с окружностью 60 см вынесли на холод, стало 57 см. Объём V ~ C³. Сколько процентов прежнего объёма осталось?",
+   "yangi": "Практическое задание. Шарик с окружностью 60 см вынесли на холод, стало 57 см. Объём пропорционален кубу длины окружности: V ~ C³. Сколько процентов прежнего объёма осталось?"
+  },
+  {
+   "mavzu": "5.5",
+   "til": "en",
+   "eski": "Practical task. A balloon 60 cm around is taken out into the cold and shrinks to 57 cm. The volume goes as C³. What percentage of the old volume is left?",
+   "yangi": "Practical task. A balloon 60 cm around is taken out into the cold and shrinks to 57 cm. The volume is proportional to the cube of the circumference: V ~ C³. What percentage of the old volume is left?"
+  },
+  {
+   "mavzu": "5.8",
+   "til": "uz",
+   "eski": "Amaliy topshiriq. Uy tomizgichidan 20 tomchi 1 ml chiqdi. Tomchi massasi necha mg?",
+   "yangi": "Amaliy topshiriq. Uy tomizgichidan 20 tomchi suv 1 ml chiqdi. Tomchi massasi necha mg?"
+  },
+  {
+   "mavzu": "5.8",
+   "til": "ru",
+   "eski": "Практическое задание. 20 капель из домашней пипетки дали 1 мл. Сколько мг весит капля?",
+   "yangi": "Практическое задание. 20 капель воды из домашней пипетки дали 1 мл. Какова масса капли в мг?"
+  },
+  {
+   "mavzu": "5.8",
+   "til": "en",
+   "eski": "Practical task. 20 drops from a home dropper made 1 ml. What is the mass of a drop in mg?",
+   "yangi": "Practical task. 20 drops of water from a home dropper made 1 ml. What is the mass of a drop in mg?"
+  },
+  {
+   "mavzu": "7.3",
+   "til": "uz",
+   "eski": "Amaliy topshiriq. Telefoningizni qulflamasdan folgaga zich o‘rang va boshqa telefondan qo‘ng‘iroq qiling. Masalan, 5 urinishning 4 tasida jiringlamadi. Necha foiz hollarda folga to‘sdi?",
+   "yangi": "Amaliy topshiriq. Telefoningizni folgaga zich o‘rang va boshqa telefondan qo‘ng‘iroq qiling. Masalan, 5 urinishning 4 tasida jiringlamadi. Necha foiz hollarda folga to‘sdi?"
+  },
+  {
+   "mavzu": "7.6",
+   "til": "uz",
+   "eski": "Amaliy topshiriq. Kattalar bilan birga eski, tokka ulanmagan platadagi 5 ta kondensator yozuvini toping. Masalan, «470 μF, 16 V». Shunday kondensator 16 V da necha μC zaryad saqlaydi?",
+   "yangi": "Amaliy topshiriq. Kattalar bilan birga eski, tokka ulanmagan platadagi 5 ta kondensator yozuvini toping (oyoqlariga tegmang, zaryad qolgan bo‘lishi mumkin). Masalan, «470 μF, 16 V». Shunday kondensator 16 V da necha μC zaryad saqlaydi?"
+  },
+  {
+   "mavzu": "7.6",
+   "til": "ru",
+   "eski": "Практическое задание. Вместе со взрослым найдите надписи на 5 конденсаторах старой, отключённой платы. Например, «470 мкФ, 16 В». Какой заряд в мкКл он хранит при 16 В?",
+   "yangi": "Практическое задание. Вместе со взрослым найдите надписи на 5 конденсаторах старой, отключённой платы (не касайтесь выводов, заряд мог сохраниться). Например, «470 мкФ, 16 В». Какой заряд в мкКл он хранит при 16 В?"
+  },
+  {
+   "mavzu": "7.6",
+   "til": "en",
+   "eski": "Practical task. With an adult find the labels of 5 capacitors on an old, unplugged board. Say “470 μF, 16 V”. What charge in μC does it hold at 16 V?",
+   "yangi": "Practical task. With an adult find the labels of 5 capacitors on an old, unplugged board (do not touch the leads, some charge may remain). Say “470 μF, 16 V”. What charge in μC does it hold at 16 V?"
+  }
+ ]
+}

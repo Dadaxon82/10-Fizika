@@ -1,20 +1,22 @@
-# Pauza va davom ettirish HAR BIR bo'lakda (bayon va laboratoriya namoyishi), «Boshidan tinglash» har bir bayon bo'limida va har bir namoyishda.  python -m s2.pauza <bayon|lab> <nom> [til…] [mavzu…]   PAR, CHEGARA
+# Pauza va davom ettirish HAR BIR bo'lakda (bayon va laboratoriya namoyishi), «Boshidan tinglash» har bir bayon bo'limida va har bir namoyishda.  python -m s2.pauza <bayon|lab> <nom> [til…] [mavzu…]   PAR, CHEGARA, BOLIM=noaniqlik,kirish (faqat shu bo'limlarning qayta yozilganlari)
 ILDIZ=__import__('os').environ.get('F10_ILDIZ') or __import__('os').path.abspath(__file__+'/../../../..').replace('\\','/')   # loyiha papkasi
 VOSITA=__import__('os').path.abspath(__file__+'/../..').replace('\\','/')
 import asyncio,json,os,sys,time
 from umumiy import *
 from s2.ovoz_farq import T
-W="const w=ms=>new Promise(r=>setTimeout(r,ms)),kut=async(f,t)=>{const t0=performance.now();while(performance.now()-t0<t){if(f())return true;await w(8)}return false};"
+W="const w=ms=>new Promise(r=>setTimeout(r,ms)),kut=async(f,t)=>{const t0=performance.now();while(performance.now()-t0<t){if(f())return true;await w(8)}return !!f()};"
 # bayon: bo'lak boshiga o'tiladi, ovoz yurgach asosiy tugma bosiladi: pauzadan 60 ms keyin o'lchangan vaqt yana 60 ms o'zgarmasligi, qayta bosilganda o'sha joydan o'sishi kerak
 BAYON="async N=>{"+W+r"""const B=F10_OVOZ.filter(x=>x.tur==='bayon').sort((a,b)=>a.tartib-b.tartib),a=F10B.ovoz,S=document.querySelector('.bayon [data-s=bolim]'),T=document.querySelector('.bayon .main'),O={pz:[],bosh:[],xato:[]},nom=()=>T.getAttribute('aria-label');
-for(let n=0;n<B.length;n++){const b=B[n];
+// faqat ayrim bo'limlar sinalganda: sahifa 3D ni yuklab bo'lguncha kutiladi (to'liq sinovda buni birinchi bo'limlar o'tkazib yuboradi)
+if(window.__bolim){let q=0;const t0=performance.now();while(q<6&&performance.now()-t0<30000){const x=performance.now();await w(100);q=performance.now()-x<160?q+1:0}O.tinch=Math.round(performance.now()-t0)}
+for(let n=0;n<B.length;n++){const b=B[n];if(window.__bolim&&!window.__bolim.includes(b.bolim))continue;
  if(F10B.holat().i!==n||F10B.holat().h!=='ijro'){S.value=String(n);S.dispatchEvent(new Event('change',{bubbles:true}));if(F10B.holat().h!=='ijro'&&F10B.holat().h!=='yuk')T.click()}
  if(!await kut(()=>F10B.holat().i===n&&F10B.holat().h==='ijro',20000)){O.xato.push([b.bolim,'boshlanmadi',F10B.holat().h]);continue}
  for(const k in b.t){const t=b.t[k][0]+.03;a.currentTime=t;
   if(!await kut(()=>F10B.holat().seg===k&&a.currentTime>t+.01&&!a.seeking,6000)){O.xato.push([k,'yurmadi',F10B.holat().seg,a.currentTime]);continue}
   T.click();const p=await kut(()=>F10B.holat().h==='pauza'&&a.paused,2000),g=F10B.holat().seg;await w(60);const v=a.currentTime,n1=nom();await w(60);const s=a.currentTime;
-  T.click();const d=await kut(()=>F10B.holat().h==='ijro'&&!a.paused&&a.currentTime>v+.03,4000),j=__media.filter(m=>!m.el.paused).length;
-  if(p&&s===v&&g===k&&n1===N.davom&&d&&nom()===N.pauza&&j===1&&a.currentTime<v+2)O.pz.push(k);else O.xato.push([k,'pauza',p,+(s-v).toFixed(3),g,n1,d,nom(),j,+(a.currentTime-v).toFixed(2)])}
+  const tp=performance.now();T.click();const d=await kut(()=>F10B.holat().h==='ijro'&&!a.paused&&a.currentTime>v+.03,4000),el=(performance.now()-tp)/1000,j=__media.filter(m=>!m.el.paused).length;
+  if(p&&s===v&&g===k&&n1===N.davom&&d&&nom()===N.pauza&&j===1&&a.currentTime<v+Math.max(2,el+.3))O.pz.push(k);else O.xato.push([k,'pauza',p,+(s-v).toFixed(3),g,n1,d,nom(),j,+(a.currentTime-v).toFixed(2)])}
  const k0=Object.keys(b.t)[0],t0=b.t[k0][0],tb=performance.now();let to=tb,bd=0;document.querySelector('.bayon [data-b=bosh]').click();
  // sahifa band bo'lib birinchi kuzatuv kech kelsa: joy bosilgandan beri o'tgan vaqtdan katta bo'lmasligi kerak (boshiga qaytmagan ovoz ancha oldinda turadi)
  if(await kut(()=>{const q=performance.now();bd=Math.max(bd,q-to);to=q;return F10B.holat().h==='ijro'&&F10B.holat().i===n&&F10B.holat().seg===k0&&a.currentTime>t0+.02&&a.currentTime<t0+Math.max(.8,(q-tb)/1000+.1)},5000)){O.bosh.push(b.bolim);if(bd>700)(O.band??=[]).push([b.bolim,Math.round(bd),+(a.currentTime-t0).toFixed(2)])}else O.xato.push([b.bolim,'boshidan',a.currentTime,F10B.holat().seg,F10B.holat().h])}
@@ -38,9 +40,10 @@ async def one(br,port,tur,t,l):
     t0=time.time(); c=await ctx(br,1366,768,'light',reduced_motion='reduce'); p=await c.new_page(); p.set_default_timeout(300000); log=watch(p); r={'mavzu':t,'til':l}
     try:
         if tur=='bayon':
-            await p.goto(url(port,l,f'mavzu-{t}'),wait_until='load'); await p.wait_for_function('window.F10B'); await p.wait_for_timeout(300); await p.locator('.voice-btn').click(); await hol(p,'ijro'); r.update(await p.evaluate(BAYON,NOM[l]))
-            from s2.pley import manifest
-            B=manifest(t,l); r['kutilgan']=sum(len(b['t']) for b in B); r['bolim']=len(B)
+            await p.goto(url(port,l,f'mavzu-{t}'),wait_until='load'); await p.wait_for_function('window.F10B'); await p.wait_for_timeout(300); await p.locator('.voice-btn').click(); await hol(p,'ijro'); from s2.pley import manifest
+            B=manifest(t,l); F=os.environ.get('BOLIM')
+            if F: F=[b['bolim'] for b in B if b['bolim'] in F.split(',') and b.get('versiya',1)>1]; B=[b for b in B if b['bolim'] in F]; await p.evaluate('F=>{window.__bolim=F}',F)      # faqat qayta yozilgan bo'limlar
+            r.update(await p.evaluate(BAYON,NOM[l])); r['kutilgan']=sum(len(b['t']) for b in B); r['bolim']=len(B)
             if len(set(r['pz']))!=r['kutilgan'] or len(set(r['bosh']))!=r['bolim']: r['xato'].append(['soni',len(r['pz']),r['kutilgan'],len(r['bosh']),r['bolim']])
         else:
             await p.goto(url(port,l,f'lab-{t}'),wait_until='load'); await p.wait_for_function("window.F10LAB&&document.querySelector('#yuk').hidden",timeout=60000); await p.wait_for_timeout(300); r.update(await p.evaluate(LAB)); r['bolim']=1

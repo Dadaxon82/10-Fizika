@@ -1,0 +1,628 @@
+{
+ "usul": "WCAG: oddiy matn 4,5:1, yirik matn 3:1. Gradientning har bir rang nuqtasi bilan hisoblanadi, shubhali joy piksel bo‘yicha qayta o‘lchanadi (matn shaffof qilinib, ostidagi fon suratga olinadi). Bosishdan keyin: javob, izoh, maslahat, yechim va 3D paneli holatlari.",
+ "F10-202 oldin (namuna)": {
+  "ko‘rinish": 32,
+  "matn": 31450,
+  "xatoli ko‘rinish": 0,
+  "yetarsiz": {
+   "section.doc-sec>div.mk-jam>p>a.btn.primary | dark": {
+    "eng past": 1.79,
+    "rang": "rgba(199,210,226,1)",
+    "fon": "6,182,212",
+    "namuna": "1.1-masalalar daftariga o‘tish →",
+    "ko‘rinish": 1
+   },
+   "div.doc>section.doc-sec>p>a.btn.primary | dark": {
+    "eng past": 1.81,
+    "rang": "rgba(199,210,226,1)",
+    "fon": "6,182,212",
+    "namuna": "Masalalar daftariga o‘tish →",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.reja>div.steps7>button | light": {
+    "eng past": 2.95,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "1. Qiziqtir",
+    "ko‘rinish": 3
+   },
+   "section.doc-sec>div.reja>div.steps7>button | dark": {
+    "eng past": 2.95,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "1. Qiziqtir",
+    "ko‘rinish": 3
+   },
+   "div.doc>section.doc-sec>h2>span.num | light": {
+    "eng past": 3.06,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "11",
+    "ko‘rinish": 11
+   },
+   "div.doc>section.doc-sec>h2>span.num | dark": {
+    "eng past": 3.06,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "11",
+    "ko‘rinish": 11
+   },
+   "section.doc-sec>div.mk-jam>p>a.btn.primary | light": {
+    "eng past": 3.17,
+    "rang": "rgba(30,41,59,1)",
+    "fon": "37,99,235",
+    "namuna": "1.1-masalalar daftariga o‘tish →",
+    "ko‘rinish": 1
+   },
+   "div.doc>section.doc-sec>p>a.btn.primary | light": {
+    "eng past": 3.19,
+    "rang": "rgba(30,41,59,1)",
+    "fon": "37,99,235",
+    "namuna": "Masalalar daftariga o‘tish →",
+    "ko‘rinish": 2
+   },
+   "div.reja>div.step-pane>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Taxminimni saqlash",
+    "ko‘rinish": 3
+   },
+   "div.step-pane>div.sub>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 3
+   },
+   "div.reja>div.step-pane>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Taxminimni saqlash",
+    "ko‘rinish": 3
+   },
+   "div.step-pane>div.sub>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 3
+   },
+   "div.mk-g>div.mk-l>div.s3-bar>button.primary | light": {
+    "eng past": 4.0,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "▶ Shartni tinglash",
+    "ko‘rinish": 6
+   },
+   "div.mk-g>div.mk-l>div.s3-bar>button.primary | dark": {
+    "eng past": 4.0,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "▶ Shartni tinglash",
+    "ko‘rinish": 6
+   },
+   "section.doc-sec>div.reja>div.step-nav>button.primary | light": {
+    "eng past": 4.01,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Keyingi qadam →",
+    "ko‘rinish": 3
+   },
+   "section.doc-sec>div.reja>div.step-nav>button.primary | dark": {
+    "eng past": 4.01,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Keyingi qadam →",
+    "ko‘rinish": 3
+   },
+   "article.mk.notr>form.yz>div.yz-b>button.primary | light": {
+    "eng past": 4.02,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Bajardim, tekshir",
+    "ko‘rinish": 6
+   },
+   "article.mk.notr>form.yz>div.yz-b>button.primary | dark": {
+    "eng past": 4.02,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Bajardim, tekshir",
+    "ko‘rinish": 6
+   },
+   "section.doc-sec>div.quiz>div.actions>button.primary | light": {
+    "eng past": 4.07,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 6
+   },
+   "section.doc-sec>div.quiz>div.actions>button.primary | dark": {
+    "eng past": 4.07,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 6
+   },
+   "section.doc-sec>div.sub>div.ans-row>button.primary | light": {
+    "eng past": 4.08,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 3
+   },
+   "article.mcard>div.sub>div.ans-row>button.primary | light": {
+    "eng past": 4.08,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 3
+   },
+   "section.doc-sec>div.sub>div.ans-row>button.primary | dark": {
+    "eng past": 4.08,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 3
+   },
+   "article.mcard>div.sub>div.ans-row>button.primary | dark": {
+    "eng past": 4.08,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 3
+   }
+  }
+ },
+ "F10-203 oldin (namuna, bosilgandan keyin)": {
+  "ko‘rinish": 16,
+  "matn": 153172,
+  "xatoli ko‘rinish": 0,
+  "yetarsiz": {
+   "article.mk.notr>form.yz>ol.yor>li | dark": {
+    "eng past": 1.42,
+    "rang": "rgba(199,210,226,1)",
+    "fon": "254,249,195",
+    "namuna": "F = mv²/R dan v ni ajrating.",
+    "ko‘rinish": 4
+   },
+   "div.doc>section.doc-sec>p>a.btn.primary | dark": {
+    "eng past": 1.59,
+    "rang": "rgba(199,210,226,1)",
+    "fon": "6,182,212",
+    "namuna": "Masalalar daftariga o‘tish →",
+    "ko‘rinish": 2
+   },
+   "div.doc>section.doc-sec>h2>span.num | light": {
+    "eng past": 2.43,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "12",
+    "ko‘rinish": 6
+   },
+   "section.doc-sec>div.reja>div.steps7>button | light": {
+    "eng past": 2.43,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "1. Qiziqtir",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.reja>div.steps7>button.done | light": {
+    "eng past": 2.43,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "7. Yangi vaziyatda qo‘lla",
+    "ko‘rinish": 2
+   },
+   "div.doc>section.doc-sec>h2>span.num | dark": {
+    "eng past": 2.43,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "12",
+    "ko‘rinish": 6
+   },
+   "section.doc-sec>div.reja>div.steps7>button | dark": {
+    "eng past": 2.43,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "1. Qiziqtir",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.reja>div.steps7>button.done | dark": {
+    "eng past": 2.43,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "6,182,212",
+    "namuna": "7. Yangi vaziyatda qo‘lla",
+    "ko‘rinish": 2
+   },
+   "div.doc>section.doc-sec>p>a.btn.primary | light": {
+    "eng past": 2.83,
+    "rang": "rgba(30,41,59,1)",
+    "fon": "37,99,235",
+    "namuna": "Masalalar daftariga o‘tish →",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.quiz>div.actions>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 4
+   },
+   "section.doc-sec>div.sub>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "div.reja>div.step-pane>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Taxminimni saqlash",
+    "ko‘rinish": 2
+   },
+   "div.step-pane>div.sub>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.reja>div.step-nav>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Keyingi qadam →",
+    "ko‘rinish": 2
+   },
+   "article.mcard>div.sub>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.sub.done>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "div.step-pane>div.sub.done>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "article.mcard.solved>div.sub.done>div.ans-row>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.quiz>div.actions>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 4
+   },
+   "section.doc-sec>div.sub>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "div.reja>div.step-pane>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Taxminimni saqlash",
+    "ko‘rinish": 2
+   },
+   "div.step-pane>div.sub>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.reja>div.step-nav>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Keyingi qadam →",
+    "ko‘rinish": 2
+   },
+   "article.mcard>div.sub>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "section.doc-sec>div.sub.done>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "div.step-pane>div.sub.done>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "article.mcard.solved>div.sub.done>div.ans-row>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Tekshirish",
+    "ko‘rinish": 2
+   },
+   "div.container>div.hero-tools>button.voice-btn.on>span | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Ovozli bayon: Pauza",
+    "ko‘rinish": 2
+   },
+   "div.mk-g>div.mk-l>div.s3-bar>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "▶ Shartni tinglash",
+    "ko‘rinish": 4
+   },
+   "article.mk.notr>form.yz>div.yz-b>button.primary | dark": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Bajardim, tekshir",
+    "ko‘rinish": 4
+   },
+   "div.mk-g>div.mk-l>div.s3-bar>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "▶ Shartni tinglash",
+    "ko‘rinish": 4
+   },
+   "article.mk.notr>form.yz>div.yz-b>button.primary | light": {
+    "eng past": 3.68,
+    "rang": "rgba(255,255,255,1)",
+    "fon": "8,145,178",
+    "namuna": "Bajardim, tekshir",
+    "ko‘rinish": 4
+   }
+  }
+ },
+ "keyin: hamma sahifa": {
+  "ko‘rinish": 1248,
+  "matn": 677100,
+  "xatoli ko‘rinish": 0,
+  "yetarsiz": {}
+ },
+ "keyin: bosilgandan keyingi holatlar": {
+  "ko‘rinish": 408,
+  "matn": 3977649,
+  "xatoli ko‘rinish": 0,
+  "yetarsiz": {}
+ },
+ "F10-204 oldin: sichqoncha ustida (namuna)": {
+  "ko‘rinish": 4,
+  "element": 132,
+  "yetarsiz": {
+   "mashq-2-5.html light div.quiz>div.q>label>span": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "A) doim yuqoriga"
+   ],
+   "mashq-2-5.html light section.doc-sec>div.quiz>div.actions>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|actions|,,",
+    "Tekshirish"
+   ],
+   "mashq-2-5.html light div.mk-g>div.mk-l>div.s3-bar>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|s3-bar|,,",
+    "▶ Shartni tinglash"
+   ],
+   "mashq-2-5.html light article.mk.notr>form.yz>div.yz-b>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|yz-b|,,",
+    "Bajardim, tekshir"
+   ],
+   "mashq-2-5.html light div.doc>section.doc-sec>p>a.btn.primary": [
+    2.83,
+    "rgba(30,41,59,1)",
+    "37,99,235",
+    "A.btn primary||,,",
+    "Masalalar daftariga o‘tish →"
+   ],
+   "mashq-2-5.html dark section.doc-sec>div.quiz>div.actions>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|actions|,,",
+    "Tekshirish"
+   ],
+   "mashq-2-5.html dark div.mk-g>div.mk-l>div.s3-bar>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|s3-bar|,,",
+    "▶ Shartni tinglash"
+   ],
+   "mashq-2-5.html dark article.mk.notr>form.yz>div.yz-b>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|yz-b|,,",
+    "Bajardim, tekshir"
+   ],
+   "mashq-2-5.html dark div.doc>section.doc-sec>p>a.btn.primary": [
+    1.59,
+    "rgba(199,210,226,1)",
+    "6,182,212",
+    "A.btn primary||,,",
+    "Masalalar daftariga o‘tish →"
+   ],
+   "mavzu-2-5.html dark div.container>div.hero-tools>button.voice-btn.on>span": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.voice-btn on|hero-tools|,,",
+    "Ovozli bayon: Pauza"
+   ],
+   "mavzu-2-5.html dark section.doc-sec>div.quiz>div.actions>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|actions|,,",
+    "Tekshirish"
+   ],
+   "mavzu-2-5.html dark section.doc-sec>div.sub>div.ans-row>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|ans-row|,,",
+    "Tekshirish"
+   ],
+   "mavzu-2-5.html dark section.doc-sec>div.reja>div.steps7>button": [
+    2.43,
+    "rgba(255,255,255,1)",
+    "6,182,212",
+    "BUTTON.|steps7|,true,",
+    "1. Qiziqtir"
+   ],
+   "mavzu-2-5.html dark section.doc-sec>div.reja>div.step-nav>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|step-nav|,,",
+    "Keyingi qadam →"
+   ],
+   "mavzu-2-5.html light div.quiz>div.q>label>span": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "A)"
+   ],
+   "mavzu-2-5.html light span.katex.notranslate>span.katex-html>span.katex-base>span.mord.mathnormal": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "g"
+   ],
+   "mavzu-2-5.html light span.katex.notranslate>span.katex-html>span.katex-base>span.mrel": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "="
+   ],
+   "mavzu-2-5.html light span.katex.notranslate>span.katex-html>span.katex-base>span.mopen": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "("
+   ],
+   "mavzu-2-5.html light span.katex.notranslate>span.katex-html>span.katex-base>span.mbin": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "+"
+   ],
+   "mavzu-2-5.html light span.vlist>span>span.mord>span.mord.mathnormal": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "R"
+   ],
+   "mavzu-2-5.html light span>span.mord>span.mord>span.mord.mathnormal": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "v"
+   ],
+   "mavzu-2-5.html light span.vlist>span>span.katex-sizing.reset-size6>span.mord.mtight": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "2"
+   ],
+   "mavzu-2-5.html light span.mfrac>span.vlist-t.vlist-t2>span.vlist-r>span.vlist-s": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    "​"
+   ],
+   "mavzu-2-5.html light span.katex.notranslate>span.katex-html>span.katex-base>span.mclose": [
+    1.1,
+    "rgba(30,41,59,1)",
+    "19,33,58",
+    "LABEL.|q|,,",
+    ")"
+   ],
+   "mavzu-2-5.html light section.doc-sec>div.quiz>div.actions>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|actions|,,",
+    "Tekshirish"
+   ],
+   "mavzu-2-5.html light section.doc-sec>div.sub>div.ans-row>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|ans-row|,,",
+    "Tekshirish"
+   ],
+   "mavzu-2-5.html light section.doc-sec>div.reja>div.steps7>button": [
+    2.43,
+    "rgba(255,255,255,1)",
+    "6,182,212",
+    "BUTTON.|steps7|,true,",
+    "1. Qiziqtir"
+   ],
+   "mavzu-2-5.html light section.doc-sec>div.reja>div.step-nav>button.primary": [
+    3.68,
+    "rgba(255,255,255,1)",
+    "8,145,178",
+    "BUTTON.primary|step-nav|,,",
+    "Keyingi qadam →"
+   ]
+  }
+ },
+ "keyin: sichqoncha ustida (namuna)": {
+  "ko‘rinish": 16,
+  "element": 362,
+  "yetarsiz": {}
+ }
+}
