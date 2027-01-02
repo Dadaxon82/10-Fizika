@@ -210,7 +210,7 @@ Expand-Archive manba.zip -DestinationPath . -Force
 | Mahalliy havolalar | `python -m s2.havola` |
 | Commit qilingan nusxa papkadagi bilan bir xilligi | `python -m s2.chiqarish HEAD C:/vaqtincha` |
 | JavaScript sintaksisi | `python -m s2.js_sintaksis x` |
-| Shu hisobotlarni natijalardan qayta tuzish | `python -m s2.hisobot x`, `python -m s2.hisobot_fiz x x x`, `python -m s2.hisobot_lab x`, `python -m s2.hisobot_ovoz x` |
+| Shu hisobotlarni natijalardan qayta tuzish (saqlangan natijalardan: `natija.zip` dagi `natija` papkasini `s2` ichiga oching, `x` o‘rniga `f` yozing) | `python -m s2.hisobot x`, `python -m s2.hisobot_fiz x x x`, `python -m s2.hisobot_lab x`, `python -m s2.hisobot_ovoz x` |
 | Nutqni tanish bilan solishtirish | `python -m s2.tinglov royxat`, `python -m s2.zich s2/tinglov-b.json uz 0/1 tb` (har til uchun), `python -m s2.tinglov tahlil tb`, `python -m s2.tinglov_hukm` |
 
 Yakuniy tekshiruvdagi hamma sinovni o‘sha tartibda qaytarish uchun (Git Bash oynasida, natijalar `f` nomi bilan yoziladi):
