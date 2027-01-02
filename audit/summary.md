@@ -165,8 +165,8 @@ Ovoz sun’iy (Microsoft Edge matnni o‘qish xizmati, norasmiy `edge-tts` vosit
 - Ish boshida tarmoqning oxirgi commiti `e8efe69` edi. Unda avvalgi, 65 HTML sahifali sayt turibdi; 612 sahifali tuzilma papkada commit qilinmagan holda yotgan.
 - Uni egasi 2026-12-29 da shu paytgacha qilingan tuzatishlar bilan birga `b229bcf` da saqlagan va `main` ga birlashtirgan (`e537ed2`).
 - Shuning uchun tuzatishdan oldingi matnlar Git tarixida yo‘q. Ular arxivda: 1-bosqich [asl-fayllar.zip](asl-fayllar.zip) (11 fayl), 2-bosqich [asl-fayllar-2.zip](asl-fayllar-2.zip) (o‘zgargan 783 ta HTML, JS va CSS faylning hammasi, 1-bosqichniki ham ichida; almashgan 249 ta rasmning eski nusxasi Git tarixida, `b229bcf` da). Har bir faylning oldingi va hozirgi SHA-256 yig‘indisi: [fayllar.csv](fayllar.csv).
-- Shundan keyingi ish `10-Fizika-yagi` tarmog‘ida, `b229bcf` ustida. `main` ga birlashtirilmagan, majburiy push qilinmagan.
-- Ochiq sayt (<https://dadaxon82.github.io/10-Fizika/>) `main` dan yig‘iladi, shuning uchun unda 2026-12-27 dagi oraliq holat turibdi. Yangi tuzatishlar egasi `main` ga birlashtirgandan keyin chiqadi.
+- Shundan keyingi ish `10-Fizika-yagi` tarmog‘ida, `b229bcf` ustida bajarildi. 2027-01-02 da egasining roziligi bilan PR orqali `main` ga birlashtirildi. Majburiy push qilinmagan, tarix qayta yozilmagan.
+- Ochiq sayt (<https://dadaxon82.github.io/10-Fizika/>) `main` dan yig‘iladi. Shu birlashtirishgacha unda 2026-12-27 dagi oraliq holat turgan.
 - 2027-01-01 23:22 da boshqa ish oynasi bosh sahifani yangilagan: `index.html`, `ru-index.html`, `en-index.html`, `css/bosh.css`, `js/bosh.js`, `js/bosh-malumot.js`. Bu 6 fayl shu audit commitlariga kirmagan, papkada commit qilinmagan holda turibdi. Mahalliy sinovlar yangi bosh sahifa bilan o‘tgan. Commit qilingan nusxa (avvalgi bosh sahifa bilan) alohida papkaga chiqarilib solishtirildi: sayt fayllarida shu 6 tasidan boshqa farq yo‘q. O‘sha nusxada havolalar, uch til tuzilmasi va umumiy sahifalar yana sinaldi, xato 0 (`natija.zip`: chiqarish.json, havola-commit.json, tuzilma-commit.json, umum-commit.json).
 - Bu hisobot saqlangan commit: `git log -1 -- audit/summary.md`.
 
