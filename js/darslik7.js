@@ -71,7 +71,7 @@
   }
   const sameDim = (a, b) => (typeof a === 'string' || typeof b === 'string') ? a === b : a.every((x, i) => Math.abs(x - b[i]) < 1e-9);
   function parseAnswer(s) {
-    s = String(s).trim().replace(/−/g, '-').replace(/ /g, ' ');
+    s = String(s).trim().replace(/[−–]/g, '-').replace(/10\s*([⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹]+)/, (m, e) => '10^' + [...e].map(c => c === '⁻' ? '-' : c === '⁺' ? '' : '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join('')).replace(/ /g, ' ');
     if (!s) return { empty: true };
     const m = s.match(/^([-+]?\s*\d[\d ]*(?:[.,]\d+)?|[-+]?\s*[.,]\d+)(?:\s*[eE]\s*([-+]?\d+)|\s*[×x·*]\s*10\s*\^?\s*([-+]?\d+))?\s*(.*)$/);
     if (!m) return { bad: true };
@@ -209,7 +209,8 @@
     $$('.reja').forEach(initReja);
     initCards();
     // mustaqil amaliy topshiriqlar (masalan, «O‘lchash noaniqligi» bo‘limida)
-    $$('.sub[data-ans]').filter(x => !x.closest('.mcard,.reja')).forEach((s, i) => initSub(s, 'x:' + location.pathname.split('/').pop() + ':' + (s.closest('section')?.id || '') + ':' + i));
+    // data-key — keyin qo‘shilgan topshiriqning o‘z kaliti: eski savollarning tartib raqami va saqlangan ✓ belgisi siljimaydi
+    let xn = 0; $$('.sub[data-ans]').filter(x => !x.closest('.mcard,.reja')).forEach(s => initSub(s, 'x:' + location.pathname.split('/').pop() + ':' + (s.closest('section')?.id || '') + ':' + (s.dataset.key || xn++)));
     $$('.quiz').forEach(initQuiz);
     $$('[data-print]').forEach(b => b.addEventListener('click', () => window.print()));
   }));
